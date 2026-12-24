@@ -496,6 +496,18 @@ window.RITUALS = {
    "title": "William Cabell Bruce, Benjamin Franklin, Self-Revealed, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/36896"
   },
+  "franzen-catamaran": {
+   "title": "Catamaran Literary Reader, Dan White, An Interview with Jonathan Franzen (2022)",
+   "url": "https://static1.squarespace.com/static/50a3e7b0e4b0216a96954b82/t/621fd6fac6903f321705c166/1646253819683/Interview+Franzen.pdf"
+  },
+  "franzen-pw": {
+   "title": "Publishers Weekly, Bethanne Patrick, Jonathan Franzen Escapes from Time...with Birds (2018)",
+   "url": "https://publishersweekly.com/pw/print/20181008/78244-jonathan-franzen-escapes-from-time-with-birds.html"
+  },
+  "franzen-slate": {
+   "title": "Slate, Isaac Chotiner, Jonathan Franzen on Fame, Fascism, and Why He Won’t Write a Book About Race (2016)",
+   "url": "https://www.slate.com/articles/arts/interrogation/2016/07/a_conversation_with_novelist_jonathan_franzen.html"
+  },
   "fuller-aiga": {
    "title": "AIGA Eye on Design, Emily Gosling, All My Attempts at Cooking From the Buckminster Fuller Cookbook",
    "url": "https://eyeondesign.aiga.org/all-my-attempts-at-cooking-from-the-new-buckminster-fuller-cookbook/"
@@ -503,6 +515,10 @@ window.RITUALS = {
   "fuller-wikipedia": {
    "title": "Wikipedia, Buckminster Fuller",
    "url": "https://en.wikipedia.org/wiki/Buckminster_Fuller"
+  },
+  "goethe-eckermann": {
+   "title": "Johann Peter Eckermann, Gespräche mit Goethe",
+   "url": "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/"
   },
   "goethe-sime": {
    "title": "James Sime, Life of Johann Wolfgang Goethe",
@@ -695,6 +711,10 @@ window.RITUALS = {
   "prose-vqr": {
    "title": "VQR, An Interview with Francine Prose",
    "url": "https://www.vqronline.org/interviews-special-projects/interview-francine-prose"
+  },
+  "rachmaninoff-pamyati": {
+   "title": "S. A. Satina (ed.), Pamyati Rakhmaninova (memoirs of friends and staff), New York 1946",
+   "url": "https://imwerden.de/pdf/pamyati_rachmaninoffa_1946__ocr.pdf"
   },
   "rachmaninoff-piano-world": {
    "title": "Memoirs of the Rachmaninoff family, translated in the Piano World forum",
@@ -8269,9 +8289,19 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "bath": {
+     "value": 1,
+     "detail": "Thinks things over in the shower",
+     "source": "franzen-pw"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Keeps up with the house after writing",
+     "source": "franzen-catamaran"
     },
     "day_job": {
      "value": 1,
@@ -8281,6 +8311,46 @@ window.RITUALS = {
      "value": 0,
      "detail": "Five days a week"
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Gym or tennis after work",
+     "source": "franzen-slate"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Dinner and TV with his partner",
+     "source": "franzen-slate"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Tennis with a friend",
+     "source": "franzen-catamaran"
+    },
+    "late_riser": {
+     "value": 0,
+     "detail": "Up at 8:00 on writing days",
+     "source": "franzen-slate"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "One to two hours of e-mail a day",
+     "source": "franzen-slate"
+    },
+    "music": {
+     "value": 1,
+     "detail": "KPIG radio in the car",
+     "source": "franzen-catamaran"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "Print New York Times at breakfast",
+     "source": "franzen-slate"
+    },
+    "night_worker": {
+     "value": 0,
+     "detail": "Writes in the day; evenings for TV and reading",
+     "source": "franzen-slate"
+    },
     "quiet": {
      "value": 1,
      "detail": null
@@ -8288,6 +8358,16 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Television with his partner; NFL games",
+     "source": "franzen-slate"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Long walks while birding",
+     "source": "franzen-pw"
     }
    },
    "routines": [
@@ -8889,6 +8969,11 @@ window.RITUALS = {
      "detail": "Dictated some of his works and letters",
      "source": "goethe-sime"
     },
+    "bath": {
+     "value": 1,
+     "detail": "Cold baths all year in his early Weimar years",
+     "source": "goethe-sime"
+    },
     "coffee": {
      "value": 1,
      "detail": "An enthusiastic coffee drinker",
@@ -8904,6 +8989,21 @@ window.RITUALS = {
      "detail": "Riding and fencing",
      "source": "goethe-sime"
     },
+    "family": {
+     "value": 1,
+     "detail": "Midday dinner with his son’s family",
+     "source": "goethe-eckermann"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Friends such as Zelter at his table",
+     "source": "goethe-eckermann"
+    },
+    "household": {
+     "value": 1,
+     "detail": "His partner, later his wife, ran the house",
+     "source": "goethe-sime"
+    },
     "letters": {
      "value": 1,
      "detail": "Wrote or dictated a huge number",
@@ -8913,6 +9013,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Flute, and later the cello",
      "source": "goethe-sime"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "French and Berlin papers, and Le Globe",
+     "source": "goethe-eckermann"
     },
     "walk": {
      "value": 1,
@@ -12922,14 +13027,39 @@ window.RITUALS = {
    "field": "Film and stage",
    "summary": "Went to the same diner at half past two for seven years and wrote down ideas on napkins.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Red wine by the fire after dinner",
+     "source": "lynch-marie-claire"
+    },
+    "alone": {
+     "value": 0,
+     "detail": "Assistants, a runner and an engineer on site",
+     "source": "lynch-huck"
+    },
     "away": {
      "value": 0,
      "detail": "A studio at his home",
      "source": "lynch-huck"
     },
+    "bad_sleep": {
+     "value": 0,
+     "detail": "Drifted off easily",
+     "source": "lynch-marie-claire"
+    },
     "coffee": {
      "value": 1,
      "detail": "Four to seven cups with a lot of sugar"
+    },
+    "early_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "lynch-marie-claire"
+    },
+    "exercise": {
+     "value": 0,
+     "detail": "Did not work out; treadmill still boxed",
+     "source": "lynch-marie-claire"
     },
     "family": {
      "value": 1,
@@ -12940,6 +13070,16 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "late_bed": {
+     "value": 1,
+     "detail": "Around midnight",
+     "source": "lynch-marie-claire"
+    },
+    "letters": {
+     "value": 0,
+     "detail": "Assistants handled e-mail and schedules",
+     "source": "lynch-huck"
+    },
     "notes": {
      "value": 1,
      "detail": null
@@ -12947,6 +13087,11 @@ window.RITUALS = {
     "quiet": {
      "value": 0,
      "detail": "Collected ideas in a busy diner"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Some reading or thinking in the afternoon",
+     "source": "lynch-marie-claire"
     },
     "tobacco": {
      "value": 1,
@@ -17241,6 +17386,11 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Needed only two hours of practice but complained that four hours for composing were too few.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "A glass of wine after supper",
+     "source": "rachmaninoff-pamyati"
+    },
     "coffee": {
      "value": 1,
      "detail": "As much as he liked before a concert",
@@ -17250,6 +17400,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "With his wife and daughters",
      "source": "rachmaninoff-tonhalle"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Russian friends staying at his summer house",
+     "source": "rachmaninoff-pamyati"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Theatre and cards on concert tours",
+     "source": "rachmaninoff-pamyati"
     },
     "household": {
      "value": 1,
@@ -17264,9 +17424,39 @@ window.RITUALS = {
      "value": 1,
      "detail": "Lunch, a free hour and a walk"
     },
+    "music": {
+     "value": 1,
+     "detail": "Russian gramophone records",
+     "source": "rachmaninoff-pamyati"
+    },
+    "nap": {
+     "value": 1,
+     "detail": "An hour’s sleep after lunch",
+     "source": "rachmaninoff-pamyati"
+    },
     "night_worker": {
      "value": 0,
      "detail": "Went to bed with the chickens"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Preferred Russian books",
+     "source": "rachmaninoff-pamyati"
+    },
+    "screen": {
+     "value": 0,
+     "detail": "Almost never went to the cinema",
+     "source": "rachmaninoff-pamyati"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Four o’clock tea in the Swiss garden",
+     "source": "rachmaninoff-pamyati"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Cigarettes cut in three, in a glass holder",
+     "source": "rachmaninoff-pamyati"
     },
     "walk": {
      "value": 1,
