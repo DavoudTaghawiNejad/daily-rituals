@@ -1,0 +1,15 @@
+cather	household	Your list says yes (French cook, Woodress); the database said no from the book (did her own housekeeping). I took your version. Please confirm.
+sand	coffee	Your list says yes (with meals, Sand–Flaubert letters); the database said no from the book (milk or lemonade while writing). I took your version and kept the milk and lemonade in the detail. The letters show coffee; the milk or lemonade was not found on that page.
+beckett	coffee	Left out: no link found for “A Life in Letters, chapter on Samuel Beckett (Wiley)”. Same for quiet, newspaper, letters and music. The five facts are kept in research/left-out.tsv.
+beckett	tobacco	Left out: no link found for “IFSF Publishing, Smoking writing”.
+bourgeois	quiet	Left out: no link found for “Renée Phillips, The Rituals and Routines of Famous Artists”.
+rice	bed	Left out: no link found for “Q&A with Anne Rice, reprinted”.
+greene	alcohol	The page by Nicholas Shakespeare has whisky, but puts the martini before evening dinners, not before lunch. The detail may need to change.
+greene	long_break	Source “Charles Trueheart, Graham Greene: Escaping from the Self”: the link is a guess (his 1988 Washington Post profile, “In the World of Graham Greene”), not checked. Also used for nap, notes, reading, letters, goes_out, friends.
+james-henry	tobacco	HuffPost, Cigarettes in Literature: the page would not load, and search snippets name Eliot and Larkin but not Henry James.
+asimov	alcohol	The Wikipedia article on Asimov does not say that he did not drink.
+rice	alcohol	Rolling Stone 1995 says she had been an alcoholic; the words that she gave it up were not found.
+munro	walk	Flavorwire says she walks every day, but not the 5 km.
+miller-arthur	nap	The nap on the daybed is not on the Arthur Miller studio page; it came from a search snippet. Same for the walk with the dog on Jim Carroll’s blog.
+bourgeois	tea	Artsy, The Morning Routines of Famous Artists, probably repeats Daily Rituals. Also used for away.
+rachmaninoff	coffee	Weak source (Piano World forum); not yet replaced.

@@ -143,7 +143,9 @@ select{border:1px solid var(--line);background:var(--sheet);border-radius:3px;pa
 .col.me i{background:var(--c)}
 .strips .note{font-size:14px;color:var(--soft);margin:10px 0 8px}
 .facts ul{list-style:none;margin:0;padding:0}
-.facts li button{width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:8px 0;line-height:1.3}
+.facts li{border-bottom:1px solid var(--line)}
+.facts li button{width:100%;text-align:left;border:0;background:none;padding:8px 0;line-height:1.3}
+.facts li .src{display:block;color:var(--soft);font-size:13px;margin:-4px 0 8px;overflow-wrap:anywhere}
 .facts li button:hover strong{text-decoration:underline}
 .facts li strong{font-weight:650;display:block}
 .facts li span{color:var(--soft);font-size:15px}

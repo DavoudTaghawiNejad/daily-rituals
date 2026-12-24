@@ -12,12 +12,12 @@
 <nav class="pages" aria-label="Pages"><a href="index.html">Days</a><a href="people.html" aria-current="page">Habits</a></nav>
 <header class="top">
   <h1>Who shares which habits</h1>
-  <p>Every square is a person. Choose fields and birth centuries to show only those people. Then select as many habits as you like: press once for people who have a habit, again for those who do not. Each gets its own colour, and people who do not match all of them turn grey. A habit counts as no only if the book says so, or if it is missing from a timetable that would show it. Everyone else is not known, and left out of the percentages.</p>
+  <p>Every square is a person. Choose fields and birth centuries to show only those people. Then select as many habits as you like: press once for people who have a habit, again for those who do not. Each gets its own colour, and people who do not match all of them turn grey. A habit counts as no only if the book or another source says so, or if it is missing from a timetable that would show it. Everyone else is not known, and left out of the percentages.</p>
 </header>
 <main class="habits">
   <section id="picks" aria-label="Fields, centuries and habits"></section>
   <p class="count"><span id="count" role="status"></span> <button type="button" id="clear" hidden>Clear habits</button> <button type="button" class="switch" role="switch" id="unknown" hidden><i></i><span></span></button></p>
-  <p class="segkey" id="segkey" hidden><i class="y"></i>matches <i class="not" style="--k:#257de0"></i>matches a “not” <span class="maybe"><i class="q">?</i>not mentioned in the book</span> <i class="n"></i>does not match <b></b>matches everything selected</p>
+  <p class="segkey" id="segkey" hidden><i class="y"></i>matches <i class="not" style="--k:#257de0"></i>matches a “not” <span class="maybe"><i class="q">?</i>not known</span> <i class="n"></i>does not match <b></b>matches everything selected</p>
   <ul class="squares" id="squares" aria-label="People"></ul>
   <p class="result" id="result" hidden></p>
 </main>

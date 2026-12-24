@@ -29,8 +29,12 @@ CREATE TABLE fact_types(
   -- 1: a timetable would show this habit, so it counts as no if a person's timetable does not
   timetable_shows INTEGER NOT NULL DEFAULT 0 CHECK(timetable_shows IN(0,1)));
 -- No row for a person and fact type means: not known, or no if a timetable would show it (see timetable_shows).
+-- Sources outside the book. A fact without source_id comes from the book.
+CREATE TABLE sources(
+  id TEXT PRIMARY KEY, title TEXT NOT NULL, url TEXT NOT NULL);
 CREATE TABLE facts(
   person_id TEXT NOT NULL REFERENCES people(id),
   fact_type TEXT NOT NULL REFERENCES fact_types(id),
   value INTEGER NOT NULL CHECK(value IN(0,1)), detail TEXT,
+  source_id TEXT REFERENCES sources(id),
   PRIMARY KEY(person_id,fact_type));

@@ -327,6 +327,452 @@ window.RITUALS = {
    "timetableShows": 0
   }
  ],
+ "sources": {
+  "allen-irish-times": {
+   "title": "The Irish Times, Neurotic? Who, me?",
+   "url": "https://www.irishtimes.com/culture/film/neurotic-who-me-1.577344"
+  },
+  "allen-npr-2015": {
+   "title": "NPR interview with Woody Allen, 2015",
+   "url": "https://www.npr.org/2015/07/29/426827865/at-79-woody-allen-says-theres-still-time-to-do-his-best-work"
+  },
+  "allen-raskin": {
+   "title": "Max Raskin, Interview with Woody Allen",
+   "url": "https://www.maxraskin.com/interviews/woody-allen"
+  },
+  "allen-sun-notebook": {
+   "title": "Sy Safransky’s notebook, February 2001, quoting Woody Allen",
+   "url": "https://www.thesunmagazine.org/issues/302/sy-safranskys-notebook-302"
+  },
+  "allen-wapo-1980": {
+   "title": "Washington Post, Why Woody Writes, 1980",
+   "url": "https://www.washingtonpost.com/archive/entertainment/books/1980/09/21/why-woody-writes/fdc67db1-a38f-4c26-89a7-0597eca508f3/"
+  },
+  "amis-martin-city-journal": {
+   "title": "City Journal, Reading Martin Amis",
+   "url": "https://www.city-journal.org/article/reading-martin-amis"
+  },
+  "amis-martin-express": {
+   "title": "Daily Express obituary of Martin Amis",
+   "url": "https://www.pressreader.com/uk/daily-express/20230522/282080576199334"
+  },
+  "amis-martin-paris": {
+   "title": "Martin Amis, The Art of Fiction No. 151",
+   "url": "https://www.theparisreview.org/interviews/1156/the-art-of-fiction-no-151-martin-amis"
+  },
+  "amis-martin-times-1998": {
+   "title": "Martin Amis, How I Write, The Times, 1998",
+   "url": "http://web.archive.org/web/20230521063714/https://martinamisweb.com/pre_2006/howamiswrites.htm"
+  },
+  "armstrong-wikipedia": {
+   "title": "Wikipedia, Louis Armstrong",
+   "url": "https://en.wikipedia.org/wiki/Louis_Armstrong"
+  },
+  "asimov-wikipedia": {
+   "title": "Wikipedia, Isaac Asimov",
+   "url": "https://en.wikipedia.org/wiki/Isaac_Asimov"
+  },
+  "austen-letters": {
+   "title": "The Letters of Jane Austen",
+   "url": "https://www.gutenberg.org/ebooks/42078"
+  },
+  "balzac-floyd": {
+   "title": "Juanita Helm Floyd, Women in the Life of Balzac",
+   "url": "https://www.gutenberg.org/ebooks/3164"
+  },
+  "balzac-hanska": {
+   "title": "Balzac, Letters to Madame Hanska",
+   "url": "https://www.gutenberg.org/ebooks/54466"
+  },
+  "balzac-sandars": {
+   "title": "Mary F. Sandars, Honoré de Balzac",
+   "url": "https://www.gutenberg.org/ebooks/9548"
+  },
+  "beattie-paris": {
+   "title": "Ann Beattie, The Art of Fiction No. 209",
+   "url": "https://www.theparisreview.org/interviews/6070/the-art-of-fiction-no-209-ann-beattie"
+  },
+  "beckett-guy-knowlson": {
+   "title": "David Guy, review of James Knowlson, Damned to Fame",
+   "url": "https://davidguy.org/2020/09/24/portrait-of-the-artist-as-nervous-wreck/"
+  },
+  "beckett-imt": {
+   "title": "Irish Medical Times, The last days of Samuel Beckett",
+   "url": "https://www.imt.ie/opinion/guest-posts/the-last-days-of-samuel-beckett-21-04-2010/"
+  },
+  "beckett-vallely": {
+   "title": "Paul Vallely, Samuel Beckett: His life story",
+   "url": "https://paulvallely.com/archive/?p=8630"
+  },
+  "beethoven-own-words": {
+   "title": "Beethoven, the Man and the Artist, as Revealed in His Own Words",
+   "url": "https://www.gutenberg.org/ebooks/3528"
+  },
+  "beethoven-schindler": {
+   "title": "Anton Schindler, Life of Beethoven, ed. Moscheles",
+   "url": "https://www.gutenberg.org/ebooks/39093"
+  },
+  "boswell-boswelliana": {
+   "title": "Boswelliana, with a memoir by Charles Rogers",
+   "url": "https://www.gutenberg.org/ebooks/52163"
+  },
+  "bourgeois-artsy": {
+   "title": "Artsy, The Morning Routines of Famous Artists",
+   "url": "https://www.artsy.net/article/artsy-editorial-morning-routines-famous-artists-andy-warhol-louise-bourgeois"
+  },
+  "bourgeois-methods": {
+   "title": "methods.art, Louise Bourgeois: how they worked",
+   "url": "https://methods.art/painters/bourgeois"
+  },
+  "cather-nasty-women": {
+   "title": "Nasty Women Writers, Willa Cather: A Forever View of the Mountain",
+   "url": "https://www.nastywomenwriters.com/willa-cather-a-forever-view-of-the-mountain/"
+  },
+  "cather-woodress": {
+   "title": "James Woodress, Willa Cather: A Literary Life",
+   "url": "https://cather.unl.edu/life/woodress"
+  },
+  "chopin-niecks": {
+   "title": "Frederick Niecks, Frederick Chopin as a Man and Musician",
+   "url": "https://www.gutenberg.org/ebooks/4973"
+  },
+  "christie-wikipedia": {
+   "title": "Wikipedia, Agatha Christie",
+   "url": "https://en.wikipedia.org/wiki/Agatha_Christie"
+  },
+  "conversation-insomnia": {
+   "title": "A short history of insomnia",
+   "url": "https://theconversation.com/a-short-history-of-insomnia-and-how-we-became-obsessed-with-sleep-211729"
+  },
+  "darwin-life-letters-1": {
+   "title": "Francis Darwin, Life and Letters of Charles Darwin, vol. 1",
+   "url": "https://www.gutenberg.org/ebooks/2087"
+  },
+  "dickens-forster": {
+   "title": "John Forster, The Life of Charles Dickens",
+   "url": "https://www.gutenberg.org/ebooks/25851"
+  },
+  "fellini-chandler": {
+   "title": "Charlotte Chandler, I, Fellini",
+   "url": "https://archive.org/details/ifellini00chan"
+  },
+  "fellini-deepkino": {
+   "title": "DeepKino, Federico Fellini: Maestro of Dreams and Reality",
+   "url": "https://deepkino.com/federico-fellini-maestro-of-dreams-and-reality/"
+  },
+  "fellini-italy-segreta": {
+   "title": "Italy Segreta, At Dinner with Fellini",
+   "url": "https://italysegreta.com/at-dinner-with-fellini/"
+  },
+  "franklin-bruce-1": {
+   "title": "William Cabell Bruce, Benjamin Franklin, Self-Revealed, vol. 1",
+   "url": "https://www.gutenberg.org/ebooks/36896"
+  },
+  "fuller-wikipedia": {
+   "title": "Wikipedia, Buckminster Fuller",
+   "url": "https://en.wikipedia.org/wiki/Buckminster_Fuller"
+  },
+  "goethe-sime": {
+   "title": "James Sime, Life of Johann Wolfgang Goethe",
+   "url": "https://www.gutenberg.org/ebooks/58972"
+  },
+  "gould-stephen-wikipedia": {
+   "title": "Wikipedia, Stephen Jay Gould",
+   "url": "https://en.wikipedia.org/wiki/Stephen_Jay_Gould"
+  },
+  "greene-shakespeare": {
+   "title": "Nicholas Shakespeare, Graham Greene",
+   "url": "https://nicholasshakespeare.com/writing/graham-greene/"
+  },
+  "greene-sinyard": {
+   "title": "Neil Sinyard, The Greene Routine",
+   "url": "https://link.springer.com/chapter/10.1057/9780230535800_5"
+  },
+  "greene-trueheart": {
+   "title": "Charles Trueheart, Graham Greene: Escaping from the Self",
+   "url": "https://www.washingtonpost.com/archive/lifestyle/1988/09/20/in-the-world-of-graham-greene/8bc68edd-483e-41e3-add5-a163bf00287b/"
+  },
+  "greene-velo": {
+   "title": "Velo, Graham Greene and the art of knowing when to put one’s pen down",
+   "url": "https://velo.outsideonline.com/road/road-culture/places-of-cycling-graham-greene-and-the-art-of-knowing-when-to-put-ones-pen-down/"
+  },
+  "hamsun-larsen": {
+   "title": "Hanna Astrup Larsen, Knut Hamsun",
+   "url": "https://www.gutenberg.org/ebooks/36754"
+  },
+  "hawthorne-james": {
+   "title": "Henry James, Hawthorne",
+   "url": "https://www.gutenberg.org/ebooks/18566"
+  },
+  "hawthorne-stearns": {
+   "title": "Frank Preston Stearns, The Life and Genius of Nathaniel Hawthorne",
+   "url": "https://www.gutenberg.org/ebooks/7170"
+  },
+  "hemingway-bianchi": {
+   "title": "Nicole Bianchi, How to Keep a Writing Notebook",
+   "url": "https://nicolebianchi.com/how-to-keep-writing-notebook/"
+  },
+  "highsmith-wikipedia": {
+   "title": "Wikipedia, Patricia Highsmith",
+   "url": "https://en.wikipedia.org/wiki/Patricia_Highsmith"
+  },
+  "huffpost-cigarettes": {
+   "title": "HuffPost, Cigarettes in Literature",
+   "url": "https://www.huffpost.com/entry/post_b_1783288"
+  },
+  "hugo-barnett-smith": {
+   "title": "G. Barnett Smith, Victor Hugo: His Life and Works",
+   "url": "https://www.gutenberg.org/ebooks/37635"
+  },
+  "hugo-drouet": {
+   "title": "Juliette Drouet’s Love-Letters to Victor Hugo",
+   "url": "https://www.gutenberg.org/ebooks/44034"
+  },
+  "james-henry-letters-1": {
+   "title": "The Letters of Henry James, vol. 1",
+   "url": "https://www.gutenberg.org/ebooks/38776"
+  },
+  "james-henry-letters-2": {
+   "title": "The Letters of Henry James, vol. 2",
+   "url": "https://www.gutenberg.org/ebooks/38035"
+  },
+  "james-william-letters-1": {
+   "title": "The Letters of William James, vol. 1",
+   "url": "https://www.gutenberg.org/ebooks/40307"
+  },
+  "james-william-letters-2": {
+   "title": "The Letters of William James, vol. 2",
+   "url": "https://www.gutenberg.org/ebooks/38091"
+  },
+  "johnson-boswell": {
+   "title": "James Boswell, Life of Johnson (Osgood edition)",
+   "url": "https://www.gutenberg.org/ebooks/1564"
+  },
+  "kant-de-quincey": {
+   "title": "Thomas De Quincey, The Last Days of Immanuel Kant",
+   "url": "https://www.gutenberg.org/ebooks/6147"
+  },
+  "larkin-wikipedia": {
+   "title": "Wikipedia, Philip Larkin",
+   "url": "https://en.wikipedia.org/wiki/Philip_Larkin"
+  },
+  "lynch-huck": {
+   "title": "Huck, Ideas were everything to David Lynch",
+   "url": "https://www.huckmag.com/article/ideas-were-everything-to-david-lynch"
+  },
+  "lynch-marie-claire": {
+   "title": "Marie Claire interview with David Lynch, 1997",
+   "url": "http://www.lynchnet.com/mcdl.html"
+  },
+  "lynch-open-culture": {
+   "title": "Open Culture, David Lynch Explains How Simple Daily Habits Enhance His Creativity",
+   "url": "https://www.openculture.com/2020/11/david-lynch-explains-how-simple-daily-habits-enhance-his-creativity.html"
+  },
+  "mccullers-npr-cocktails": {
+   "title": "NPR, Great American Writers and Their Cocktails",
+   "url": "https://www.npr.org/2006/12/15/6624971/great-american-writers-and-their-cocktails"
+  },
+  "mead-loc": {
+   "title": "Library of Congress, Margaret Mead as a Cultural Commentator",
+   "url": "https://www.loc.gov/exhibits/mead/oneworld-comment.html"
+  },
+  "mead-time": {
+   "title": "Time, Margaret Mead Today: Mother to the World",
+   "url": "https://time.com/archive/6634006/behavior-margaret-mead-today-mother-to-the-world/"
+  },
+  "melville-weaver": {
+   "title": "Raymond Weaver, Herman Melville, Mariner and Mystic",
+   "url": "https://www.gutenberg.org/ebooks/50461"
+  },
+  "miller-arthur-carroll": {
+   "title": "Jim Carroll’s Blog, on the documentary by Rebecca Miller",
+   "url": "https://www.jimcarrollsblog.com/blog/2022/9/8/the-unwritten-the-unspoken-and-the-unspeakablenbsparthur-millers-fruitful-conflicts"
+  },
+  "miller-arthur-studio": {
+   "title": "Arthur Miller website, Studio",
+   "url": "https://www.arthurmiller.org/studio/"
+  },
+  "miller-henry-ejas": {
+   "title": "European Journal of American Studies, review of Arthur Hoyle, The Unknown Henry Miller",
+   "url": "https://journals.openedition.org/ejas/11176"
+  },
+  "miller-henry-huffpost": {
+   "title": "HuffPost, Henry Miller: The Last Days",
+   "url": "https://www.huffpost.com/entry/henry-miller-the-last-days_b_4454628"
+  },
+  "miller-henry-valentine": {
+   "title": "Valentine Miller, Henry Miller: Biography",
+   "url": "https://henrymiller.info/bio/bio.html"
+  },
+  "mozart-jahn-3": {
+   "title": "Otto Jahn, Life of Mozart, vol. 3",
+   "url": "https://www.gutenberg.org/ebooks/43413"
+  },
+  "mozart-nohl": {
+   "title": "Louis Nohl, Life of Mozart",
+   "url": "https://www.gutenberg.org/ebooks/67828"
+  },
+  "mozart-own-words": {
+   "title": "Mozart, the Man and the Artist, as Revealed in His Own Words",
+   "url": "https://www.gutenberg.org/ebooks/4042"
+  },
+  "munro-creative-echo": {
+   "title": "The Creative Echo, Alice Munro on Her Writing Routine",
+   "url": "https://thecreativeecho.com/alice-munro/"
+  },
+  "munro-flavorwire": {
+   "title": "Flavorwire, 25 Inspiring Alice Munro Quotes on Writing",
+   "url": "https://www.flavorwire.com/583952/25-inspiring-alice-munro-quotes-on-writing"
+  },
+  "munro-paris": {
+   "title": "Alice Munro, The Art of Fiction No. 137, reprinted",
+   "url": "https://www.theparisreview.org/interviews/1791/the-art-of-fiction-no-137-alice-munro"
+  },
+  "prose-how-i-write": {
+   "title": "How I Write, Francine Prose",
+   "url": "https://howiwrite.substack.com/p/francine-prose-how-to-read-like-a"
+  },
+  "prose-student-life": {
+   "title": "Student Life, Author Francine Prose discusses her passion for writing",
+   "url": "https://www.studlife.com/scene/2010/12/01/author-francine-prose-discusses-her-passion-for-writing"
+  },
+  "prose-vqr": {
+   "title": "VQR, An Interview with Francine Prose",
+   "url": "https://www.vqronline.org/interviews-special-projects/interview-francine-prose"
+  },
+  "rachmaninoff-piano-world": {
+   "title": "Memoirs of the Rachmaninoff family, translated in the Piano World forum",
+   "url": "https://forum.pianoworld.com/ubbthreads.php/topics/417667/rachmaninoff-memoirs.html"
+  },
+  "rachmaninoff-tonhalle": {
+   "title": "Tonhalle-Orchester Zürich, Between Steinway and Motorboat",
+   "url": "https://tonhalle-orchester.ch/en/news/rachmaninow-in-der-schweiz"
+  },
+  "rand-peikoff": {
+   "title": "Leonard Peikoff, My Thirty Years with Ayn Rand",
+   "url": "https://aynrand.org/novels/the-voice-of-reason"
+  },
+  "rand-sures-7": {
+   "title": "Mary Ann Sures, Facets of Ayn Rand, part 7",
+   "url": "https://new-ideal.aynrand.org/p/facets-of-ayn-rand-part-7"
+  },
+  "rice-playboy": {
+   "title": "Playboy interview with Anne Rice, 1993",
+   "url": "https://scrapsfromtheloft.com/books/anne-rice-playboy-interview-1993/"
+  },
+  "rice-rolling-stone": {
+   "title": "Rolling Stone, Anne Rice: The Extended 1995 Interview",
+   "url": "https://www.rollingstone.com/culture/culture-features/anne-rice-interview-mikal-gilmore-1270783/"
+  },
+  "rice-windy-city": {
+   "title": "Windy City Times, Anne Rice on vampires, Tab and her gay son",
+   "url": "https://www.windycitytimes.com/lgbt/Anne-Rice-on-vampires-Tab-and-her-gay-son/30599.html"
+  },
+  "robinson-goodreads": {
+   "title": "Goodreads, Interview with Marilynne Robinson",
+   "url": "https://www.goodreads.com/interviews/show/983.Marilynne_Robinson"
+  },
+  "robinson-image": {
+   "title": "Image Journal, A Conversation with Marilynne Robinson",
+   "url": "https://imagejournal.org/article/conversation-marilynne-robinson/"
+  },
+  "robinson-paris": {
+   "title": "Marilynne Robinson, The Art of Fiction, excerpts",
+   "url": "https://www.theparisreview.org/interviews/5863/the-art-of-fiction-no-198-marilynne-robinson"
+  },
+  "robinson-sun-valley": {
+   "title": "Sun Valley Magazine, Idaho’s Own",
+   "url": "https://sunvalleymag.com/articles/idahos-own/"
+  },
+  "sand-doumic": {
+   "title": "René Doumic, George Sand",
+   "url": "https://www.gutenberg.org/ebooks/138"
+  },
+  "sand-flaubert-letters": {
+   "title": "The George Sand–Gustave Flaubert Letters",
+   "url": "https://www.gutenberg.org/ebooks/5115"
+  },
+  "sand-thomas": {
+   "title": "Bertha Thomas, George Sand",
+   "url": "https://www.gutenberg.org/ebooks/28209"
+  },
+  "satie-wikipedia": {
+   "title": "Wikipedia, Erik Satie",
+   "url": "https://en.wikipedia.org/wiki/Erik_Satie"
+  },
+  "shostakovich-wikipedia": {
+   "title": "Wikipedia, Dmitri Shostakovich",
+   "url": "https://en.wikipedia.org/wiki/Dmitri_Shostakovich"
+  },
+  "sitwell-hrc": {
+   "title": "Harry Ransom Center, Edith Sitwell Collection",
+   "url": "https://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00370"
+  },
+  "sitwell-lrb": {
+   "title": "London Review of Books, No False Modesty: Edith Sitwell",
+   "url": "https://www.lrb.co.uk/v33/n20/rosemary-hill/no-false-modesty"
+  },
+  "sitwell-time": {
+   "title": "Time, Genius in a Wimple",
+   "url": "https://content.time.com/time/magazine/article/0,9171,891188,00.html"
+  },
+  "tchaikovsky-modeste": {
+   "title": "Modeste Tchaikovsky, The Life and Letters of Peter Ilich Tchaikovsky",
+   "url": "https://www.gutenberg.org/ebooks/45259"
+  },
+  "tolstoy-chertkov": {
+   "title": "V. G. Chertkov, The Last Days of Tolstoy",
+   "url": "https://www.gutenberg.org/ebooks/40260"
+  },
+  "tolstoy-journal": {
+   "title": "The Journal of Leo Tolstoi, 1895–1899",
+   "url": "https://www.gutenberg.org/ebooks/46272"
+  },
+  "trollope-autobiography": {
+   "title": "Anthony Trollope, An Autobiography",
+   "url": "https://www.gutenberg.org/ebooks/5978"
+  },
+  "twain-art-of-manliness": {
+   "title": "The Art of Manliness, The Pocket Notebooks of 20 Famous Men",
+   "url": "https://www.artofmanliness.com/articles/the-pocket-notebooks-of-20-famous-men/"
+  },
+  "twain-paine": {
+   "title": "Albert Bigelow Paine, Mark Twain: A Biography",
+   "url": "https://www.gutenberg.org/ebooks/2988"
+  },
+  "vangogh-letters": {
+   "title": "The Letters of a Post-Impressionist: Vincent van Gogh",
+   "url": "https://www.gutenberg.org/ebooks/40393"
+  },
+  "voltaire-tallentyre": {
+   "title": "S. G. Tallentyre, The Life of Voltaire",
+   "url": "https://www.gutenberg.org/ebooks/56476"
+  },
+  "vqr-writer-insomniac": {
+   "title": "“On the Edge of an Abyss”: The Writer as Insomniac",
+   "url": "https://www.vqronline.org/autumn-1990/edge-abyss-writer-insomniac"
+  },
+  "wallace-chicago-reader": {
+   "title": "Chicago Reader, A portrait of David Foster Wallace as a midwestern author",
+   "url": "https://www.chicagoreader.com/gyrobase/dt-max-biography-of-david-foster-wallace/Content?oid=7303700"
+  },
+  "wallace-five-dials": {
+   "title": "Five Dials no. 10, Celebrating the Life and Work of David Foster Wallace",
+   "url": "https://wp.penguin.co.uk/wp-content/uploads/2024/03/fivedials_no10.pdf"
+  },
+  "wallace-mcsweeneys": {
+   "title": "McSweeney’s, Memories of David Foster Wallace",
+   "url": "https://www.mcsweeneys.net/pages/memories-of-david-foster-wallace"
+  },
+  "wallace-sothebys": {
+   "title": "Sotheby’s, correspondence of David Foster Wallace",
+   "url": "https://www.sothebys.com/en/buy/auction/2025/fine-books-and-manuscripts-part-2/wallace-david-foster-a-highly-intimate-collection"
+  },
+  "writers-write-addictions": {
+   "title": "Writers Write, 58 Famous Writers and Their Addictions",
+   "url": "https://www.writerswrite.co.za/58-famous-writers-and-their-addictions/"
+  }
+ },
  "people": [
   {
    "id": "abbey",
@@ -639,6 +1085,66 @@ window.RITUALS = {
     "bath": {
      "value": 1,
      "detail": null
+    },
+    "bed": {
+     "value": 1,
+     "detail": "Likes to lie on the bed and write",
+     "source": "allen-wapo-1980"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Got the children off to school",
+     "source": "allen-npr-2015"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "Seven days a week",
+     "source": "allen-sun-notebook"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Treadmill",
+     "source": "allen-npr-2015"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Walks with his wife",
+     "source": "allen-npr-2015"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Evenings out with friends",
+     "source": "allen-sun-notebook"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Evenings out with friends",
+     "source": "allen-sun-notebook"
+    },
+    "late_riser": {
+     "value": 0,
+     "detail": "Up by 8:00, usually earlier",
+     "source": "allen-wapo-1980"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Practises the clarinet daily",
+     "source": "allen-irish-times"
+    },
+    "night_worker": {
+     "value": 0,
+     "detail": "Stops at 18:00",
+     "source": "allen-irish-times"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Marks ideas down and throws them into a drawer",
+     "source": "allen-raskin"
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Watches ball games",
+     "source": "allen-npr-2015"
     },
     "walk": {
      "value": 1,
@@ -991,6 +1497,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Kept office hours but thought two hours of real writing a very good day.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "A dedicated drinker",
+     "source": "amis-martin-city-journal"
+    },
     "away": {
      "value": 1,
      "detail": null
@@ -999,13 +1510,43 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "coffee": {
+     "value": 1,
+     "detail": "Lots of it while writing",
+     "source": "amis-martin-times-1998"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Literary editor of the New Statesman in his twenties",
+     "source": "amis-martin-express"
+    },
     "every_day": {
      "value": 0,
      "detail": "On weekdays"
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Tennis",
+     "source": "amis-martin-paris"
+    },
+    "long_break": {
+     "value": 0,
+     "detail": "Did not stop for lunch",
+     "source": "amis-martin-times-1998"
+    },
+    "night_worker": {
+     "value": 0,
+     "detail": "From 10:30 to mid-afternoon",
+     "source": "amis-martin-times-1998"
+    },
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Could not give it up while writing",
+     "source": "amis-martin-times-1998"
     }
    },
    "routines": [
@@ -1215,6 +1756,11 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Lived on the road with a strict ritual of home remedies before and after every show.",
    "facts": {
+    "away": {
+     "value": 1,
+     "detail": "On tour, with more than 300 performances a year",
+     "source": "armstrong-wikipedia"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": null
@@ -1274,6 +1820,31 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Kept the hours of his father’s candy store all his life.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Did not drink",
+     "source": "asimov-wikipedia"
+    },
+    "alone": {
+     "value": 1,
+     "detail": "His own secretary, typist and proofreader",
+     "source": "asimov-wikipedia"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Wrote in his attic",
+     "source": "asimov-wikipedia"
+    },
+    "bed": {
+     "value": 0,
+     "detail": "Wrote at an electric typewriter",
+     "source": "asimov-wikipedia"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Taught biochemistry until 1958",
+     "source": "asimov-wikipedia"
+    },
     "early_riser": {
      "value": 1,
      "detail": "At 5:00"
@@ -1281,6 +1852,11 @@ window.RITUALS = {
     "every_day": {
      "value": 1,
      "detail": null
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "A literary dining club",
+     "source": "asimov-wikipedia"
     },
     "late_riser": {
      "value": 0,
@@ -1491,6 +2067,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote in the family sitting room, hiding her pages whenever a visitor came.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Wine, once too much by her own account",
+     "source": "austen-letters"
+    },
     "alone": {
      "value": 0,
      "detail": "Wrote in the shared sitting room"
@@ -2336,6 +2917,16 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Got up at one in the morning and wrote for over thirteen hours on black coffee.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "A glass or two of Vouvray with dinner",
+     "source": "balzac-sandars"
+    },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Spells of insomnia while he worked",
+     "source": "balzac-hanska"
+    },
     "bath": {
      "value": 1,
      "detail": null
@@ -2355,6 +2946,11 @@ window.RITUALS = {
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "His servant Auguste brought the coffee",
+     "source": "balzac-hanska"
     },
     "late_bed": {
      "value": 0,
@@ -2379,6 +2975,16 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "Broke off only for a nap"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Asked Madame Hanska for some for his breakfast",
+     "source": "balzac-hanska"
+    },
+    "tobacco": {
+     "value": 0,
+     "detail": "Could not stand it in any form",
+     "source": "balzac-floyd"
     },
     "walk": {
      "value": 1,
@@ -2738,6 +3344,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "A night person who likes to write between midnight and three.",
    "facts": {
+    "day_job": {
+     "value": 1,
+     "detail": "Taught at the University of Virginia",
+     "source": "beattie-paris"
+    },
     "early_riser": {
      "value": 0,
      "detail": "Feels awake only in the evening"
@@ -2927,6 +3538,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "Isolated in his room"
     },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Insomnia since his youth",
+     "source": "beckett-guy-knowlson"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Lectured in Paris and Dublin for a short time",
+     "source": "beckett-vallely"
+    },
     "early_bed": {
      "value": 0,
      "detail": null
@@ -2934,6 +3555,16 @@ window.RITUALS = {
     "early_riser": {
      "value": 0,
      "detail": "Up in the early afternoon"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Cricket, golf and tennis when young",
+     "source": "beckett-guy-knowlson"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Met them for coffee in his neighbourhood",
+     "source": "beckett-vallely"
     },
     "goes_out": {
      "value": 1,
@@ -2946,6 +3577,11 @@ window.RITUALS = {
     "late_riser": {
      "value": 1,
      "detail": "Early afternoon"
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Rugby on television",
+     "source": "beckett-imt"
     },
     "walk": {
      "value": 1,
@@ -2978,6 +3614,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Wine with food and a beer after supper"
     },
+    "away": {
+     "value": 0,
+     "detail": "Worked at his writing table at home, with short walks",
+     "source": "beethoven-schindler"
+    },
     "bath": {
      "value": 1,
      "detail": null
@@ -2997,6 +3638,11 @@ window.RITUALS = {
     "early_riser": {
      "value": 1,
      "detail": "Up at dawn"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "His motto was no day without a line",
+     "source": "beethoven-own-words"
     },
     "friends": {
      "value": 1,
@@ -3661,6 +4307,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Lay in bed until the maid had lit the fire, then read for an hour over breakfast.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Resolved again and again to drink less wine",
+     "source": "boswell-boswelliana"
+    },
     "early_riser": {
      "value": 0,
      "detail": "Woken at 8:00, and stayed in bed"
@@ -3825,6 +4476,11 @@ window.RITUALS = {
    "field": "Visual art",
    "summary": "Turned her insomnia into drawings, made in bed to music or traffic noise.",
    "facts": {
+    "away": {
+     "value": 1,
+     "detail": "A studio in Brooklyn",
+     "source": "bourgeois-artsy"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": null
@@ -3832,6 +4488,11 @@ window.RITUALS = {
     "bed": {
      "value": 1,
      "detail": "Drew propped up in bed"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Artists came to her house on Sundays",
+     "source": "bourgeois-methods"
     },
     "music": {
      "value": 1,
@@ -3844,6 +4505,11 @@ window.RITUALS = {
     "notes": {
      "value": 1,
      "detail": null
+    },
+    "tea": {
+     "value": 1,
+     "detail": "In the morning, with jam from the jar",
+     "source": "bourgeois-artsy"
     }
    },
    "routines": [
@@ -4092,8 +4758,9 @@ window.RITUALS = {
      "detail": null
     },
     "household": {
-     "value": 0,
-     "detail": "Did her own housekeeping"
+     "value": 1,
+     "detail": "A French cook, for many years",
+     "source": "cather-woodress"
     },
     "long_break": {
      "value": 0,
@@ -4103,9 +4770,19 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "night_worker": {
+     "value": 0,
+     "detail": "Always in the mornings",
+     "source": "cather-woodress"
+    },
     "notes": {
      "value": 0,
      "detail": "Shut work out of her mind when not writing"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Wrote in a tent in a meadow to get away from her hotel",
+     "source": "cather-nasty-women"
     },
     "walk": {
      "value": 1,
@@ -4272,6 +4949,21 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at home"
     },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Complained of bad dreams and sleeplessness",
+     "source": "chopin-niecks"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "In the morning in Vienna; none while ill in 1839",
+     "source": "chopin-niecks"
+    },
+    "drugs": {
+     "value": 1,
+     "detail": "Drops of opium on sugar when he was ill",
+     "source": "chopin-niecks"
+    },
     "early_riser": {
      "value": 0,
      "detail": "Got up late"
@@ -4279,6 +4971,11 @@ window.RITUALS = {
     "family": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "A servant",
+     "source": "chopin-niecks"
     },
     "late_riser": {
      "value": 1,
@@ -4402,6 +5099,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote in short bursts on any steady table and felt embarrassed to be seen doing it.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Disliked the taste",
+     "source": "christie-wikipedia"
+    },
     "alone": {
      "value": 1,
      "detail": "Slipped away and shut the door"
@@ -4414,9 +5116,44 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "day_job": {
+     "value": 1,
+     "detail": "Dispensed medicines in hospitals in both world wars",
+     "source": "christie-wikipedia"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Surfed on her travels",
+     "source": "christie-wikipedia"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Theatres and concerts",
+     "source": "christie-wikipedia"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Concerts and the piano",
+     "source": "christie-wikipedia"
+    },
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "reading": {
+     "value": 1,
+     "detail": "A keen reader all her life",
+     "source": "christie-wikipedia"
+    },
+    "screen": {
+     "value": 0,
+     "detail": "Disliked cinemas",
+     "source": "christie-wikipedia"
+    },
+    "tobacco": {
+     "value": 0,
+     "detail": "Did not like smoking",
+     "source": "christie-wikipedia"
     }
    },
    "routines": [
@@ -4711,9 +5448,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "Weekdays and Sundays were alike",
+     "source": "darwin-life-letters-1"
+    },
     "family": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "A butler and other servants",
+     "source": "darwin-life-letters-1"
     },
     "letters": {
      "value": 1,
@@ -4738,6 +5485,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Finished at 17:30"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Wrote down at once any fact that spoke against his theory",
+     "source": "darwin-life-letters-1"
     },
     "reading": {
      "value": 1,
@@ -5271,6 +6023,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Kept office hours in total silence, then walked for three hours.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Sherry, punch and champagne",
+     "source": "dickens-forster"
+    },
     "alone": {
      "value": 1,
      "detail": "With an extra door against noise"
@@ -5278,6 +6035,11 @@ window.RITUALS = {
     "away": {
      "value": 0,
      "detail": "Worked at home"
+    },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Got up and walked until sunrise",
+     "source": "dickens-forster"
     },
     "bed": {
      "value": 0,
@@ -5311,6 +6073,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Relaxed in the evening"
     },
+    "notes": {
+     "value": 1,
+     "detail": "A book of memoranda with ideas for novels",
+     "source": "dickens-forster"
+    },
     "quiet": {
      "value": 1,
      "detail": null
@@ -5318,6 +6085,16 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "Ate with his family, barely speaking"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "A cup at breakfast",
+     "source": "dickens-forster"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Cigars and cigarettes",
+     "source": "dickens-forster"
     },
     "walk": {
      "value": 1,
@@ -6043,6 +6820,11 @@ window.RITUALS = {
     "tea": {
      "value": 1,
      "detail": "Served at the office"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Named among writers who smoked",
+     "source": "huffpost-cigarettes"
     }
    },
    "routines": [
@@ -6714,6 +7496,11 @@ window.RITUALS = {
    "field": "Film and stage",
    "summary": "Up at six, wandering around the house, and on the telephone to friends by seven.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Liked the wine bars near his home",
+     "source": "fellini-italy-segreta"
+    },
     "alone": {
      "value": 0,
      "detail": "Preferred the company of film-making to writing alone"
@@ -6730,9 +7517,24 @@ window.RITUALS = {
      "value": 1,
      "detail": "Up at 6:00"
     },
+    "friends": {
+     "value": 1,
+     "detail": "Long lunches with friends",
+     "source": "fellini-chandler"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Restaurants and wine bars",
+     "source": "fellini-italy-segreta"
+    },
     "late_riser": {
      "value": 0,
      "detail": null
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Drew his dreams in notebooks",
+     "source": "fellini-deepkino"
     }
    },
    "routines": [
@@ -6760,6 +7562,16 @@ window.RITUALS = {
     "alcohol": {
      "value": 1,
      "detail": "Came to think he needed it to write"
+    },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Made worse by drink and depression",
+     "source": "vqr-writer-insomniac"
+    },
+    "drugs": {
+     "value": 1,
+     "detail": "Barbiturates to sleep",
+     "source": "vqr-writer-insomniac"
     },
     "early_bed": {
      "value": 0,
@@ -7109,6 +7921,16 @@ window.RITUALS = {
    "field": "Science",
    "summary": "Drew up an ideal timetable for the day, and admitted that he often failed to keep it.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Madeira, in moderation",
+     "source": "franklin-bruce-1"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "Praised it as a luxury",
+     "source": "writers-write-addictions"
+    },
     "day_job": {
      "value": 1,
      "detail": "Ran a printing business"
@@ -7144,6 +7966,16 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "tea": {
+     "value": 1,
+     "detail": "With Madame Brillon near Paris",
+     "source": "franklin-bruce-1"
+    },
+    "tobacco": {
+     "value": 0,
+     "detail": "Said at 81 that he had never used it",
+     "source": "franklin-bruce-1"
     }
    },
    "routines": [
@@ -7492,6 +8324,21 @@ window.RITUALS = {
    "field": "Architecture",
    "summary": "Trained himself to nap for thirty minutes after every six hours of work.",
    "facts": {
+    "alone": {
+     "value": 0,
+     "detail": "Built domes and models with students",
+     "source": "fuller-wikipedia"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Professor at Southern Illinois University",
+     "source": "fuller-wikipedia"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Kept copies of all of them",
+     "source": "fuller-wikipedia"
+    },
     "nap": {
      "value": 1,
      "detail": "Half an hour after every six hours of work"
@@ -7503,6 +8350,11 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Long walks around Chicago in 1927",
+     "source": "fuller-wikipedia"
     }
    },
    "routines": [
@@ -7840,7 +8692,48 @@ window.RITUALS = {
    "profession": "Writer",
    "field": "Writing",
    "summary": "Wrote all day when young; in old age only the early hours were any use.",
-   "facts": {},
+   "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Wine; halved it in his early years at Weimar",
+     "source": "goethe-sime"
+    },
+    "alone": {
+     "value": 0,
+     "detail": "Dictated some of his works and letters",
+     "source": "goethe-sime"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "An enthusiastic coffee drinker",
+     "source": "writers-write-addictions"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Member of the Privy Council at Weimar",
+     "source": "goethe-sime"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Riding and fencing",
+     "source": "goethe-sime"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Wrote or dictated a huge number",
+     "source": "goethe-sime"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Flute, and later the cello",
+     "source": "goethe-sime"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "One of his daily pleasures at Weimar",
+     "source": "goethe-sime"
+    }
+   },
    "routines": [
     {
      "id": "goethe-1",
@@ -8101,6 +8994,11 @@ window.RITUALS = {
    "field": "Science",
    "summary": "Worked all the time and insisted that it was not work.",
    "facts": {
+    "day_job": {
+     "value": 1,
+     "detail": "Professor at Harvard and museum curator",
+     "source": "gould-stephen-wikipedia"
+    },
     "every_day": {
      "value": 1,
      "detail": null
@@ -8116,6 +9014,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Worked nights and weekends"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Liked city walks",
+     "source": "gould-stephen-wikipedia"
     }
    },
    "routines": [
@@ -8411,6 +9314,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote two books at once, one in the morning and one in the afternoon, with the help of Benzedrine.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Whisky, and a martini before lunch",
+     "source": "greene-shakespeare"
+    },
     "alone": {
      "value": 1,
      "detail": "In a studio with a secret address"
@@ -8427,9 +9335,64 @@ window.RITUALS = {
      "value": 1,
      "detail": "Benzedrine twice a day while writing two books"
     },
+    "early_riser": {
+     "value": 1,
+     "detail": "At about 6:30",
+     "source": "greene-sinyard"
+    },
+    "every_day": {
+     "value": 0,
+     "detail": "Five days a week",
+     "source": "greene-velo"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Dinner with friends",
+     "source": "greene-trueheart"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Lunch at Chez Félix in Antibes",
+     "source": "greene-trueheart"
+    },
+    "late_riser": {
+     "value": 0,
+     "detail": null,
+     "source": "greene-sinyard"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "After his morning’s writing",
+     "source": "greene-trueheart"
+    },
+    "long_break": {
+     "value": 1,
+     "detail": "From late morning until he revised in the evening",
+     "source": "greene-trueheart"
+    },
+    "nap": {
+     "value": 1,
+     "detail": "In the afternoon",
+     "source": "greene-trueheart"
+    },
+    "night_worker": {
+     "value": 0,
+     "detail": "Wrote for two hours after getting up",
+     "source": "greene-sinyard"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "A diary of his dreams",
+     "source": "greene-trueheart"
+    },
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "reading": {
+     "value": 1,
+     "detail": "In the afternoon",
+     "source": "greene-trueheart"
     }
    },
    "routines": [
@@ -8454,9 +9417,29 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Woke after two hours of sleep and wrote in the dark without lighting a lamp.",
    "facts": {
+    "alone": {
+     "value": 1,
+     "detail": "Alone in his cottage all day, except for meals",
+     "source": "hamsun-larsen"
+    },
+    "away": {
+     "value": 1,
+     "detail": "An old herders’ cottage was his workroom",
+     "source": "hamsun-larsen"
+    },
     "bed": {
      "value": 1,
      "detail": "With pencil and paper beside him"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Meals and evenings with his wife and four children",
+     "source": "hamsun-larsen"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Talked with his guests after supper",
+     "source": "hamsun-larsen"
     },
     "nap": {
      "value": 1,
@@ -8469,6 +9452,16 @@ window.RITUALS = {
     "notes": {
      "value": 1,
      "detail": null
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Nobody was allowed near his workroom",
+     "source": "hamsun-larsen"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "A pipe after supper",
+     "source": "hamsun-larsen"
     }
    },
    "routines": [
@@ -8493,6 +9486,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Shut himself in his study until early afternoon, and wrote only in autumn and winter.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Champagne and claret with a friend",
+     "source": "hawthorne-stearns"
+    },
     "alone": {
      "value": 1,
      "detail": "Needed several hours of solitude"
@@ -8520,6 +9518,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Read aloud to his wife in the evening"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Filled notebooks with small observations",
+     "source": "hawthorne-james"
     },
     "quiet": {
      "value": 1,
@@ -8736,6 +9739,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Nobody to disturb him at that hour"
     },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Chronic insomnia",
+     "source": "vqr-writer-insomniac"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
@@ -8759,6 +9767,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Worked in the morning only"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Always carried a notebook",
+     "source": "hemingway-bianchi"
     },
     "social_break": {
      "value": 0,
@@ -8849,9 +9862,24 @@ window.RITUALS = {
      "value": 1,
      "detail": "A mug beside her while writing"
     },
+    "day_job": {
+     "value": 1,
+     "detail": "Wrote for comic books in the 1940s",
+     "source": "highsmith-wikipedia"
+    },
     "every_day": {
      "value": 1,
      "detail": null
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Wrote often to friends in Europe and America",
+     "source": "highsmith-wikipedia"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Read widely",
+     "source": "highsmith-wikipedia"
     },
     "tobacco": {
      "value": 1,
@@ -9266,6 +10294,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at home"
     },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Named among writers with insomnia",
+     "source": "conversation-insomnia"
+    },
     "bath": {
      "value": 1,
      "detail": null
@@ -9278,6 +10311,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Freshly made, with a letter from his mistress"
     },
+    "early_bed": {
+     "value": 1,
+     "detail": "Always at 22:00",
+     "source": "hugo-barnett-smith"
+    },
     "early_riser": {
      "value": 1,
      "detail": "At dawn, woken by a gunshot"
@@ -9289,6 +10327,16 @@ window.RITUALS = {
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "A cook at Marine Terrace",
+     "source": "hugo-drouet"
+    },
+    "late_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "hugo-barnett-smith"
     },
     "late_riser": {
      "value": 0,
@@ -9449,9 +10497,19 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "Servants",
+     "source": "james-henry-letters-1"
+    },
     "long_break": {
      "value": 1,
      "detail": "From lunch until the evening"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "A flat pocket notebook",
+     "source": "james-henry-letters-2"
     },
     "reading": {
      "value": 1,
@@ -9460,6 +10518,11 @@ window.RITUALS = {
     "tea": {
      "value": 1,
      "detail": "In the afternoon"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Named among writers who smoked",
+     "source": "huffpost-cigarettes"
     },
     "walk": {
      "value": 1,
@@ -9606,6 +10669,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "Moderately, with a cocktail before dinner"
     },
+    "alone": {
+     "value": 0,
+     "detail": "Dictated to his wife to spare his eyes",
+     "source": "james-william-letters-1"
+    },
+    "away": {
+     "value": 0,
+     "detail": "In his library at home",
+     "source": "james-william-letters-2"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": null
@@ -9626,17 +10699,57 @@ window.RITUALS = {
      "value": 0,
      "detail": "Kept no regular schedule"
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Gymnasium, as a student",
+     "source": "james-william-letters-1"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Evenings at home",
+     "source": "james-william-letters-2"
+    },
+    "household": {
+     "value": 1,
+     "detail": "His wife carried the housekeeping",
+     "source": "james-william-letters-1"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Always had letters and postcards to write",
+     "source": "james-william-letters-2"
+    },
     "nap": {
      "value": 1,
      "detail": "From 14:00 to 15:00 in later years"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Jotted in a notebook",
+     "source": "james-william-letters-2"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Shut himself in his library, or in a room under the roof",
+     "source": "james-william-letters-2"
     },
     "reading": {
      "value": 1,
      "detail": null
     },
+    "tea": {
+     "value": 1,
+     "detail": "With his wife at the window",
+     "source": "james-william-letters-2"
+    },
     "tobacco": {
      "value": 0,
      "detail": "Stopped in his mid-thirties, apart from an occasional cigar"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Before tea, as a student",
+     "source": "james-william-letters-1"
     }
    },
    "routines": [
@@ -9661,6 +10774,16 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Talked with visitors all morning, went out at four and seldom came home before two.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Drank no wine for long periods, and none in later life",
+     "source": "johnson-boswell"
+    },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Complained of sleepless nights",
+     "source": "johnson-boswell"
+    },
     "early_bed": {
      "value": 0,
      "detail": null
@@ -9676,6 +10799,11 @@ window.RITUALS = {
     "goes_out": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "His servant, Francis Barber",
+     "source": "johnson-boswell"
     },
     "late_bed": {
      "value": 1,
@@ -10635,6 +11763,21 @@ window.RITUALS = {
      "value": 1,
      "detail": "Good wine with lunch"
     },
+    "away": {
+     "value": 0,
+     "detail": "Worked in his study at home",
+     "source": "kant-de-quincey"
+    },
+    "bad_sleep": {
+     "value": 0,
+     "detail": "Usually fell asleep at once",
+     "source": "kant-de-quincey"
+    },
+    "coffee": {
+     "value": 0,
+     "detail": "Avoided it until the last year of his life",
+     "source": "kant-de-quincey"
+    },
     "day_job": {
      "value": 1,
      "detail": "Lecturer at the university"
@@ -10962,6 +12105,16 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Writes two thousand words every day of the year, including his birthday.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Sober since; drank heavily in the 1980s",
+     "source": "writers-write-addictions"
+    },
+    "drugs": {
+     "value": 0,
+     "detail": "Sober since; many drugs in the 1980s",
+     "source": "writers-write-addictions"
+    },
     "every_day": {
      "value": 1,
      "detail": null
@@ -11157,9 +12310,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Cooked and washed up himself"
     },
+    "music": {
+     "value": 1,
+     "detail": "Reviewed jazz records for ten years",
+     "source": "larkin-wikipedia"
+    },
     "screen": {
      "value": 1,
      "detail": null
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Named among writers who smoked",
+     "source": "huffpost-cigarettes"
     }
    },
    "routines": [
@@ -11543,9 +12706,19 @@ window.RITUALS = {
    "field": "Film and stage",
    "summary": "Went to the same diner at half past two for seven years and wrote down ideas on napkins.",
    "facts": {
+    "away": {
+     "value": 0,
+     "detail": "A studio at his home",
+     "source": "lynch-huck"
+    },
     "coffee": {
      "value": 1,
      "detail": "Four to seven cups with a lot of sugar"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Dinner by the fire with his girlfriend",
+     "source": "lynch-marie-claire"
     },
     "goes_out": {
      "value": 1,
@@ -11558,6 +12731,11 @@ window.RITUALS = {
     "quiet": {
      "value": 0,
      "detail": "Collected ideas in a busy diner"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "With his first cappuccino",
+     "source": "lynch-open-culture"
     }
    },
    "routines": [
@@ -12627,6 +13805,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "tea": {
+     "value": 1,
+     "detail": "Hot tea with sherry from a flask",
+     "source": "mccullers-npr-cocktails"
+    },
     "walk": {
      "value": 1,
      "detail": "A long one in the afternoon"
@@ -12654,6 +13837,21 @@ window.RITUALS = {
    "field": "Science",
    "summary": "Wrote a thousand words before breakfast and could not bear empty time.",
    "facts": {
+    "alone": {
+     "value": 0,
+     "detail": "15 assistants in her office",
+     "source": "mead-time"
+    },
+    "away": {
+     "value": 1,
+     "detail": "An office in the tower of the museum",
+     "source": "mead-loc"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Curator at the American Museum of Natural History",
+     "source": "mead-loc"
+    },
     "early_riser": {
      "value": 1,
      "detail": "At 5:00"
@@ -12661,6 +13859,11 @@ window.RITUALS = {
     "late_riser": {
      "value": 0,
      "detail": null
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Carried a notebook everywhere",
+     "source": "mead-loc"
     }
    },
    "routines": [
@@ -12685,6 +13888,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Fed the horse and the cow, wrote until someone knocked at half past two, then fed them again.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Offered to share brandy with Hawthorne; stout in London",
+     "source": "melville-weaver"
+    },
     "alone": {
      "value": 1,
      "detail": "In his work room"
@@ -12716,6 +13924,11 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "One stretch until 14:30"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Took it up on his first voyage",
+     "source": "melville-weaver"
     }
    },
    "routines": [
@@ -12996,6 +14209,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Went to his studio every morning, wrote, and tore most of it up.",
    "facts": {
+    "alone": {
+     "value": 1,
+     "detail": "His studio was a place of solitude",
+     "source": "miller-arthur-studio"
+    },
     "away": {
      "value": 1,
      "detail": null
@@ -13003,6 +14221,36 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Cooked and made furniture",
+     "source": "miller-arthur-carroll"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Gardened with his wife",
+     "source": "miller-arthur-studio"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Typed them in his studio",
+     "source": "miller-arthur-studio"
+    },
+    "nap": {
+     "value": 1,
+     "detail": "A short one on the daybed in his studio",
+     "source": "miller-arthur-studio"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "His studio was a place of quiet",
+     "source": "miller-arthur-studio"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "With the dog",
+     "source": "miller-arthur-carroll"
     }
    },
    "routines": [
@@ -13027,6 +14275,31 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Began as a night writer and ended up needing only two or three hours in the morning.",
    "facts": {
+    "chores": {
+     "value": 1,
+     "detail": "Carried post and groceries up the hill at Big Sur",
+     "source": "miller-henry-valentine"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Many ordinary jobs before he lived from his books",
+     "source": "miller-henry-valentine"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Cycling",
+     "source": "miller-henry-valentine"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Guests at his table every evening in old age",
+     "source": "miller-henry-huffpost"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Thousands, from Big Sur",
+     "source": "miller-henry-ejas"
+    },
     "nap": {
      "value": 1,
      "detail": "In his Paris years, between two writing sessions"
@@ -13034,6 +14307,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Gave it up after his early years"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "All over New York and Paris",
+     "source": "miller-henry-valentine"
     }
    },
    "routines": [
@@ -13541,6 +14819,21 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Squeezed composing into the edges of days full of lessons, concerts and visits in Vienna.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Liked a glass of punch",
+     "source": "mozart-nohl"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Wrote in his room in the mornings",
+     "source": "mozart-own-words"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "Black, sent for by a servant",
+     "source": "mozart-own-words"
+    },
     "day_job": {
      "value": 1,
      "detail": "Gave piano lessons all morning, as a freelancer"
@@ -13557,6 +14850,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "A maid",
+     "source": "mozart-jahn-3"
+    },
     "late_bed": {
      "value": 1,
      "detail": null
@@ -13572,6 +14870,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Often composed until 1:00"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "A pipe with his coffee",
+     "source": "mozart-own-words"
     }
    },
    "routines": [
@@ -13810,6 +15113,16 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "coffee": {
+     "value": 1,
+     "detail": "Before she started to write",
+     "source": "munro-creative-echo"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "Every morning, seven days a week",
+     "source": "munro-paris"
+    },
     "family": {
      "value": 1,
      "detail": null
@@ -13817,6 +15130,21 @@ window.RITUALS = {
     "household": {
      "value": 0,
      "detail": "Did the housework and raised the children"
+    },
+    "long_break": {
+     "value": 0,
+     "detail": "One stretch in the morning",
+     "source": "munro-paris"
+    },
+    "night_worker": {
+     "value": 0,
+     "detail": "Wrote from 8:00 to 11:00",
+     "source": "munro-paris"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "About 5 km every day",
+     "source": "munro-flavorwire"
     }
    },
    "routines": [
@@ -14225,6 +15553,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Writes most of the day and calls herself no faster than anyone else, only longer at the desk.",
    "facts": {
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Used the waking hours to read",
+     "source": "vqr-writer-insomniac"
+    },
     "long_break": {
      "value": 1,
      "detail": "From 13:00 to 16:00"
@@ -15440,7 +16773,28 @@ window.RITUALS = {
    "profession": "Novelist",
    "field": "Writing",
    "summary": "Once wrote exactly from one school bus to the next; now writes whenever she can.",
-   "facts": {},
+   "facts": {
+    "bed": {
+     "value": 0,
+     "detail": "Writes at a computer",
+     "source": "prose-how-i-write"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Has taught at Harvard and Bard",
+     "source": "prose-how-i-write"
+    },
+    "every_day": {
+     "value": 0,
+     "detail": "As often as she can, sometimes two or three days a week",
+     "source": "prose-student-life"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "For her classes and reviews",
+     "source": "prose-vqr"
+    }
+   },
    "routines": [
     {
      "id": "prose-1",
@@ -15470,6 +16824,11 @@ window.RITUALS = {
     "away": {
      "value": 0,
      "detail": "Worked at home"
+    },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Chronic insomnia",
+     "source": "conversation-insomnia"
     },
     "bed": {
      "value": 1,
@@ -15656,6 +17015,21 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Needed only two hours of practice but complained that four hours for composing were too few.",
    "facts": {
+    "coffee": {
+     "value": 1,
+     "detail": "As much as he liked before a concert",
+     "source": "rachmaninoff-piano-world"
+    },
+    "family": {
+     "value": 1,
+     "detail": "With his wife and daughters",
+     "source": "rachmaninoff-tonhalle"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Servants from Russia",
+     "source": "rachmaninoff-tonhalle"
+    },
     "letters": {
      "value": 1,
      "detail": null
@@ -15699,13 +17073,38 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "coffee": {
+     "value": 1,
+     "detail": "Black, with chocolate",
+     "source": "rand-sures-7"
+    },
     "drugs": {
      "value": 1,
      "detail": "Amphetamines for three decades"
     },
+    "early_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "rand-peikoff"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "As a rule from noon to 18:30",
+     "source": "rand-peikoff"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Talked with visitors until late",
+     "source": "rand-peikoff"
+    },
     "household": {
      "value": 1,
      "detail": "Her husband cooked"
+    },
+    "late_bed": {
+     "value": 1,
+     "detail": "Sometimes had dinner after midnight",
+     "source": "rand-peikoff"
     },
     "nap": {
      "value": 1,
@@ -15908,6 +17307,21 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote her first novel at night and switched to daytime when her son was born.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Gave it up after years of heavy drinking",
+     "source": "rice-rolling-stone"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "All afternoon",
+     "source": "rice-windy-city"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Her son came home from school in the afternoon",
+     "source": "rice-playboy"
+    },
     "letters": {
      "value": 1,
      "detail": null
@@ -15923,6 +17337,11 @@ window.RITUALS = {
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Between writing and interviews",
+     "source": "rice-windy-city"
     },
     "screen": {
      "value": 1,
@@ -16101,17 +17520,47 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Writes only when something demands it and welcomes her insomnia as stolen time.",
    "facts": {
+    "alone": {
+     "value": 1,
+     "detail": "Keeps to herself to get her work done",
+     "source": "robinson-paris"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": null
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "All she needs besides quiet",
+     "source": "robinson-goodreads"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Taught at the Iowa Writers’ Workshop",
+     "source": "robinson-image"
+    },
+    "every_day": {
+     "value": 0,
+     "detail": "Writes when something is on her mind",
+     "source": "robinson-goodreads"
     },
     "night_worker": {
      "value": 1,
      "detail": "Reads or writes when she cannot sleep"
     },
+    "quiet": {
+     "value": 1,
+     "detail": "Says she needs quiet and solitude",
+     "source": "robinson-goodreads"
+    },
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "walk": {
+     "value": 1,
+     "detail": "With her dog, reading a book",
+     "source": "robinson-sun-valley"
     }
    },
    "routines": [
@@ -16490,9 +17939,65 @@ window.RITUALS = {
      "value": 1,
      "detail": "While everyone slept"
     },
-    "coffee": {
+    "away": {
      "value": 0,
-     "detail": "Preferred milk or lemonade while writing"
+     "detail": "Wrote at a desk in her room",
+     "source": "sand-thomas"
+    },
+    "bed": {
+     "value": 0,
+     "detail": "Wrote at a desk",
+     "source": "sand-thomas"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Loved to sew and to look after children",
+     "source": "sand-flaubert-letters"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "With meals; milk or lemonade while writing",
+     "source": "sand-flaubert-letters"
+    },
+    "early_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "sand-doumic"
+    },
+    "early_riser": {
+     "value": 0,
+     "detail": null,
+     "source": "sand-doumic"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "For fifty years no day without written pages",
+     "source": "sand-doumic"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Rode, often alone and at dusk",
+     "source": "sand-thomas"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Children and grandchildren at Nohant",
+     "source": "sand-flaubert-letters"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Friends came to stay at Nohant",
+     "source": "sand-flaubert-letters"
+    },
+    "late_bed": {
+     "value": 1,
+     "detail": "At 6:00 in the morning",
+     "source": "sand-doumic"
+    },
+    "late_riser": {
+     "value": 1,
+     "detail": "At noon",
+     "source": "sand-doumic"
     },
     "night_worker": {
      "value": 1,
@@ -16501,6 +18006,11 @@ window.RITUALS = {
     "tobacco": {
      "value": 1,
      "detail": "Cigars and hand-rolled cigarettes"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "In the sun, in country clogs",
+     "source": "sand-thomas"
     }
    },
    "routines": [
@@ -16702,6 +18212,11 @@ window.RITUALS = {
     "goes_out": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 0,
+     "detail": "Lived alone in one room and let nobody in",
+     "source": "satie-wikipedia"
     },
     "notes": {
      "value": 1,
@@ -17183,13 +18698,33 @@ window.RITUALS = {
      "value": 1,
      "detail": "Wine with friends"
     },
+    "day_job": {
+     "value": 1,
+     "detail": "Taught at the Leningrad Conservatory",
+     "source": "shostakovich-wikipedia"
+    },
     "exercise": {
      "value": 1,
      "detail": "Football"
     },
+    "household": {
+     "value": 1,
+     "detail": "A housemaid",
+     "source": "shostakovich-wikipedia"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Wrote all of them himself",
+     "source": "shostakovich-wikipedia"
+    },
     "social_break": {
      "value": 1,
      "detail": "Played football with friends between short spells of writing"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "From his youth, against medical advice",
+     "source": "shostakovich-wikipedia"
     },
     "walk": {
      "value": 1,
@@ -17427,6 +18962,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "The only time she was sure of quiet"
     },
+    "away": {
+     "value": 0,
+     "detail": "Wrote in bed at home",
+     "source": "sitwell-hrc"
+    },
     "bed": {
      "value": 1,
      "detail": "Sometimes all day"
@@ -17435,13 +18975,33 @@ window.RITUALS = {
      "value": 1,
      "detail": "At 5:30 or 6:00"
     },
+    "friends": {
+     "value": 1,
+     "detail": "Writers came every Saturday",
+     "source": "sitwell-lrb"
+    },
     "late_riser": {
      "value": 0,
      "detail": null
     },
+    "notes": {
+     "value": 1,
+     "detail": "Large notebooks for her ideas",
+     "source": "sitwell-hrc"
+    },
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "reading": {
+     "value": 1,
+     "detail": "In bed until noon",
+     "source": "sitwell-time"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Served to her guests on Saturdays",
+     "source": "sitwell-time"
     }
    },
    "routines": [
@@ -18655,17 +20215,42 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Was sure that a walk had to last exactly two hours and never dared come back early.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Brandy at night, by his own account",
+     "source": "tchaikovsky-modeste"
+    },
     "alone": {
      "value": 1,
      "detail": "Glad that nobody interfered"
+    },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Insomnia during the work on his First Symphony",
+     "source": "tchaikovsky-modeste"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "Early in the morning, while travelling",
+     "source": "tchaikovsky-modeste"
     },
     "early_riser": {
      "value": 0,
      "detail": "Between 7:00 and 8:00"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "Even without inspiration",
+     "source": "tchaikovsky-modeste"
+    },
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "A servant and a cook",
+     "source": "tchaikovsky-modeste"
     },
     "letters": {
      "value": 1,
@@ -19281,6 +20866,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "Servants, which troubled his conscience",
+     "source": "tolstoy-chertkov"
+    },
     "late_bed": {
      "value": 1,
      "detail": null
@@ -19297,6 +20887,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Read or played the piano before bed"
     },
+    "notes": {
+     "value": 1,
+     "detail": "A pocket notebook, later copied into his journal",
+     "source": "tolstoy-journal"
+    },
     "quiet": {
      "value": 1,
      "detail": null
@@ -19308,6 +20903,11 @@ window.RITUALS = {
     "tea": {
      "value": 1,
      "detail": "A glass in the study, and at 22:00 with everyone"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Smoked and found it hard to give up",
+     "source": "tolstoy-chertkov"
     },
     "walk": {
      "value": 1,
@@ -19491,6 +21091,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote for three hours before breakfast, by the clock, then went to work at the Post Office.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Wine, which he said never did him harm",
+     "source": "trollope-autobiography"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
@@ -19518,6 +21123,16 @@ window.RITUALS = {
     "late_riser": {
      "value": 0,
      "detail": null
+    },
+    "quiet": {
+     "value": 0,
+     "detail": "Also wrote in trains and at his club",
+     "source": "trollope-autobiography"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Liked the company of smoking more than the habit",
+     "source": "trollope-autobiography"
     }
    },
    "routines": [
@@ -19642,6 +21257,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "coffee": {
+     "value": 1,
+     "detail": "Poured it early so that it could cool while he shaved",
+     "source": "twain-paine"
+    },
     "every_day": {
      "value": 0,
      "detail": "Not on Sundays"
@@ -19650,6 +21270,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "His wife ran a large house with servants",
+     "source": "twain-paine"
+    },
     "long_break": {
      "value": 0,
      "detail": "Skipped lunch"
@@ -19657,6 +21282,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Read the day’s work to his family"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Filled 40 to 50 pocket notebooks",
+     "source": "twain-art-of-manliness"
     },
     "quiet": {
      "value": 1,
@@ -19919,6 +21549,16 @@ window.RITUALS = {
    "field": "Visual art",
    "summary": "Painted from seven until six almost without stopping to eat.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Said a man at work should be able to take a good drink",
+     "source": "vangogh-letters"
+    },
+    "away": {
+     "value": 1,
+     "detail": "Painted outdoors",
+     "source": "vangogh-letters"
+    },
     "early_bed": {
      "value": 1,
      "detail": null
@@ -19950,6 +21590,11 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "Hardly stopped at all"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "A pipe",
+     "source": "vangogh-letters"
     }
    },
    "routines": [
@@ -20060,6 +21705,11 @@ window.RITUALS = {
     "family": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "Valets and other servants",
+     "source": "voltaire-tallentyre"
     },
     "late_bed": {
      "value": 1,
@@ -20193,6 +21843,21 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Needed a routine only when the writing was going badly.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Struggled with addiction",
+     "source": "writers-write-addictions"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "In the morning",
+     "source": "wallace-five-dials"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Taught at Illinois State University",
+     "source": "wallace-chicago-reader"
+    },
     "early_riser": {
      "value": 0,
      "detail": null
@@ -20201,17 +21866,42 @@ window.RITUALS = {
      "value": 0,
      "detail": "No routine unless the work went badly"
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Tennis",
+     "source": "wallace-mcsweeneys"
+    },
     "late_riser": {
      "value": 1,
      "detail": "11:00 or noon"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Long ones to his friends",
+     "source": "wallace-five-dials"
     },
     "nap": {
      "value": 1,
      "detail": "Between shifts of writing"
     },
+    "reading": {
+     "value": 1,
+     "detail": "Left a party to read a book",
+     "source": "wallace-five-dials"
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Watched so much television that he saw it as an addiction",
+     "source": "wallace-sothebys"
+    },
     "social_break": {
      "value": 1,
      "detail": "Did things with other people between shifts"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Chewed it, later smoked",
+     "source": "wallace-mcsweeneys"
     }
    },
    "routines": [

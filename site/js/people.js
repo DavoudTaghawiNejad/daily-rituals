@@ -121,7 +121,7 @@ function say(a) {
   const p = D.people.find(q => q.id === a.dataset.id);
   const lines = slots.filter(Boolean).map(id => byId.get(id)).map(o => {
     const f = p.facts[o.id];
-    return `<em>${swatch(o.id)}${esc(o.label)}: ${!f ? (p.assumed.includes(o.id) ? 'no, it is not in the timetable' : '? Not known') : (f.value ? 'yes' : 'no') + (f.detail ? `. ${esc(f.detail)}` : '')}</em>`;
+    return `<em>${swatch(o.id)}${esc(o.label)}: ${!f ? (p.assumed.includes(o.id) ? 'no, it is not in the timetable' : '? Not known') : (f.value ? 'yes' : 'no') + (f.detail ? `. ${esc(f.detail)}` : '') + (f.source && D.sources[f.source] ? ` (${esc(D.sources[f.source].title)})` : '')}</em>`;
   });
   tip.innerHTML = `<strong>${esc(p.name)}</strong>${esc(p.profession)}, ${p.died ? `${p.born}–${p.died}` : `born ${p.born}`}${lines.join('')}`;
   tip.hidden = false;

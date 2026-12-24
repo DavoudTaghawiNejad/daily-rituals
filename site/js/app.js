@@ -242,8 +242,8 @@ function show(id) {
   const rest = v => D.factTypes.filter(f => !p.facts[f.id] && (answer(p, f.id) === 0) === v).map(f => f.label.toLowerCase()).join(', ');
   const tables = p.routines.filter(q => q.blocks.length).map(q => `<div class="tbl"><table><caption>${esc(q.label)}</caption><thead><tr><th>Time</th><th>What</th><th>Source</th></tr></thead><tbody>${q.blocks.map(b => `<tr><td>${clock(b.start)}–${clock(b.end)}</td><td>${esc(b.label)}</td><td>${b.estimated ? 'Estimated.' : 'Stated.'} ${esc(b.basis)}</td></tr>`).join('')}</tbody></table></div>`).join('');
   box.innerHTML = `<h2>${esc(p.name)}</h2><p class="know">${know}</p>
-  <div class="cols">${r.totals ? histograms(p) : `<p class="note">${esc(r.note)}</p>`}<div class="facts"><h3>What the book mentions</h3><ul>${has.map(f => { const x = p.facts[f.id];
-    return `<li class="${x.value ? 'yes' : 'no'}"><button type="button" data-filter="${f.id}" data-v="${x.value}" title="Show everyone like this"><strong>${esc(x.value ? f.label : f.negative)}</strong>${x.detail ? `<span>${esc(x.detail)}</span>` : ''}</button></li>`; }).join('')}</ul>
+  <div class="cols">${r.totals ? histograms(p) : `<p class="note">${esc(r.note)}</p>`}<div class="facts"><h3>What is known</h3><ul>${has.map(f => { const x = p.facts[f.id], src = x.source && D.sources[x.source];
+    return `<li class="${x.value ? 'yes' : 'no'}"><button type="button" data-filter="${f.id}" data-v="${x.value}" title="Show everyone like this"><strong>${esc(x.value ? f.label : f.negative)}</strong>${x.detail ? `<span>${esc(x.detail)}</span>` : ''}</button>${src ? `<a class="src" href="${esc(src.url)}" rel="noopener noreferrer">${esc(src.title)}</a>` : ''}</li>`; }).join('')}</ul><p class="nm">Facts without a link come from the book.</p>
   ${rest(true) ? `<p class="nm">Not in the timetable, so counted as no: ${esc(rest(true))}.</p>` : ''}${rest(false) ? `<p class="nm">Not known: ${esc(rest(false))}.</p>` : ''}</div></div>${tables ? `<details><summary>Show the timetable as a list, with sources</summary>${tables}</details>` : ''}`;
 }
 $('detail').addEventListener('click', e => {
