@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The days of remarkable people</title>
+<meta name="description" content="Compare how writers, scientists, composers and painters spent their 24 hours.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="pages" aria-label="Pages"><a href="index.html" aria-current="page">Days</a><a href="people.html">Habits</a></nav>
+<header class="top">
+  <h1>The days of remarkable people</h1>
+  <p>Scroll sideways to walk from one person’s day to the next. Every timetable runs from four in the morning to four in the morning.</p>
+</header>
+<main>
+  <section class="filters" aria-label="Filter people">
+    <div class="group field" id="fields" role="group" aria-label="Field"></div>
+    <details id="fbox">
+      <summary><strong>Filters</strong> <span id="active"></span></summary>
+      <p class="hint">Press a filter once to include it, again to exclude it. A habit counts as no only if the book says so, or if it is missing from a timetable that would show it. Percentages leave out people whose answer is not known.</p>
+      <div id="chips"></div>
+    </details>
+    <p class="count"><span id="count" role="status"></span> <button type="button" id="clear" hidden>Clear filters</button></p>
+  </section>
+
+  <section aria-label="Timetables">
+    <div class="bar">
+      <ul class="key" id="key"></ul>
+      <div class="nav">
+        <label class="sr" for="jump">Go to a person</label><select id="jump"></select>
+        <button type="button" id="prev" aria-label="Previous person">←</button>
+        <button type="button" id="next" aria-label="Next person">→</button>
+      </div>
+    </div>
+    <div class="reel" id="reel" tabindex="0" role="group" aria-label="Days, scroll sideways"></div>
+  </section>
+
+  <section class="detail" id="detail" aria-live="off"></section>
+
+</main>
+<footer>
+  <p>Facts are drawn from <a href="https://www.masoncurrey.com/daily-rituals"><cite>Daily Rituals: How Artists Work</cite></a> by Mason Currey (2013) and summarised here in new words. An “e” marks an estimate. Select any block to see what it is based on.</p>
+</footer>
+<div id="tip" role="tooltip" hidden></div>
+<noscript><p>This page needs JavaScript to draw the timetables.</p></noscript>
+<script src="data/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
