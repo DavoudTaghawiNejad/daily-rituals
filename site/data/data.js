@@ -328,6 +328,14 @@ window.RITUALS = {
   }
  ],
  "sources": {
+  "abbey-bowden": {
+   "title": "Phoenix New Times, Charles Bowden, The Voice Laughing in the Wilderness",
+   "url": "https://www.phoenixnewtimes.com/news/the-voice-laughing-in-the-wilderness-6412754/"
+  },
+  "abbey-downing": {
+   "title": "Tucson Weekly, Renée Downing, Desert Solipsist",
+   "url": "https://www.tucsonweekly.com/artsculture/desert-solipsist-1069281/"
+  },
   "allen-irish-times": {
    "title": "The Irish Times, Neurotic? Who, me?",
    "url": "https://www.irishtimes.com/culture/film/neurotic-who-me-1.577344"
@@ -424,6 +432,14 @@ window.RITUALS = {
    "title": "methods.art, Louise Bourgeois: how they worked",
    "url": "https://methods.art/painters/bourgeois"
   },
+  "capote-dans": {
+   "title": "Dan’s Papers, Three Writers from Sagaponack: Matthiessen, Capote, Jones",
+   "url": "https://www.danspapers.com/2018/08/sagaponack-writers-matthiessen-capote-jones/"
+  },
+  "capote-interview": {
+   "title": "Interview Magazine, Andy Warhol and Bob Colacello, Is Truman Human?",
+   "url": "https://www.interviewmagazine.com/culture/truman-capote-and-andy-warhol-hit-the-turtle-bay-health-club"
+  },
   "cather-nasty-women": {
    "title": "Nasty Women Writers, Willa Cather: A Forever View of the Mountain",
    "url": "https://www.nastywomenwriters.com/willa-cather-a-forever-view-of-the-mountain/"
@@ -452,6 +468,18 @@ window.RITUALS = {
    "title": "John Forster, The Life of Charles Dickens",
    "url": "https://www.gutenberg.org/ebooks/25851"
   },
+  "dickey-mirabile": {
+   "title": "Mirabile Dictu, A Sense of Flight: An Interview with James Dickey",
+   "url": "https://mirabiledictu.org/tag/alnilam/"
+  },
+  "dickey-paris": {
+   "title": "The Paris Review, James Dickey, The Art of Poetry No. 20",
+   "url": "https://www.theparisreview.org/interviews/3741/the-art-of-poetry-no-20-james-dickey"
+  },
+  "dickey-usc": {
+   "title": "University of South Carolina, Big man on campus",
+   "url": "https://www.sc.edu/uofsc/posts/2018/10/james_dickey_big_man_on_campus.php"
+  },
   "fellini-chandler": {
    "title": "Charlotte Chandler, I, Fellini",
    "url": "https://archive.org/details/ifellini00chan"
@@ -475,6 +503,10 @@ window.RITUALS = {
   "goethe-sime": {
    "title": "James Sime, Life of Johann Wolfgang Goethe",
    "url": "https://www.gutenberg.org/ebooks/58972"
+  },
+  "gould-stephen-long": {
+   "title": "The American Scholar, Priscilla Long, Remembering Steve",
+   "url": "https://theamericanscholar.org/remembering-steve/"
   },
   "gould-stephen-wikipedia": {
    "title": "Wikipedia, Stephen Jay Gould",
@@ -632,6 +664,10 @@ window.RITUALS = {
    "title": "How I Write, Francine Prose",
    "url": "https://howiwrite.substack.com/p/francine-prose-how-to-read-like-a"
   },
+  "prose-paris-daily": {
+   "title": "The Paris Review Daily, Thessaly La Force, Francine Prose on ‘My New American Life’",
+   "url": "https://www.theparisreview.org/blog/?p=15610"
+  },
   "prose-student-life": {
    "title": "Student Life, Author Francine Prose discusses her passion for writing",
    "url": "https://www.studlife.com/scene/2010/12/01/author-francine-prose-discusses-her-passion-for-writing"
@@ -784,6 +820,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Packed a lunchbox and hid in a shack to write for four or five hours.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Beer, cans thrown from his truck",
+     "source": "abbey-bowden"
+    },
     "alone": {
      "value": 1,
      "detail": "In a shack down by the wash"
@@ -796,13 +837,58 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "day_job": {
+     "value": 1,
+     "detail": "Part-time jobs for many years",
+     "source": "abbey-bowden"
+    },
     "every_day": {
      "value": 0,
      "detail": "Took months off between books"
     },
+    "family": {
+     "value": 1,
+     "detail": "A family man in his last marriage, 1980s",
+     "source": "abbey-downing"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Lunches with friends, mostly about books",
+     "source": "abbey-bowden"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Lunches at a Tucson hamburger joint",
+     "source": "abbey-bowden"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Near-daily broadsides to papers and magazines",
+     "source": "abbey-bowden"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Worn records of Mahler and Bruckner",
+     "source": "abbey-downing"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Rereads Montaigne and Burton when low",
+     "source": "abbey-downing"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Huge amounts, against draughty houses",
+     "source": "abbey-downing"
+    },
     "tobacco": {
      "value": 1,
      "detail": "A corncob pipe to get started"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Days divided between reading, writing, walking",
+     "source": "abbey-downing"
     }
    },
    "routines": [
@@ -4706,6 +4792,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at home"
     },
+    "bath": {
+     "value": 1,
+     "detail": "Quick bath before writing, 1978",
+     "source": "capote-interview"
+    },
     "bed": {
      "value": 1,
      "detail": "Always lying down, even to type"
@@ -4714,6 +4805,31 @@ window.RITUALS = {
      "value": 1,
      "detail": "To begin with"
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Daily swim and massage, late 1970s",
+     "source": "capote-interview"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Raphael, La Grenouille and Quo Vadis",
+     "source": "capote-interview"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Disco records for his morning exercises",
+     "source": "capote-interview"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "Many newspapers and magazines",
+     "source": "capote-interview"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Books, magazines and newspapers",
+     "source": "capote-interview"
+    },
     "tea": {
      "value": 1,
      "detail": "Mint tea later in the day"
@@ -4721,6 +4837,11 @@ window.RITUALS = {
     "tobacco": {
      "value": 1,
      "detail": "Never three butts in one ashtray"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Walks with his dog at Sagaponack",
+     "source": "capote-dans"
     }
    },
    "routines": [
@@ -6235,6 +6356,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Did his advertising work in an hour, then shut the door and wrote poems.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Heavy drinking until he dried out in 1994",
+     "source": "dickey-usc"
+    },
     "alone": {
      "value": 1,
      "detail": "Kept his office door shut"
@@ -6251,13 +6377,48 @@ window.RITUALS = {
      "value": 1,
      "detail": "Advertising copywriter"
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Archery and canoeing",
+     "source": "dickey-paris"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Free time with his family, 1987",
+     "source": "dickey-mirabile"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Lunch with two colleagues twice a week",
+     "source": "dickey-usc"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Faculty Club lunches, 1984–1997",
+     "source": "dickey-usc"
+    },
     "letters": {
      "value": 1,
      "detail": null
     },
+    "music": {
+     "value": 1,
+     "detail": "Guitar, tapes for the Library of Congress",
+     "source": "dickey-paris"
+    },
+    "night_worker": {
+     "value": 1,
+     "detail": "Poems at night in his advertising years",
+     "source": "dickey-paris"
+    },
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Books stacked round his chair",
+     "source": "dickey-usc"
     }
    },
    "routines": [
@@ -9003,9 +9164,19 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Bowling about once a week",
+     "source": "gould-stephen-long"
+    },
     "family": {
      "value": 1,
      "detail": null
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Friends came to dinner at his house",
+     "source": "gould-stephen-long"
     },
     "music": {
      "value": 1,
@@ -16774,6 +16945,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Once wrote exactly from one school bus to the next; now writes whenever she can.",
    "facts": {
+    "alone": {
+     "value": 1,
+     "detail": "Long hours of solitude, up to 12 a day",
+     "source": "prose-paris-daily"
+    },
     "bed": {
      "value": 0,
      "detail": "Writes at a computer",
