@@ -496,6 +496,10 @@ window.RITUALS = {
    "title": "William Cabell Bruce, Benjamin Franklin, Self-Revealed, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/36896"
   },
+  "fuller-aiga": {
+   "title": "AIGA Eye on Design, Emily Gosling, All My Attempts at Cooking From the Buckminster Fuller Cookbook",
+   "url": "https://eyeondesign.aiga.org/all-my-attempts-at-cooking-from-the-new-buckminster-fuller-cookbook/"
+  },
   "fuller-wikipedia": {
    "title": "Wikipedia, Buckminster Fuller",
    "url": "https://en.wikipedia.org/wiki/Buckminster_Fuller"
@@ -583,6 +587,22 @@ window.RITUALS = {
   "kant-de-quincey": {
    "title": "Thomas De Quincey, The Last Days of Immanuel Kant",
    "url": "https://www.gutenberg.org/ebooks/6147"
+  },
+  "kosinski-encyclopedia": {
+   "title": "Encyclopedia.com, Kosinski, Jerzy 1933–1991 (Contemporary Authors)",
+   "url": "https://www.encyclopedia.com/arts/culture-magazines/kosinski-jerzy-1933-1991"
+  },
+  "kosinski-straus": {
+   "title": "Dorothea Straus, Remembering Jerzy Kosinski, Partisan Review 60/1 (1993)",
+   "url": "https://www.bu.edu/partisanreview/books/PR1993V60N1/HTML/files/assets/basic-html/page149.html"
+  },
+  "larkin-bennett": {
+   "title": "London Review of Books, Alan Bennett, Alas! Deceived",
+   "url": "https://www.lrb.co.uk/v15/n06/alan-bennett/alas-deceived"
+  },
+  "larkin-vendler": {
+   "title": "London Review of Books, Helen Vendler, Why aren’t they screaming?",
+   "url": "https://lrb.co.uk/the-paper/v36/n21/helen-vendler/why-aren-t-they-screaming"
   },
   "larkin-wikipedia": {
    "title": "Wikipedia, Philip Larkin",
@@ -8485,6 +8505,11 @@ window.RITUALS = {
    "field": "Architecture",
    "summary": "Trained himself to nap for thirty minutes after every six hours of work.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Gave it up in December 1941",
+     "source": "fuller-aiga"
+    },
     "alone": {
      "value": 0,
      "detail": "Built domes and models with students",
@@ -12418,9 +12443,19 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Slept in two shifts of four hours, one before dawn and one in the afternoon.",
    "facts": {
+    "day_job": {
+     "value": 1,
+     "detail": "Taught at Wesleyan, Princeton and Yale, 1967–73",
+     "source": "kosinski-encyclopedia"
+    },
     "exercise": {
      "value": 1,
      "detail": "Skiing and riding"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "A familiar figure at New York literary gatherings",
+     "source": "kosinski-straus"
     },
     "letters": {
      "value": 1,
@@ -12477,9 +12512,19 @@ window.RITUALS = {
      "value": 1,
      "detail": "Librarian nearly all his adult life"
     },
+    "family": {
+     "value": 1,
+     "detail": "Holidays with Monica Jones at her Northumberland cottage",
+     "source": "larkin-bennett"
+    },
     "household": {
      "value": 0,
      "detail": "Cooked and washed up himself"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "To his mother twice a week, and to Monica Jones for decades",
+     "source": "larkin-vendler"
     },
     "music": {
      "value": 1,
@@ -14026,6 +14071,11 @@ window.RITUALS = {
     "early_riser": {
      "value": 1,
      "detail": "At 5:00"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Regularly at Broadway plays",
+     "source": "mead-time"
     },
     "late_riser": {
      "value": 0,
