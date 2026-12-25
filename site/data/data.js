@@ -1380,6 +1380,10 @@ window.RITUALS = {
    "title": "Wikipedia, Erik Satie",
    "url": "https://en.wikipedia.org/wiki/Erik_Satie"
   },
+  "schiller-carlyle": {
+   "title": "Thomas Carlyle, The Life of Friedrich Schiller",
+   "url": "https://www.gutenberg.org/ebooks/23209"
+  },
   "schubert-grove": {
    "title": "George Grove, A Dictionary of Music and Musicians (1883), Schubert, Franz",
    "url": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Schubert,_Franz_(composer)"
@@ -1403,6 +1407,10 @@ window.RITUALS = {
   "shostakovich-wikipedia": {
    "title": "Wikipedia, Dmitri Shostakovich",
    "url": "https://en.wikipedia.org/wiki/Dmitri_Shostakovich"
+  },
+  "simenon-nyrb-symons": {
+   "title": "The New York Review of Books, Julian Symons, Compulsion",
+   "url": "https://www.nybooks.com/articles/1978/10/12/compulsion/"
   },
   "sitwell-hrc": {
    "title": "Harry Ransom Center, Edith Sitwell Collection",
@@ -21028,6 +21036,21 @@ window.RITUALS = {
      "value": 0,
      "detail": "Rarely up before 9:00 or 10:00"
     },
+    "family": {
+     "value": 1,
+     "detail": "Mornings with his wife and children",
+     "source": "schiller-carlyle"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "A small social club and visits to friends",
+     "source": "schiller-carlyle"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Theatre in the evening, his only outing",
+     "source": "schiller-carlyle"
+    },
     "late_bed": {
      "value": 1,
      "detail": null
@@ -21036,9 +21059,19 @@ window.RITUALS = {
      "value": 1,
      "detail": "Rarely before 9:00 or 10:00"
     },
+    "letters": {
+     "value": 1,
+     "detail": "Wrote letters in the afternoon",
+     "source": "schiller-carlyle"
+    },
     "night_worker": {
      "value": 1,
      "detail": "Until 4:00 or 5:00 in winter"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Walked the Weimar park with a notebook",
+     "source": "schiller-carlyle"
     },
     "quiet": {
      "value": 1,
@@ -21047,6 +21080,11 @@ window.RITUALS = {
     "tobacco": {
      "value": 1,
      "detail": "Smoked and took snuff"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Solitary walks in the park, at Weimar",
+     "source": "schiller-carlyle"
     }
    },
    "routines": [
@@ -21102,16 +21140,11 @@ window.RITUALS = {
     "day_job",
     "reading",
     "newspaper",
-    "letters",
     "music",
     "screen",
-    "goes_out",
-    "walk",
     "exercise",
     "bath",
-    "chores",
-    "family",
-    "friends"
+    "chores"
    ]
   },
   {
@@ -21584,6 +21617,16 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "goes_out": {
+     "value": 1,
+     "detail": "A night club with his wife after each book",
+     "source": "simenon-nyrb-symons"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Nurse, maids and secretaries, early 1960s",
+     "source": "simenon-nyrb-symons"
+    },
     "late_bed": {
      "value": 0,
      "detail": null
@@ -21736,7 +21779,6 @@ window.RITUALS = {
     "newspaper",
     "letters",
     "music",
-    "goes_out",
     "exercise",
     "bath",
     "chores",
@@ -23168,6 +23210,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Glad that nobody interfered"
     },
+    "away": {
+     "value": 0,
+     "detail": "Composed in his own room at home",
+     "source": "tchaikovsky-modeste"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": "Insomnia during the work on his First Symphony",
@@ -23176,6 +23223,11 @@ window.RITUALS = {
     "coffee": {
      "value": 1,
      "detail": "Early in the morning, while travelling",
+     "source": "tchaikovsky-modeste"
+    },
+    "early_bed": {
+     "value": 0,
+     "detail": "To his room at 23:00, then diary and reading",
      "source": "tchaikovsky-modeste"
     },
     "early_riser": {
@@ -23204,6 +23256,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "From noon to 17:00"
     },
+    "music": {
+     "value": 1,
+     "detail": "Piano alone, or four hands with friends",
+     "source": "tchaikovsky-modeste"
+    },
     "newspaper": {
      "value": 1,
      "detail": null
@@ -23216,9 +23273,19 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "quiet": {
+     "value": 1,
+     "detail": "At Klin, no company while composing",
+     "source": "tchaikovsky-modeste"
+    },
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "social_break": {
+     "value": 1,
+     "detail": "Talk with visitors over tea at 16:00",
+     "source": "tchaikovsky-modeste"
     },
     "tea": {
      "value": 1,
@@ -23380,10 +23447,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
-    "social_break",
     "nap",
     "day_job",
-    "music",
     "screen",
     "goes_out",
     "exercise",

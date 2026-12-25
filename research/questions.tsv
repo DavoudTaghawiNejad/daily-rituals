@@ -271,3 +271,11 @@ nabokov	friends	The TIME 1969 box (page 2 of 3) mentions a few friends such as J
 nabokov	source	The content.time.com pages used are marked isPaid in their metadata but served the full text without any login. Please check this is acceptable under the no-paywall rule
 balzac	bed	Not added: Sandars describes him at a square table, but that does not say he never worked in bed.
 flaubert	chores	Not added: teaching his niece history and geography after lunch is time with family, not chores; it may support family = yes.
+tchaikovsky	alone	Database says yes, but Modeste (Life and Letters, ch. V 1885-1886) says that before Klin his servant Alexis was present while he composed and did not disturb him; complete solitude only from 1885. Consider a period in the detail
+tchaikovsky	drugs	Modeste reports several strong doses of bromide before an audience with the Empress (1888); a single occasion, so not added
+simenon	alcohol	Penguin, Writing life: Georges Simenon (https://www.penguin.co.uk/articles/2018/georges-simenon.html) says he drank glasses of red wine while writing, without a period; he is said to have cut down later, so not added
+simenon	tobacco	The Guardian, 4 January 2020, Graeme Macrae Burnet on Maigret reportedly says he lined up his pipes on the desk before writing (https://www.theguardian.com/books/2020/jan/04/the-enduring-depth-and-genius-of-inspector-maigret), but the page returned 403, so not used
+twain	late_bed	Paine (Mark Twain: A Biography, chapters on billiards, 1906-1909) has billiards until midnight or 3:00-4:00, but only for his last years, not the main working period
+beethoven	alone	Thayer vol. III (Gneixendorf, 1826): nobody but the servant Michael was let into his rooms; a single stay late in life, so not added
+schiller	day_job	Assumed no, but Carlyle and Calvin Thomas describe him as professor of history at Jena from 1789; check whether it was paid before keeping no
+tchaikovsky	bed	Not added: working his sketches out at the piano does not show that he never worked in bed.
