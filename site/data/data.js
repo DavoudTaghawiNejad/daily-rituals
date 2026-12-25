@@ -484,6 +484,14 @@ window.RITUALS = {
    "title": "methods.art, Louise Bourgeois: how they worked",
    "url": "https://methods.art/painters/bourgeois"
   },
+  "britten-bpa-redhouse": {
+   "title": "Britten Pears Arts, Archive Treasures: A Spiritual Home – Britten, Pears and The Red House",
+   "url": "https://brittenpearsarts.org/news/archive-treasures-a-spiritual-home-britten-pears-and-the-red-house"
+  },
+  "britten-lrb-wood": {
+   "title": "London Review of Books, James Wood, Heat in a Mild Climate (2013)",
+   "url": "https://www.lrb.co.uk/v35/n24/james-wood/heat-in-a-mild-climate"
+  },
   "capote-dans": {
    "title": "Dan’s Papers, Three Writers from Sagaponack: Matthiessen, Capote, Jones",
    "url": "https://www.danspapers.com/2018/08/sagaponack-writers-matthiessen-capote-jones/"
@@ -567,6 +575,14 @@ window.RITUALS = {
   "dickey-usc": {
    "title": "University of South Carolina, Big man on campus",
    "url": "https://www.sc.edu/uofsc/posts/2018/10/james_dickey_big_man_on_campus.php"
+  },
+  "eco-bocas": {
+   "title": "El Tiempo, Bocas: una entrevista con Umberto Eco (2015)",
+   "url": "https://www.eltiempo.com/bocas/bocas-una-entrevista-con-umberto-eco-568098"
+  },
+  "eco-doppiozero-belpoliti": {
+   "title": "Doppiozero, Marco Belpoliti, Umberto Eco: How I Wrote my Books (2015)",
+   "url": "https://en.doppiozero.com/materiali/interviste/umberto-eco-how-I-wrote-my-books"
   },
   "eliot-lrb-collini": {
    "title": "London Review of Books, Stefan Collini, Capital Brandy: Eliot on the Run",
@@ -820,6 +836,18 @@ window.RITUALS = {
    "title": "Raymond Weaver, Herman Melville, Mariner and Mystic",
    "url": "https://www.gutenberg.org/ebooks/50461"
   },
+  "mencken-amheritage": {
+   "title": "American Heritage, Geoffrey C. Ward, The Lost Mencken (1989)",
+   "url": "https://www.americanheritage.com/lost-mencken"
+  },
+  "mencken-pratt-career": {
+   "title": "Enoch Pratt Free Library, Mencken’s Career",
+   "url": "https://prattlibrary.org/locations/central/mencken-room/menckens-career"
+  },
+  "mencken-rodgers-cigar": {
+   "title": "Cigar Aficionado, Marion Elizabeth Rodgers, By His Own Rules",
+   "url": "https://www.cigaraficionado.com/article/by-his-own-rules-6073"
+  },
   "miller-arthur-amws": {
    "title": "Arthur Miller Writing Studio, Arthur’s Roxbury studio",
    "url": "https://www.arthurmillerstudio.org/"
@@ -947,6 +975,10 @@ window.RITUALS = {
   "rand-sures-7": {
    "title": "Mary Ann Sures, Facets of Ayn Rand, part 7",
    "url": "https://new-ideal.aynrand.org/p/facets-of-ayn-rand-part-7"
+  },
+  "reich-sos-1995": {
+   "title": "Sound On Sound, Paul Tingen, Steve Reich: City Life (1995)",
+   "url": "https://www.soundonsound.com/people/steve-reich-city-life"
   },
   "rice-playboy": {
    "title": "Playboy interview with Anne Rice, 1993",
@@ -1119,6 +1151,14 @@ window.RITUALS = {
   "wallace-sothebys": {
    "title": "Sotheby’s, correspondence of David Foster Wallace",
    "url": "https://www.sothebys.com/en/buy/auction/2025/fine-books-and-manuscripts-part-2/wallace-david-foster-a-highly-intimate-collection"
+  },
+  "wilson-epstein-1972": {
+   "title": "The New York Review of Books, Jason Epstein, E. W. 1895–1972",
+   "url": "https://www.nybooks.com/articles/1972/07/20/e-w-18951972/"
+  },
+  "wilson-epstein-1995": {
+   "title": "The New York Review of Books, Jason Epstein, The Man with Qualities (1995)",
+   "url": "https://www.nybooks.com/articles/1995/06/08/the-man-with-qualities/"
   },
   "writers-write-addictions": {
    "title": "Writers Write, 58 Famous Writers and Their Addictions",
@@ -5095,6 +5135,11 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Composed to an exact timetable, planning the next session on his afternoon walk.",
    "facts": {
+    "away": {
+     "value": 1,
+     "detail": "Converted hayloft studio at the Red House, from 1958",
+     "source": "britten-bpa-redhouse"
+    },
     "bath": {
      "value": 1,
      "detail": null
@@ -5106,6 +5151,11 @@ window.RITUALS = {
     "exercise": {
      "value": 1,
      "detail": "Swimming in summer, tennis at weekends"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Housekeeper Miss Hudson did the cooking",
+     "source": "britten-lrb-wood"
     },
     "late_bed": {
      "value": 0,
@@ -7019,6 +7069,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "A glass at the village bar"
     },
+    "away": {
+     "value": 0,
+     "detail": "Wrote at home in Milan and in the country",
+     "source": "eco-bocas"
+    },
     "day_job": {
      "value": 1,
      "detail": "University teacher"
@@ -7047,6 +7102,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "From the afternoon until 23:00"
     },
+    "music": {
+     "value": 1,
+     "detail": "Jazz on the recorder with an accordionist friend",
+     "source": "eco-doppiozero-belpoliti"
+    },
     "newspaper": {
      "value": 1,
      "detail": null
@@ -7062,6 +7122,11 @@ window.RITUALS = {
     "screen": {
      "value": 1,
      "detail": null
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Pipe for decades, later an unlit cigarette",
+     "source": "eco-bocas"
     }
    },
    "routines": [
@@ -7149,7 +7214,6 @@ window.RITUALS = {
    "assumed": [
     "social_break",
     "nap",
-    "music",
     "walk",
     "bath",
     "chores",
@@ -15204,6 +15268,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "A drink late in the evening"
     },
+    "away": {
+     "value": 0,
+     "detail": "Second-floor front study at Hollins Street",
+     "source": "mencken-pratt-career"
+    },
     "every_day": {
      "value": 1,
      "detail": null
@@ -15228,6 +15297,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Lunch and a nap"
     },
+    "music": {
+     "value": 1,
+     "detail": "Piano with the Saturday Night Club every week",
+     "source": "mencken-amheritage"
+    },
     "nap": {
      "value": 1,
      "detail": "After lunch"
@@ -15235,6 +15309,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Stopped at 22:00"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Cheap cigars, chewed as much as smoked",
+     "source": "mencken-rodgers-cigar"
     }
    },
    "routines": [
@@ -15342,7 +15421,6 @@ window.RITUALS = {
     "day_job",
     "reading",
     "newspaper",
-    "music",
     "screen",
     "walk",
     "exercise",
@@ -18457,6 +18535,11 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Not a morning person: nearly all his music was written between noon and midnight.",
    "facts": {
+    "away": {
+     "value": 0,
+     "detail": "Home studio in his New York flat",
+     "source": "reich-sos-1995"
+    },
     "early_riser": {
      "value": 0,
      "detail": "Not a morning person"
@@ -18468,6 +18551,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Until midnight"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Earplugs on the Manhattan streets",
+     "source": "reich-sos-1995"
     },
     "tea": {
      "value": 1,
@@ -23596,6 +23684,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Heavily, and rarely with a hangover"
     },
+    "away": {
+     "value": 0,
+     "detail": "Study in the Wellfleet house",
+     "source": "wilson-epstein-1972"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
@@ -23615,6 +23708,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Drank later in the evening"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "From the 1960s, summers upstate to escape visitors",
+     "source": "wilson-epstein-1995"
     },
     "social_break": {
      "value": 0,
