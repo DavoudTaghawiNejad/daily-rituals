@@ -1092,6 +1092,14 @@ window.RITUALS = {
    "title": "New Statesman, George Monaghan, Joyce Carol Oates contradicts herself (2026)",
    "url": "https://www.newstatesman.com/the-weekend-interview/2026/10/joyce-carol-oates-contradicts-herself"
   },
+  "oconnor-georgiaencyc": {
+   "title": "New Georgia Encyclopedia, Flannery O’Connor",
+   "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/flannery-oconnor/"
+  },
+  "oconnor-southernspaces": {
+   "title": "Southern Spaces, Christine McCulloch, Glimpsing Andalusia in the O’Connor-Hester Letters",
+   "url": "https://southernspaces.org/2008/glimpsing-andalusia-oconnor-hester-letters/"
+  },
   "orwell-cigarettes": {
    "title": "George Orwell, Books v. Cigarettes (Fifty Orwell Essays)",
    "url": "http://gutenberg.net.au/ebooks03/0300011h.html"
@@ -1099,6 +1107,10 @@ window.RITUALS = {
   "orwell-tea": {
    "title": "George Orwell, A Nice Cup of Tea",
    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/a-nice-cup-of-tea/"
+  },
+  "plath-lrb-biggs": {
+   "title": "London Review of Books, Joanna Biggs, I’m an intelligence: Sylvia Plath at 86",
+   "url": "https://www.lrb.co.uk/the-paper/v40/n24/joanna-biggs/i-m-an-intelligence"
   },
   "pritchett-collini": {
    "title": "London Review of Books, Stefan Collini, Life at the Pastry Board (2004)",
@@ -1224,6 +1236,14 @@ window.RITUALS = {
    "title": "Wikipedia, Erik Satie",
    "url": "https://en.wikipedia.org/wiki/Erik_Satie"
   },
+  "schubert-grove": {
+   "title": "George Grove, A Dictionary of Music and Musicians (1883), Schubert, Franz",
+   "url": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Schubert,_Franz_(composer)"
+  },
+  "schubert-kreissle1": {
+   "title": "Heinrich Kreissle von Hellborn, The Life of Franz Schubert, tr. A. D. Coleridge (1869), vol. 1",
+   "url": "https://archive.org/details/lifeoffranzschub01kreiuoft"
+  },
   "shostakovich-ardov": {
    "title": "Mikhail Ardov, Velikaya dusha. Vospominaniya o Shostakoviche (fragments)",
    "url": "https://russianway.rhga.ru/upload/main/29)%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%20%D0%90%D1%80%D0%B4%D0%BE%D0%B2.pdf"
@@ -1259,6 +1279,14 @@ window.RITUALS = {
   "stevens-ellmann": {
    "title": "The New York Review of Books, Richard Ellmann, The Ghost of Westerly Terrace (1983)",
    "url": "https://www.nybooks.com/articles/1983/11/24/the-ghost-of-westerly-terrace/"
+  },
+  "stoppard-litreview": {
+   "title": "Literary Review, Jeremy Treglown, review of Hermione Lee, Tom Stoppard: A Life",
+   "url": "https://literaryreview.co.uk/the-long-road-to-leopoldstadt"
+  },
+  "stoppard-spectator": {
+   "title": "The Spectator, Douglas Murray, ‘I aspire to write for posterity’: An interview with Tom Stoppard",
+   "url": "https://spectator.com/article/i-aspire-to-write-for-posterity-an-interview-with-tom-stoppard/"
   },
   "strauss-rs-memoirs": {
    "title": "Richard Strauss family website, Memoirs: A totally normal grandfather",
@@ -17603,6 +17631,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Shut herself away"
     },
+    "away": {
+     "value": 0,
+     "detail": "Wrote in her room at the farmhouse",
+     "source": "oconnor-southernspaces"
+    },
     "coffee": {
      "value": 1,
      "detail": "From a flask shared with her mother"
@@ -17615,9 +17648,24 @@ window.RITUALS = {
      "value": 1,
      "detail": "At 6:00"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "A good part of every day",
+     "source": "oconnor-georgiaencyc"
+    },
     "family": {
      "value": 1,
      "detail": null
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Friends invited once the morning’s work was done",
+     "source": "oconnor-southernspaces"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Her mother ran the farm and the cooking",
+     "source": "oconnor-southernspaces"
     },
     "late_bed": {
      "value": 0,
@@ -17627,6 +17675,11 @@ window.RITUALS = {
      "value": 0,
      "detail": null
     },
+    "letters": {
+     "value": 1,
+     "detail": "Answered younger writers and many friends",
+     "source": "oconnor-georgiaencyc"
+    },
     "long_break": {
      "value": 0,
      "detail": "One stretch in the morning"
@@ -17634,6 +17687,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "In bed at 21:00"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Neither her mother nor guests dared disturb her",
+     "source": "oconnor-southernspaces"
     },
     "reading": {
      "value": 1,
@@ -17757,15 +17815,13 @@ window.RITUALS = {
     "nap",
     "day_job",
     "newspaper",
-    "letters",
     "music",
     "screen",
     "goes_out",
     "walk",
     "exercise",
     "bath",
-    "chores",
-    "friends"
+    "chores"
    ]
   },
   {
@@ -18247,6 +18303,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "coffee": {
+     "value": 1,
+     "detail": "At 5:00 in the morning, Devon 1962",
+     "source": "plath-lrb-biggs"
+    },
     "drugs": {
      "value": 1,
      "detail": "Sedatives to sleep"
@@ -18254,6 +18315,11 @@ window.RITUALS = {
     "early_riser": {
      "value": 1,
      "detail": "At about 5:00"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Riding in Devon, 1962",
+     "source": "plath-lrb-biggs"
     },
     "family": {
      "value": 1,
@@ -18266,6 +18332,16 @@ window.RITUALS = {
     "late_riser": {
      "value": 0,
      "detail": null
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Long letters, above all to her mother",
+     "source": "plath-lrb-biggs"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Took up smoking in Devon, 1962",
+     "source": "plath-lrb-biggs"
     }
    },
    "routines": [
@@ -18331,12 +18407,10 @@ window.RITUALS = {
     "day_job",
     "reading",
     "newspaper",
-    "letters",
     "music",
     "screen",
     "goes_out",
     "walk",
-    "exercise",
     "bath",
     "friends"
    ]
@@ -20506,6 +20580,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Beer or wine with friends"
     },
+    "away": {
+     "value": 0,
+     "detail": "Composed in his lodgings until dinner",
+     "source": "schubert-kreissle1"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
@@ -20518,13 +20597,33 @@ window.RITUALS = {
      "value": 0,
      "detail": "Avoided teaching even when he needed money"
     },
+    "early_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "schubert-grove"
+    },
     "early_riser": {
      "value": 1,
      "detail": "At his desk at 6:00"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "Six or seven hours every morning",
+     "source": "schubert-grove"
+    },
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Coffee house from 17:00, then the theatre and the inn",
+     "source": "schubert-grove"
+    },
+    "late_bed": {
+     "value": 1,
+     "detail": "Mid-1820s, out with friends until daybreak",
+     "source": "schubert-grove"
     },
     "late_riser": {
      "value": 0,
@@ -20534,6 +20633,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "One stretch in the morning"
     },
+    "music": {
+     "value": 1,
+     "detail": "Piano duets with friends",
+     "source": "schubert-grove"
+    },
     "newspaper": {
      "value": 1,
      "detail": null
@@ -20541,6 +20645,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Never composed after 13:00"
+    },
+    "quiet": {
+     "value": 0,
+     "detail": "A friend often sang to him while he composed",
+     "source": "schubert-kreissle1"
     },
     "social_break": {
      "value": 0,
@@ -20641,9 +20750,7 @@ window.RITUALS = {
     "nap",
     "reading",
     "letters",
-    "music",
     "screen",
-    "goes_out",
     "exercise",
     "bath",
     "chores",
@@ -21913,6 +22020,11 @@ window.RITUALS = {
      "value": 0,
      "detail": null
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Cricket and fly-fishing",
+     "source": "stoppard-litreview"
+    },
     "late_bed": {
      "value": 1,
      "detail": null
@@ -21920,6 +22032,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Until midnight, or all night in earlier years"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "In bed until 1:30 or 2:00, in later years",
+     "source": "stoppard-spectator"
     },
     "tobacco": {
      "value": 1,
@@ -21986,14 +22103,12 @@ window.RITUALS = {
     "social_break",
     "nap",
     "day_job",
-    "reading",
     "newspaper",
     "letters",
     "music",
     "screen",
     "goes_out",
     "walk",
-    "exercise",
     "bath",
     "chores",
     "family",
