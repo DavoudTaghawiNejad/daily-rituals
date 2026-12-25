@@ -716,6 +716,10 @@ window.RITUALS = {
    "title": "American Heritage, Gene Smith, The Lonigan Curse (1995)",
    "url": "https://americanheritage.com/lonigan-curse"
   },
+  "faulkner-uva-pipe": {
+   "title": "University of Virginia Library, Exhibit: His Pipe and Pipe Cleaners",
+   "url": "https://explore.lib.virginia.edu/exhibits/show/most/walk/faulkner"
+  },
   "feldman-vertical": {
    "title": "Irish Museum of Modern Art, Vertical Thoughts: Morton Feldman and the Visual Arts",
    "url": "https://www.monoskop.org/images/f/f8/Vertical_Thoughts_Morton_Feldman_and_the_Visual_Arts_2010.pdf"
@@ -799,6 +803,10 @@ window.RITUALS = {
   "goethe-sime": {
    "title": "James Sime, Life of Johann Wolfgang Goethe",
    "url": "https://www.gutenberg.org/ebooks/58972"
+  },
+  "gould-glenn-addison": {
+   "title": "Library and Archives Canada, Angela Addison, The Ultimate Soloist: A Portrait of Glenn Gould",
+   "url": "https://collectionscanada.ca/glenngould/028010-4020.14-e.html"
   },
   "gould-stephen-long": {
    "title": "The American Scholar, Priscilla Long, Remembering Steve",
@@ -919,6 +927,10 @@ window.RITUALS = {
   "johnson-boswell": {
    "title": "James Boswell, Life of Johnson (Osgood edition)",
    "url": "https://www.gutenberg.org/ebooks/1564"
+  },
+  "joyce-budgen": {
+   "title": "Frank Budgen, James Joyce and the Making of ‘Ulysses’ (1972 edition)",
+   "url": "https://digital.library.wisc.edu/1711.dl/MF2PZFZHI2WND8U"
   },
   "kafka-stastny": {
    "title": "38th IVU World Vegetarian Congress, Jan Stastny, Franz Kafka – Vegetarian Activist",
@@ -8749,6 +8761,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "tobacco": {
+     "value": 1,
+     "detail": "Dunhill pipes; accepted only pipe cleaners as gifts",
+     "source": "faulkner-uva-pipe"
+    },
     "walk": {
      "value": 1,
      "detail": "A long walk, or a ride"
@@ -10474,6 +10491,11 @@ window.RITUALS = {
     "away": {
      "value": 0,
      "detail": "Worked at home"
+    },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Lifelong insomniac from about the age of 18",
+     "source": "gould-glenn-addison"
     },
     "bed": {
      "value": 0,
@@ -12618,6 +12640,16 @@ window.RITUALS = {
      "detail": "Drank no wine for long periods, and none in later life",
      "source": "johnson-boswell"
     },
+    "alone": {
+     "value": 0,
+     "detail": "Six amanuenses copying for the Dictionary",
+     "source": "johnson-boswell"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Dictionary room upstairs in his Gough Square house",
+     "source": "johnson-boswell"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": "Complained of sleepless nights",
@@ -12806,6 +12838,11 @@ window.RITUALS = {
     "music": {
      "value": 1,
      "detail": null
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Scribbled words on waistcoat-pocket pads in Zurich",
+     "source": "joyce-budgen"
     },
     "tobacco": {
      "value": 1,
