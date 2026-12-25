@@ -372,6 +372,14 @@ window.RITUALS = {
    "title": "Martin Amis, How I Write, The Times, 1998",
    "url": "http://web.archive.org/web/20230521063714/https://martinamisweb.com/pre_2006/howamiswrites.htm"
   },
+  "armstrong-harpers": {
+   "title": "Larry L. King, Everybody’s Louie (Harper’s, 1967), part 2 on Ricky Riccardi’s blog",
+   "url": "https://dippermouth.blogspot.com/2014/12/everybodys-louie-by-larry-l-king-part-2.html"
+  },
+  "armstrong-time": {
+   "title": "Time, Music: Louis the First (21 February 1949)",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,805063-6,00.html"
+  },
   "armstrong-wikipedia": {
    "title": "Wikipedia, Louis Armstrong",
    "url": "https://en.wikipedia.org/wiki/Louis_Armstrong"
@@ -652,9 +660,21 @@ window.RITUALS = {
    "title": "Raymond Weaver, Herman Melville, Mariner and Mystic",
    "url": "https://www.gutenberg.org/ebooks/50461"
   },
+  "miller-arthur-amws": {
+   "title": "Arthur Miller Writing Studio, Arthur’s Roxbury studio",
+   "url": "https://www.arthurmillerstudio.org/"
+  },
   "miller-arthur-carroll": {
    "title": "Jim Carroll’s Blog, on the documentary by Rebecca Miller",
    "url": "https://www.jimcarrollsblog.com/blog/2022/9/8/the-unwritten-the-unspoken-and-the-unspeakablenbsparthur-millers-fruitful-conflicts"
+  },
+  "miller-arthur-leve": {
+   "title": "Ariel Leve, Arthur Miller, profile of September 2003",
+   "url": "https://www.ariel-leve.com/arthur-miller"
+  },
+  "miller-arthur-moore": {
+   "title": "Magnum Photos, Honor Moore, Arthur Miller, Neighbor and Friend",
+   "url": "https://www.magnumphotos.com/arts-culture/arthur-miller-neighbor-and-friend/"
   },
   "miller-arthur-studio": {
    "title": "Arthur Miller website, Studio",
@@ -740,6 +760,10 @@ window.RITUALS = {
    "title": "Rolling Stone, Anne Rice: The Extended 1995 Interview",
    "url": "https://www.rollingstone.com/culture/culture-features/anne-rice-interview-mikal-gilmore-1270783/"
   },
+  "rice-salon": {
+   "title": "Salon, Anne Rice, The Heart of the Night (1996)",
+   "url": "https://www.salon.com/1996/09/23/annerice_7"
+  },
   "rice-windy-city": {
    "title": "Windy City Times, Anne Rice on vampires, Tab and her gay son",
    "url": "https://www.windycitytimes.com/lgbt/Anne-Rice-on-vampires-Tab-and-her-gay-son/30599.html"
@@ -752,9 +776,21 @@ window.RITUALS = {
    "title": "Image Journal, A Conversation with Marilynne Robinson",
    "url": "https://imagejournal.org/article/conversation-marilynne-robinson/"
   },
+  "robinson-little-village": {
+   "title": "Little Village, Andres Carlstein, An interview with Marilynne Robinson (2012)",
+   "url": "https://littlevillagemag.com/?p=28908"
+  },
   "robinson-paris": {
    "title": "Marilynne Robinson, The Art of Fiction, excerpts",
    "url": "https://www.theparisreview.org/interviews/5863/the-art-of-fiction-no-198-marilynne-robinson"
+  },
+  "robinson-pbs": {
+   "title": "PBS Religion & Ethics NewsWeekly, Marilynne Robinson (2009)",
+   "url": "https://www.pbs.org/wnet/religionandethics/episodes/september-18-2009/marilynne-robinson/4244/"
+  },
+  "robinson-radcliffe": {
+   "title": "Radcliffe Institute, Marilynne Robinson Is Fully Present",
+   "url": "https://www.radcliffe.harvard.edu/news-and-ideas/marilynne-robinson-is-fully-present"
   },
   "robinson-sun-valley": {
    "title": "Sun Valley Magazine, Idaho’s Own",
@@ -1882,6 +1918,11 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Lived on the road with a strict ritual of home remedies before and after every show.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Bourbon and beer after shows",
+     "source": "armstrong-harpers"
+    },
     "away": {
      "value": 1,
      "detail": "On tour, with more than 300 performances a year",
@@ -1895,6 +1936,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "coffee": {
+     "value": 1,
+     "detail": "With ham and eggs after the show",
+     "source": "armstrong-time"
+    },
     "drugs": {
      "value": 1,
      "detail": "Cannabis nearly every day"
@@ -1902,6 +1948,11 @@ window.RITUALS = {
     "early_bed": {
      "value": 0,
      "detail": null
+    },
+    "family": {
+     "value": 1,
+     "detail": "After-show meal with his wife Lucille",
+     "source": "armstrong-time"
     },
     "friends": {
      "value": 1,
@@ -1922,6 +1973,11 @@ window.RITUALS = {
     "music": {
      "value": 1,
      "detail": null
+    },
+    "night_worker": {
+     "value": 1,
+     "detail": "Shows often ended between 2:00 and 4:00",
+     "source": "armstrong-time"
     }
    },
    "routines": [
@@ -4906,9 +4962,39 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote no more than three hours a day, so that it stayed an adventure.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Sherry, and vintage French wine",
+     "source": "cather-woodress"
+    },
+    "alone": {
+     "value": 1,
+     "detail": "Kept to herself, writing in the attic",
+     "source": "cather-woodress"
+    },
+    "bed": {
+     "value": 0,
+     "detail": "At a table, in a tent or in the attic",
+     "source": "cather-woodress"
+    },
     "chores": {
      "value": 1,
      "detail": null
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "Decaffeinated, brewed specially and very hot",
+     "source": "cather-woodress"
+    },
+    "day_job": {
+     "value": 0,
+     "detail": "Never went back to office work after 1912",
+     "source": "cather-woodress"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Shared home and meals with Edith Lewis",
+     "source": "cather-woodress"
     },
     "friends": {
      "value": 1,
@@ -4944,6 +5030,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "Wrote in a tent in a meadow to get away from her hotel",
      "source": "cather-nasty-women"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Browsing at the New York Society Library",
+     "source": "cather-woodress"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Afternoon tea was essential to her",
+     "source": "cather-woodress"
     },
     "walk": {
      "value": 1,
@@ -14593,10 +14689,25 @@ window.RITUALS = {
      "detail": "Cooked and made furniture",
      "source": "miller-arthur-carroll"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "Nearly every day he was at Roxbury",
+     "source": "miller-arthur-amws"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Played tennis daily until his eighties",
+     "source": "miller-arthur-leve"
+    },
     "family": {
      "value": 1,
      "detail": "Gardened with his wife",
      "source": "miller-arthur-studio"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Frequent dinners with friends at Roxbury",
+     "source": "miller-arthur-moore"
     },
     "letters": {
      "value": 1,
@@ -14612,6 +14723,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "His studio was a place of quiet",
      "source": "miller-arthur-studio"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Until about 1978, then stopped at once",
+     "source": "miller-arthur-leve"
     },
     "walk": {
      "value": 1,
@@ -17728,10 +17844,25 @@ window.RITUALS = {
      "detail": "Gave it up after years of heavy drinking",
      "source": "rice-rolling-stone"
     },
+    "away": {
+     "value": 0,
+     "detail": "Upstairs office in her New Orleans house",
+     "source": "rice-rolling-stone"
+    },
+    "bed": {
+     "value": 0,
+     "detail": "At the desk in her upstairs office",
+     "source": "rice-rolling-stone"
+    },
     "coffee": {
      "value": 1,
      "detail": "All afternoon",
      "source": "rice-windy-city"
+    },
+    "drugs": {
+     "value": 0,
+     "detail": "Gave up marijuana young and never went back",
+     "source": "rice-playboy"
     },
     "family": {
      "value": 1,
@@ -17741,6 +17872,11 @@ window.RITUALS = {
     "letters": {
      "value": 1,
      "detail": null
+    },
+    "music": {
+     "value": 1,
+     "detail": "Violin concertos and bluegrass on loud speakers",
+     "source": "rice-salon"
     },
     "newspaper": {
      "value": 1,
@@ -17941,6 +18077,11 @@ window.RITUALS = {
      "detail": "Keeps to herself to get her work done",
      "source": "robinson-paris"
     },
+    "away": {
+     "value": 0,
+     "detail": "Writes in whichever room at home suits her",
+     "source": "robinson-pbs"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": null
@@ -17960,6 +18101,11 @@ window.RITUALS = {
      "detail": "Writes when something is on her mind",
      "source": "robinson-goodreads"
     },
+    "newspaper": {
+     "value": 1,
+     "detail": "New York Times, Washington Post, Wall Street Journal",
+     "source": "robinson-radcliffe"
+    },
     "night_worker": {
      "value": 1,
      "detail": "Reads or writes when she cannot sleep"
@@ -17972,6 +18118,11 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Old films she first saw as a child",
+     "source": "robinson-little-village"
     },
     "walk": {
      "value": 1,
