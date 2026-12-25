@@ -2,7 +2,7 @@
 
 For an AI (or a person) asked to fill gaps in the habits database. Read all of it before the first search. It sums up the rules of the first round of research (December 2026) and what that round learned about sources.
 
-The site compares the daily habits of the 161 people in Mason Currey's *Daily Rituals*. For each person and each of 34 habits the answer is yes, no or not known. The job is to turn "not known" into a **sourced** yes or no. A correct "not known" is better than a guess: never fill a gap because it seems likely.
+The site compares the daily habits of the 161 people in Mason Currey's *Daily Rituals*. For each person and each of 36 habits the answer is yes, no or not known. The job is to turn "not known" into a **sourced** yes or no. A correct "not known" is better than a guess: never fill a gap because it seems likely.
 
 ## Working in the repository
 
@@ -38,7 +38,7 @@ Look for the no answers on purpose: sources mention what people drank far more o
 - A secretary or servant somewhere in the house does not make `alone` a no; only someone in the room while the person works does.
 - Teaching a child, or other time spent with relatives, is `family`, not `chores`.
 
-## The 34 habits (id: yes if; no if)
+## The 36 habits (id: yes if; no if)
 
 - early_riser: up before 7:00; usually up at 7:00 or later
 - late_riser: up at 9:00 or later, or called a late riser; usually up before 9:00
@@ -47,7 +47,9 @@ Look for the no answers on purpose: sources mention what people drank far more o
 - bad_sleep: insomnia, wakes for hours, or pills to sleep; said to sleep well
 - night_worker: main work continues after 22:00; stops earlier, or says they cannot work at night
 - every_day: no regular day off, weekends included; weekdays only, or months without work
-- long_break: 2 hours or more between two stretches of work, or a lunch that long; one stretch, or only short breaks
+- long_break: 2 hours or more between two stretches of work; one stretch, or only short breaks
+- lunch_90: a midday meal of 1.5 hours or more; lunch is short, skipped or eaten at work
+- lunch_120: a midday meal of 2 hours or more; lunch is shorter than that
 - social_break: friends, guests or colleagues between two stretches of work, or a walk or other physical activity with anyone, family included; alone until work is over
 - nap: sleeps during the day; says they never nap
 - coffee: drinks it regularly; avoids it or gave it up
@@ -75,7 +77,7 @@ Look for the no answers on purpose: sources mention what people drank far more o
 - friends: regular time with friends, guests or visitors; receives nobody
 - household: a partner, relative or servant is described running it; does it alone
 
-An early riser cannot be a late riser; early to bed cannot be late to bed. `add_facts.py` adds the opposite no by itself.
+An early riser cannot be a late riser; early to bed cannot be late to bed. A lunch of 2 hours is also one of 1.5 hours, and without a lunch of 1.5 hours there is none of 2. `add_facts.py` adds these opposite and implied answers by itself. A long lunch after the last stretch of work is a long lunch, not a long break.
 
 ## Sources
 

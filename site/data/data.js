@@ -112,11 +112,27 @@ window.RITUALS = {
   },
   {
    "id": "long_break",
-   "label": "Long break or lunch, 2 h or more",
-   "negative": "No long break or long lunch",
+   "label": "Long break, 2 h or more",
+   "negative": "No long break",
    "group": "Rhythm",
-   "definition": "Two hours or more between two stretches of work, or a lunch of two hours or more",
+   "definition": "Two hours or more between two stretches of work",
    "timetableShows": 1
+  },
+  {
+   "id": "lunch_90",
+   "label": "Long lunch, 1.5 h or more",
+   "negative": "No lunch of 1.5 h or more",
+   "group": "Rhythm",
+   "definition": "A midday meal lasting an hour and a half or more",
+   "timetableShows": 0
+  },
+  {
+   "id": "lunch_120",
+   "label": "Long lunch, 2 h or more",
+   "negative": "No lunch of 2 h or more",
+   "group": "Rhythm",
+   "definition": "A midday meal lasting two hours or more",
+   "timetableShows": 0
   },
   {
    "id": "social_break",
@@ -2238,6 +2254,14 @@ window.RITUALS = {
      "value": 1,
      "detail": "Pub, lunch and a nap"
     },
+    "lunch_120": {
+     "value": 1,
+     "detail": "Drinks and lunch at the pub or club until about 15:30"
+    },
+    "lunch_90": {
+     "value": 1,
+     "detail": "Drinks and lunch at the pub or club until about 15:30"
+    },
     "music": {
      "value": 1,
      "detail": null
@@ -2559,6 +2583,16 @@ window.RITUALS = {
      "source": "amis-martin-irish-times"
     },
     "long_break": {
+     "value": 0,
+     "detail": "Did not stop for lunch",
+     "source": "amis-martin-times-1998"
+    },
+    "lunch_120": {
+     "value": 0,
+     "detail": "Did not stop for lunch",
+     "source": "amis-martin-times-1998"
+    },
+    "lunch_90": {
      "value": 0,
      "detail": "Did not stop for lunch",
      "source": "amis-martin-times-1998"
@@ -3371,9 +3405,13 @@ window.RITUALS = {
      "value": 0,
      "detail": null
     },
-    "long_break": {
+    "lunch_120": {
      "value": 1,
-     "detail": "A long restaurant lunch after his morning of work"
+     "detail": "A long restaurant lunch after the morning’s work"
+    },
+    "lunch_90": {
+     "value": 1,
+     "detail": "A long restaurant lunch after the morning’s work"
     },
     "night_worker": {
      "value": 0,
@@ -3485,6 +3523,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "long_break",
     "nap",
     "day_job",
     "newspaper",
@@ -5418,6 +5457,14 @@ window.RITUALS = {
     "long_break": {
      "value": 0,
      "detail": "Only lunch between his two sessions"
+    },
+    "lunch_120": {
+     "value": 0,
+     "detail": "The same lunch every day, for an hour"
+    },
+    "lunch_90": {
+     "value": 0,
+     "detail": "The same lunch every day, for an hour"
     },
     "music": {
      "value": 1,
@@ -7533,6 +7580,14 @@ window.RITUALS = {
      "detail": null
     },
     "long_break": {
+     "value": 0,
+     "detail": "Only a short lunch"
+    },
+    "lunch_120": {
+     "value": 0,
+     "detail": "Only a short lunch"
+    },
+    "lunch_90": {
      "value": 0,
      "detail": "Only a short lunch"
     },
@@ -11432,6 +11487,14 @@ window.RITUALS = {
      "value": 0,
      "detail": "One stretch in the morning"
     },
+    "lunch_120": {
+     "value": 0,
+     "detail": "Dinner at about 14:00, for an hour"
+    },
+    "lunch_90": {
+     "value": 0,
+     "detail": "Dinner at about 14:00, for an hour"
+    },
     "night_worker": {
      "value": 0,
      "detail": "Read aloud to his wife in the evening"
@@ -12970,6 +13033,14 @@ window.RITUALS = {
      "value": 1,
      "detail": "About 10:00"
     },
+    "lunch_120": {
+     "value": 0,
+     "detail": "From 13:00 to 14:00"
+    },
+    "lunch_90": {
+     "value": 0,
+     "detail": "From 13:00 to 14:00"
+    },
     "music": {
      "value": 1,
      "detail": null
@@ -13303,6 +13374,14 @@ window.RITUALS = {
     "long_break": {
      "value": 1,
      "detail": "Most of the time between office and desk"
+    },
+    "lunch_120": {
+     "value": 0,
+     "detail": "From 14:15 until 15:00 or 15:30"
+    },
+    "lunch_90": {
+     "value": 0,
+     "detail": "From 14:15 until 15:00 or 15:30"
     },
     "nap": {
      "value": 1,
@@ -13866,6 +13945,10 @@ window.RITUALS = {
     "long_break": {
      "value": 1,
      "detail": "Lunch, his walk and hours with a friend"
+    },
+    "lunch_90": {
+     "value": 1,
+     "detail": "Could last until 15:00, with guests"
     },
     "night_worker": {
      "value": 0,
@@ -20432,6 +20515,14 @@ window.RITUALS = {
      "value": 0,
      "detail": "An hour for lunch"
     },
+    "lunch_120": {
+     "value": 0,
+     "detail": "An hour for lunch"
+    },
+    "lunch_90": {
+     "value": 0,
+     "detail": "An hour for lunch"
+    },
     "newspaper": {
      "value": 1,
      "detail": null
@@ -20616,6 +20707,14 @@ window.RITUALS = {
      "detail": null
     },
     "long_break": {
+     "value": 0,
+     "detail": "Only a short lunch"
+    },
+    "lunch_120": {
+     "value": 0,
+     "detail": "Only a short lunch"
+    },
+    "lunch_90": {
      "value": 0,
      "detail": "Only a short lunch"
     },
@@ -20938,6 +21037,14 @@ window.RITUALS = {
     "long_break": {
      "value": 1,
      "detail": "From noon to 15:30"
+    },
+    "lunch_120": {
+     "value": 1,
+     "detail": "With Beauvoir and friends, 13:30 to 15:30"
+    },
+    "lunch_90": {
+     "value": 1,
+     "detail": "With Beauvoir and friends, 13:30 to 15:30"
     },
     "social_break": {
      "value": 1,
@@ -21518,6 +21625,14 @@ window.RITUALS = {
     "long_break": {
      "value": 0,
      "detail": "Ate a ham sandwich in the studio"
+    },
+    "lunch_120": {
+     "value": 0,
+     "detail": "A ham sandwich in the studio"
+    },
+    "lunch_90": {
+     "value": 0,
+     "detail": "A ham sandwich in the studio"
     },
     "night_worker": {
      "value": 0,
@@ -24503,6 +24618,14 @@ window.RITUALS = {
      "source": "twain-paine"
     },
     "long_break": {
+     "value": 0,
+     "detail": "Skipped lunch"
+    },
+    "lunch_120": {
+     "value": 0,
+     "detail": "Skipped lunch"
+    },
+    "lunch_90": {
      "value": 0,
      "detail": "Skipped lunch"
     },

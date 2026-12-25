@@ -8,6 +8,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OPPOSITE = {"early_riser": "late_riser", "late_riser": "early_riser",
             "early_bed": "late_bed", "late_bed": "early_bed"}
+# A lunch of 2 h is also one of 1.5 h; without a lunch of 1.5 h there is none of 2 h.
+IMPLIES = {("lunch_120", 1): ("lunch_90", 1), ("lunch_90", 0): ("lunch_120", 0)}
 db = sqlite3.connect(ROOT / "database/rituals.sqlite")
 db.execute("PRAGMA foreign_keys = ON")
 people = {r[0] for r in db.execute("SELECT id FROM people")}
@@ -56,6 +58,9 @@ for n, line in enumerate((ROOT / "research/facts.tsv").read_text(encoding="utf-8
     rows = [(habit, value, detail or None)]
     if habit in OPPOSITE and value and (person, OPPOSITE[habit]) not in facts:
         rows.append((OPPOSITE[habit], 0, None))
+    implied = IMPLIES.get((habit, value))
+    if implied and (person, implied[0]) not in facts:
+        rows.append((implied[0], implied[1], detail or None))
     for h, v, d in rows:
         db.execute("INSERT INTO facts VALUES(?,?,?,?,?)", (person, h, v, d, source))
         facts[person, h] = (v, source)

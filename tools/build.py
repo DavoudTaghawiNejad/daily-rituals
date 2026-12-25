@@ -165,6 +165,9 @@ def main():
         early = p["facts"].get("early_riser", {}).get("value")
         if early is not None and wake and bool(early) != any(60 <= w < 420 for w in wake):
             warnings.append(f"{name}: early-riser fact and timetable disagree")
+        lunch90, lunch120 = (p["facts"].get(h, {}).get("value") for h in ("lunch_90", "lunch_120"))
+        if lunch120 == 1 and lunch90 == 0:
+            errors.append(f"{name}: a lunch of 2 h or more is also one of 1.5 h or more")
         p["assumed"] = [f["id"] for f in fact_types if f["timetableShows"] and f["id"] not in p["facts"] and missing(f["id"], p["routines"], counts)]
         people.append(p)
 
