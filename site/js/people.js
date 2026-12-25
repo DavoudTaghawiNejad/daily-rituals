@@ -97,7 +97,10 @@ function draw() {
     (habits.length > 1 ? ` <span class="tally"><i></i>${together}: ${all} of ${sure}</span>` : '');
   /* A bar per selected habit with the share of people who match it, and one for all of them together.
      Shares are of the people whose answers are known; the numbers themselves appear on hovering. */
-  const bars = habits.map(id => ({ cls: picked.get(id) === 0 ? 'neg' : '', k: colour(id), name: label(id), n: here.filter(p => fits(p, id)).length, of: known(here, id).length }));
+  /* Habits that differ only in length stand together in the chart, the shorter first. */
+  const SPANS = [['break_60', 'long_break'], ['lunch_90', 'lunch_120']];
+  const order = id => { const g = SPANS.find(x => x.includes(id)); return g ? Math.min(...g.map(x => habits.includes(x) ? habits.indexOf(x) : Infinity)) + g.indexOf(id) / 10 : habits.indexOf(id); };
+  const bars = [...habits].sort((a, b) => order(a) - order(b)).map(id => ({ cls: picked.get(id) === 0 ? 'neg' : '', k: colour(id), name: label(id), n: here.filter(p => fits(p, id)).length, of: known(here, id).length }));
   if (habits.length > 1) bars.push({ cls: 'all', k: '', name: together, n: all, of: sure });
   // In "or" mode a second column counts only the people for whom every selected habit is known.
   if (habits.length > 1 && mode === 'or') {
