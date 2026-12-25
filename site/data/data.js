@@ -492,6 +492,18 @@ window.RITUALS = {
    "title": "University of South Carolina, Big man on campus",
    "url": "https://www.sc.edu/uofsc/posts/2018/10/james_dickey_big_man_on_campus.php"
   },
+  "erdos-ams": {
+   "title": "Notices of the AMS, László Babai and Joel Spencer, Paul Erdős (1913–1996)",
+   "url": "https://people.cs.rutgers.edu/~sg1108/math/People/Math/erdos_comm.pdf"
+  },
+  "erdos-hoffman": {
+   "title": "Paul Hoffman, The Man Who Loved Only Numbers, chapter one (The New York Times)",
+   "url": "https://archive.nytimes.com/www.nytimes.com/books/first/h/hoffman-man.html"
+  },
+  "feldman-vertical": {
+   "title": "Irish Museum of Modern Art, Vertical Thoughts: Morton Feldman and the Visual Arts",
+   "url": "https://www.monoskop.org/images/f/f8/Vertical_Thoughts_Morton_Feldman_and_the_Visual_Arts_2010.pdf"
+  },
   "fellini-angelucci": {
    "title": "Gianfranco Angelucci, Le notti di Federico (IBC, 1998)",
    "url": "https://patrimonioculturale.regione.emilia-romagna.it/piani-programmi-progetti/valorizzazione-del-patrimonio-culturale/centenari/federico-fellini/allegati/Angelucci.pdf/@@download/file"
@@ -576,6 +588,10 @@ window.RITUALS = {
    "title": "Frank Preston Stearns, The Life and Genius of Nathaniel Hawthorne",
    "url": "https://www.gutenberg.org/ebooks/7170"
   },
+  "heller-taipei": {
+   "title": "Taipei Times (from The Guardian), Ian Sansom, review of Yossarian Slept Here and Just One Catch",
+   "url": "https://www.taipeitimes.com/News/feat/archives/2011/11/20/2003518740"
+  },
   "hemingway-bianchi": {
    "title": "Nicole Bianchi, How to Keep a Writing Notebook",
    "url": "https://nicolebianchi.com/how-to-keep-writing-notebook/"
@@ -659,6 +675,10 @@ window.RITUALS = {
   "lynch-open-culture": {
    "title": "Open Culture, David Lynch Explains How Simple Daily Habits Enhance His Creativity",
    "url": "https://www.openculture.com/2020/11/david-lynch-explains-how-simple-daily-habits-enhance-his-creativity.html"
+  },
+  "mccullers-lrb-oates": {
+   "title": "London Review of Books, Joyce Carol Oates, You are the we of me",
+   "url": "https://www.lrb.co.uk/the-paper/v21/n17/joyce-carol-oates/you-are-the-we-of-me"
   },
   "mccullers-npr-cocktails": {
    "title": "NPR, Great American Writers and Their Cocktails",
@@ -7286,6 +7306,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "In intense collaborations"
     },
+    "chores": {
+     "value": 0,
+     "detail": "Never cooked; hosts washed his clothes",
+     "source": "erdos-hoffman"
+    },
     "coffee": {
      "value": 1,
      "detail": "Strong espresso"
@@ -7301,6 +7326,21 @@ window.RITUALS = {
     "early_riser": {
      "value": 1,
      "detail": "Often by 4:30"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "No job, worked constantly",
+     "source": "erdos-ams"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Ping-pong, still with Ron Graham in his eighties",
+     "source": "erdos-hoffman"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Lived as a guest in colleagues’ homes",
+     "source": "erdos-hoffman"
     },
     "late_bed": {
      "value": 1,
@@ -7318,9 +7358,24 @@ window.RITUALS = {
      "value": 0,
      "detail": "Kept talking maths through short meals"
     },
+    "music": {
+     "value": 1,
+     "detail": "Liked classical music, which he called noise",
+     "source": "erdos-ams"
+    },
     "night_worker": {
      "value": 1,
      "detail": "Until 1:30"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Always carried a notebook for sudden insights",
+     "source": "erdos-hoffman"
+    },
+    "screen": {
+     "value": 0,
+     "detail": "Saw his last film in the 1950s",
+     "source": "erdos-hoffman"
     }
    },
    "routines": [
@@ -7783,6 +7838,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "Up at 6:00"
     },
+    "friends": {
+     "value": 1,
+     "detail": "Daily lunch with Brian O’Doherty and Barbara Novak, 1960s",
+     "source": "feldman-vertical"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Daily lunch at the Burgacue coffee shop, 1960s",
+     "source": "feldman-vertical"
+    },
     "household": {
      "value": 0,
      "detail": "Did the shopping, cooking and housework himself"
@@ -7802,6 +7867,11 @@ window.RITUALS = {
     "quiet": {
      "value": 0,
      "detail": "Usually composed in the middle of bustle"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "A great reader of biographies",
+     "source": "feldman-vertical"
     },
     "social_break": {
      "value": 0,
@@ -9906,6 +9976,11 @@ window.RITUALS = {
      "detail": "Nobody was allowed near his workroom",
      "source": "hamsun-larsen"
     },
+    "reading": {
+     "value": 1,
+     "detail": "Memoirs and travel books from his large library",
+     "source": "hamsun-larsen"
+    },
     "tobacco": {
      "value": 1,
      "detail": "A pipe after supper",
@@ -10116,6 +10191,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote Catch-22 at the kitchen table, two or three hours a night for eight years.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Many martinis in his advertising years",
+     "source": "heller-taipei"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
@@ -10155,6 +10235,11 @@ window.RITUALS = {
     "music": {
      "value": 1,
      "detail": null
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Phrases, ideas and scenes on index cards",
+     "source": "heller-taipei"
     }
    },
    "routines": [
@@ -14316,6 +14401,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "friends": {
+     "value": 1,
+     "detail": "Tennessee Williams, Auden and many others",
+     "source": "mccullers-lrb-oates"
+    },
     "late_bed": {
      "value": 0,
      "detail": null
@@ -14332,6 +14422,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Hot tea with sherry from a flask",
      "source": "mccullers-npr-cocktails"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Chain-smoked, even after her strokes",
+     "source": "mccullers-lrb-oates"
     },
     "walk": {
      "value": 1,
