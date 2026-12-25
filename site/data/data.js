@@ -520,6 +520,10 @@ window.RITUALS = {
    "title": "Boswelliana, with a memoir by Charles Rogers",
    "url": "https://www.gutenberg.org/ebooks/52163"
   },
+  "boswell-temple": {
+   "title": "James Boswell, Letters of James Boswell addressed to the Rev. W. J. Temple (1857)",
+   "url": "https://archive.org/details/lettersofjamesbo00boswuoft"
+  },
   "bourgeois-artsy": {
    "title": "Artsy, The Morning Routines of Famous Artists",
    "url": "https://www.artsy.net/article/artsy-editorial-morning-routines-famous-artists-andy-warhol-louise-bourgeois"
@@ -712,6 +716,14 @@ window.RITUALS = {
    "title": "Italy Segreta, At Dinner with Fellini",
    "url": "https://italysegreta.com/at-dinner-with-fellini/"
   },
+  "fitzgerald-lipress": {
+   "title": "Long Island Press, Spencer Rumsey, From Great Neck to Great Gatsby: F. Scott Fitzgerald’s L.I. Journey",
+   "url": "https://www.longislandpress.com/2013/06/05/from-great-neck-to-great-gatsby-f-scott-fitzgeralds-l-i-journey/"
+  },
+  "fitzgerald-pope": {
+   "title": "PBS American Masters, Eleanor Turnbull Pope Interview #2",
+   "url": "https://www.pbs.org/wnet/americanmasters/archive/interview/eleanor-turnbull-pope-interview-2/"
+  },
   "franklin-bruce-1": {
    "title": "William Cabell Bruce, Benjamin Franklin, Self-Revealed, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/36896"
@@ -800,6 +812,14 @@ window.RITUALS = {
    "title": "Henry James, Hawthorne",
    "url": "https://www.gutenberg.org/ebooks/18566"
   },
+  "hawthorne-julian": {
+   "title": "Julian Hawthorne, Nathaniel Hawthorne and His Wife, Volume I",
+   "url": "https://archive.org/details/nathanielhawthor01hawtuoft"
+  },
+  "hawthorne-lathrop": {
+   "title": "Rose Hawthorne Lathrop, Memories of Hawthorne",
+   "url": "https://www.gutenberg.org/ebooks/6926"
+  },
   "hawthorne-stearns": {
    "title": "Frank Preston Stearns, The Life and Genius of Nathaniel Hawthorne",
    "url": "https://www.gutenberg.org/ebooks/7170"
@@ -811,6 +831,14 @@ window.RITUALS = {
   "hemingway-bianchi": {
    "title": "Nicole Bianchi, How to Keep a Writing Notebook",
    "url": "https://nicolebianchi.com/how-to-keep-writing-notebook/"
+  },
+  "hemingway-lola": {
+   "title": "The Hemingway Society, Eileen Martin and Greer Rising, Her Name Was Lola Richards",
+   "url": "https://www.hemingwaysociety.org/her-name-was-lola-richards"
+  },
+  "hemingway-ross": {
+   "title": "The New Yorker, Lillian Ross, How Do You Like It Now, Gentlemen?",
+   "url": "https://www.newyorker.com/magazine/1950/05/13/how-do-you-like-it-now-gentlemen"
   },
   "highsmith-bfi": {
    "title": "Sight and Sound, Gerald Peary, “I don’t want to know movie directors”: Patricia Highsmith on her film adaptations",
@@ -867,6 +895,14 @@ window.RITUALS = {
   "kahn-mcguigan": {
    "title": "Architectural Record, Cathleen McGuigan, Review of Our Days Are Like Full Years by Harriet Pattison",
    "url": "https://www.architecturalrecord.com/articles/15023-review-of-our-days-are-like-full-years-a-memoir-with-letters-from-louis-kahn"
+  },
+  "kalman-longreads": {
+   "title": "Longreads, Jessica Gross, ‘The Good Is Elusive and Transitory in This World’ (interview with Maira Kalman)",
+   "url": "https://longreads.com/2015/11/03/the-good-is-illusive-and-transitory-in-this-world/"
+  },
+  "kalman-mediabistro": {
+   "title": "Mediabistro, Maira Kalman on Walking, Drawing, and How It All Comes Down to a Stroll in the Park",
+   "url": "https://www.mediabistro.com/archive/maira-kalman-on-walking-drawing-and-how-it-all-comes-down-to-a-stroll-in-the-park"
   },
   "kant-de-quincey": {
    "title": "Thomas De Quincey, The Last Days of Immanuel Kant",
@@ -5262,6 +5298,11 @@ window.RITUALS = {
      "detail": "Resolved again and again to drink less wine",
      "source": "boswell-boswelliana"
     },
+    "alone": {
+     "value": 0,
+     "detail": "Revised the Life of Johnson with Malone, 1789–91",
+     "source": "boswell-temple"
+    },
     "early_riser": {
      "value": 0,
      "detail": "Woken at 8:00, and stayed in bed"
@@ -8888,6 +8929,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Came to think he needed it to write"
     },
+    "away": {
+     "value": 1,
+     "detail": "Room above the garage at Great Neck, 1922–24",
+     "source": "fitzgerald-lipress"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": "Made worse by drink and depression",
@@ -8910,6 +8956,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "A housekeeper at Great Neck",
+     "source": "fitzgerald-lipress"
+    },
     "late_bed": {
      "value": 1,
      "detail": null
@@ -8921,6 +8972,16 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "On and off until 3:30"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Retreated above the garage from domestic rows",
+     "source": "fitzgerald-lipress"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Cigarettes, with nicotine-stained fingers",
+     "source": "fitzgerald-pope"
     }
    },
    "routines": [
@@ -11004,6 +11065,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "A cook at the Old Manse and at Lenox",
+     "source": "hawthorne-julian"
+    },
     "long_break": {
      "value": 0,
      "detail": "One stretch in the morning"
@@ -11032,6 +11098,11 @@ window.RITUALS = {
     "tea": {
      "value": 1,
      "detail": "With his wife"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "One fine cigar a day",
+     "source": "hawthorne-lathrop"
     },
     "walk": {
      "value": 1,
@@ -11255,6 +11326,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "At 5:30 or 6:00, even after drinking late"
     },
+    "household": {
+     "value": 1,
+     "detail": "Maids and a cook at the Finca Vigía",
+     "source": "hemingway-lola"
+    },
     "late_riser": {
      "value": 0,
      "detail": null
@@ -11279,6 +11355,11 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "One stretch alone"
+    },
+    "tobacco": {
+     "value": 0,
+     "detail": "Said smoking spoilt his sense of smell",
+     "source": "hemingway-ross"
     }
    },
    "routines": [
@@ -13149,6 +13230,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "coffee": {
+     "value": 1,
+     "detail": "In the kitchen after waking at 6:00",
+     "source": "kalman-longreads"
+    },
     "early_riser": {
      "value": 1,
      "detail": "At about 6:00"
@@ -13164,6 +13250,11 @@ window.RITUALS = {
     "goes_out": {
      "value": 1,
      "detail": null
+    },
+    "late_bed": {
+     "value": 0,
+     "detail": "Asleep by 22:00 or 23:00",
+     "source": "kalman-longreads"
     },
     "late_riser": {
      "value": 0,
@@ -13185,9 +13276,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Never works at night"
     },
+    "notes": {
+     "value": 1,
+     "detail": "Always carries a sketchbook and camera",
+     "source": "kalman-mediabistro"
+    },
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "screen": {
+     "value": 1,
+     "detail": "British murder mysteries in bed at night",
+     "source": "kalman-longreads"
     },
     "walk": {
      "value": 1,
@@ -13309,7 +13410,6 @@ window.RITUALS = {
     "day_job",
     "reading",
     "letters",
-    "screen",
     "exercise",
     "bath",
     "chores",
