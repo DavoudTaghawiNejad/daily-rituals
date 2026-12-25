@@ -528,6 +528,14 @@ window.RITUALS = {
    "title": "A short history of insomnia",
    "url": "https://theconversation.com/a-short-history-of-insomnia-and-how-we-became-obsessed-with-sleep-211729"
   },
+  "cornell-lrb-wood": {
+   "title": "London Review of Books, Gaby Wood, Boxing the City",
+   "url": "https://pugpig.lrb.co.uk/the-paper/v19/n15/gaby-wood/boxing-the-city"
+  },
+  "cornell-slate-danto": {
+   "title": "Slate, Arthur Danto, Little Boxes",
+   "url": "https://www.slate.com/articles/arts/books/1997/03/little_boxes.html"
+  },
   "darwin-life-letters-1": {
    "title": "Francis Darwin, Life and Letters of Charles Darwin, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/2087"
@@ -547,6 +555,14 @@ window.RITUALS = {
   "dickey-usc": {
    "title": "University of South Carolina, Big man on campus",
    "url": "https://www.sc.edu/uofsc/posts/2018/10/james_dickey_big_man_on_campus.php"
+  },
+  "eliot-lrb-collini": {
+   "title": "London Review of Books, Stefan Collini, Capital Brandy: Eliot on the Run",
+   "url": "https://www.lrb.co.uk/the-paper/v48/n05/stefan-collini/capital-brandy"
+  },
+  "eliot-time-1950": {
+   "title": "TIME, Reflections: Mr. Eliot (6 March 1950)",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,858646-1,00.html"
   },
   "erdos-ams": {
    "title": "Notices of the AMS, László Babai and Joel Spencer, Paul Erdős (1913–1996)",
@@ -599,6 +615,10 @@ window.RITUALS = {
   "fuller-wikipedia": {
    "title": "Wikipedia, Buckminster Fuller",
    "url": "https://en.wikipedia.org/wiki/Buckminster_Fuller"
+  },
+  "gass-vice": {
+   "title": "VICE, Paul Maliszewski, William H. Gass",
+   "url": "https://www.vice.com/en/article/william-h-gass-279-v16n12/"
   },
   "goethe-eckermann": {
    "title": "Johann Peter Eckermann, Gespräche mit Goethe",
@@ -5888,6 +5908,11 @@ window.RITUALS = {
    "field": "Visual art",
    "summary": "Built his boxes at the kitchen table at night, after a job he disliked.",
    "facts": {
+    "alone": {
+     "value": 1,
+     "detail": "At night once the household was asleep; until 1961",
+     "source": "cornell-slate-danto"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
@@ -5895,6 +5920,11 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Cooked for and looked after his disabled brother",
+     "source": "cornell-lrb-wood"
     },
     "day_job": {
      "value": 1,
@@ -5919,6 +5949,11 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Weak tea with shop-bought cake",
+     "source": "cornell-slate-danto"
     }
    },
    "routines": [
@@ -5994,7 +6029,6 @@ window.RITUALS = {
     "walk",
     "exercise",
     "bath",
-    "chores",
     "family",
     "friends"
    ]
@@ -7422,17 +7456,57 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Worked in a bank by day and was glad to have the evenings left for poetry.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Pink gin; earlier kept bourbon by the bed",
+     "source": "eliot-time-1950"
+    },
+    "alone": {
+     "value": 1,
+     "detail": "Typed his own verse, in his room",
+     "source": "eliot-time-1950"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Evenings in his room at the shared Chelsea flat",
+     "source": "eliot-time-1950"
+    },
     "day_job": {
      "value": 1,
      "detail": "Clerk at Lloyds Bank"
+    },
+    "early_riser": {
+     "value": 0,
+     "detail": "Day began at 8:00, around 1950",
+     "source": "eliot-time-1950"
     },
     "friends": {
      "value": 1,
      "detail": null
     },
+    "late_riser": {
+     "value": 0,
+     "detail": "Day began at 8:00, around 1950",
+     "source": "eliot-time-1950"
+    },
     "long_break": {
      "value": 1,
      "detail": "Between the bank and his poetry"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Sang American folk ballads, off key",
+     "source": "eliot-time-1950"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "The Times crossword on the bus to Faber",
+     "source": "eliot-time-1950"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "In wartime, no visitors before lunch",
+     "source": "eliot-lrb-collini"
     },
     "social_break": {
      "value": 1,
@@ -7543,9 +7617,7 @@ window.RITUALS = {
     "night_worker",
     "nap",
     "reading",
-    "newspaper",
     "letters",
-    "music",
     "screen",
     "goes_out",
     "walk",
@@ -9125,6 +9197,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Photographed decaying corners of the city before sitting down to write, preferably angry.",
    "facts": {
+    "bed": {
+     "value": 0,
+     "detail": "At the typewriter, talking the sentences aloud",
+     "source": "gass-vice"
+    },
     "day_job": {
      "value": 1,
      "detail": "Taught philosophy"
@@ -11540,6 +11617,16 @@ window.RITUALS = {
      "detail": "Evenings at home",
      "source": "james-william-letters-2"
     },
+    "friends": {
+     "value": 1,
+     "detail": "Neighbours, students and visitors, often unplanned",
+     "source": "james-william-letters-2"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Monthly winter dinners of a club of old friends",
+     "source": "james-william-letters-2"
+    },
     "household": {
      "value": 1,
      "detail": "His wife carried the housekeeping",
@@ -11567,6 +11654,11 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "social_break": {
+     "value": 1,
+     "detail": "Callers after his nap; students brought home to lunch",
+     "source": "james-william-letters-2"
     },
     "tea": {
      "value": 1,
