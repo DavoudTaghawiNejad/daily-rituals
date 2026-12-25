@@ -436,6 +436,10 @@ window.RITUALS = {
    "title": "Mary F. Sandars, Honoré de Balzac",
    "url": "https://www.gutenberg.org/ebooks/9548"
   },
+  "baum-ewb": {
+   "title": "Encyclopedia of World Biography, L. Frank Baum (Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/l-frank-baum"
+  },
   "beattie-paris": {
    "title": "Ann Beattie, The Art of Fiction No. 209",
    "url": "https://www.theparisreview.org/interviews/6070/the-art-of-fiction-no-209-ann-beattie"
@@ -1052,6 +1056,14 @@ window.RITUALS = {
    "title": "Sun Valley Magazine, Idaho’s Own",
    "url": "https://sunvalleymag.com/articles/idahos-own/"
   },
+  "roth-italie": {
+   "title": "The Spokesman-Review (AP), Hillel Italie, ‘He is a great artist’ (2005)",
+   "url": "https://www.spokesman.com/stories/2005/sep/25/he-is-a-great-artist/"
+  },
+  "roth-remnick": {
+   "title": "The New Yorker, David Remnick, The Fierceness of Philip Roth (2000)",
+   "url": "https://www.newyorker.com/magazine/2000/05/08/into-the-clear"
+  },
   "sand-doumic": {
    "title": "René Doumic, George Sand",
    "url": "https://www.gutenberg.org/ebooks/138"
@@ -1103,6 +1115,10 @@ window.RITUALS = {
   "sitwell-time": {
    "title": "Time, Genius in a Wimple",
    "url": "https://content.time.com/time/magazine/article/0,9171,891188,00.html"
+  },
+  "stevens-ellmann": {
+   "title": "The New York Review of Books, Richard Ellmann, The Ghost of Westerly Terrace (1983)",
+   "url": "https://www.nybooks.com/articles/1983/11/24/the-ghost-of-westerly-terrace/"
   },
   "strauss-rs-memoirs": {
    "title": "Richard Strauss family website, Memoirs: A totally normal grandfather",
@@ -1187,6 +1203,14 @@ window.RITUALS = {
   "wilson-epstein-1995": {
    "title": "The New York Review of Books, Jason Epstein, The Man with Qualities (1995)",
    "url": "https://www.nybooks.com/articles/1995/06/08/the-man-with-qualities/"
+  },
+  "wright-frank-fdn-life": {
+   "title": "Frank Lloyd Wright Foundation, About Frank Lloyd Wright",
+   "url": "https://franklloydwright.org/frank-lloyd-wright/"
+  },
+  "wright-frank-fdn-pilgrimage": {
+   "title": "Frank Lloyd Wright Foundation, Rachel Minier, A Taliesin Pilgrimage (2020)",
+   "url": "https://franklloydwright.org/a-taliesin-pilgrimage/"
   },
   "writers-write-addictions": {
    "title": "Writers Write, 58 Famous Writers and Their Addictions",
@@ -3825,6 +3849,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "At about 8:00"
     },
+    "letters": {
+     "value": 1,
+     "detail": "Answered hundreds of letters from children",
+     "source": "baum-ewb"
+    },
     "tobacco": {
      "value": 1,
      "detail": "A cigar while writing"
@@ -3921,7 +3950,6 @@ window.RITUALS = {
     "day_job",
     "reading",
     "newspaper",
-    "letters",
     "music",
     "screen",
     "goes_out",
@@ -19158,6 +19186,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "bed": {
+     "value": 0,
+     "detail": "Wrote standing, at a computer and a lectern",
+     "source": "roth-italie"
+    },
     "every_day": {
      "value": 1,
      "detail": null
@@ -19177,6 +19210,16 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Usually read in the evening, but sometimes went back"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Writes down ideas if he wakes at 2:00",
+     "source": "roth-remnick"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "No telephone or fax in the studio",
+     "source": "roth-remnick"
     },
     "reading": {
      "value": 1,
@@ -21209,6 +21252,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Composed poems on his walk to and from an insurance office and had his secretary type them.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Drank with cronies on drawn-out business trips",
+     "source": "stevens-ellmann"
+    },
     "day_job": {
      "value": 1,
      "detail": "Insurance lawyer until his death"
@@ -21216,6 +21264,11 @@ window.RITUALS = {
     "early_riser": {
      "value": 1,
      "detail": "At 6:00"
+    },
+    "household": {
+     "value": 1,
+     "detail": "His wife cooked, even when they were estranged",
+     "source": "stevens-ellmann"
     },
     "late_riser": {
      "value": 0,
@@ -21228,6 +21281,16 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Imported Russian tea at 15:00 every afternoon",
+     "source": "stevens-ellmann"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Three cigars a day",
+     "source": "stevens-ellmann"
     },
     "walk": {
      "value": 1,
@@ -24387,6 +24450,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "At about 4:00, then a nap"
     },
+    "family": {
+     "value": 1,
+     "detail": "Breakfast with his wife every morning",
+     "source": "wright-frank-fdn-pilgrimage"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Fellowship apprentices did the farming and cooking",
+     "source": "wright-frank-fdn-life"
+    },
     "late_riser": {
      "value": 0,
      "detail": null
@@ -24517,7 +24590,6 @@ window.RITUALS = {
     "exercise",
     "bath",
     "chores",
-    "family",
     "friends"
    ]
   },

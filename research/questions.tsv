@@ -133,3 +133,13 @@ orwell	alcohol	Books v. Cigarettes says ‘if I also averaged a pint of beer a d
 king	every_day	Existing yes is supported (Rolling Stone 2014: every day, even weekends), but he also stops completely for 10–12 days after each draft
 king	away	Rolling Stone: he ‘goes out to my little office’ after his walk; not certain it is a separate building rather than a room at home
 morrison	every_day	Not added: Salon 1998, she wrote early in the morning and at weekends while working as an editor; does not say she never took a day off
+roth	bed	Marked no from the standing lectern (AP 2005, Remnick 2000), but Remnick also quotes him writing in the bedroom when he wakes at 2:00 with an idea (rare); check if that should block the no
+roth	drugs	Bailey reviews (NYRB 2021, LRB Wolcott 2021) mention Halcion for insomnia after a 1987 knee operation and Percodan for back pain; left out under the illness rule
+roth	early_riser	Remnick 2000 says he wakes early and walks to the studio seven days a week, but gives no hour; left open
+stevens	source	NYRB pages are marked isAccessibleForFree false but the full text was served without login (as for sitwell-nyrb); check if acceptable
+stevens	quiet	Ellmann (NYRB 1983) says he refused to ride or walk with colleagues to the office; this may be protection of his composing walk, but the reason is not stated
+wright-frank	tobacco	Karsh 1945 portrait note (https://karsh.org/?p=1245) shows him brandishing a cigarette he later cut from portraits; not evidence of regular smoking either way
+wright-frank	family	Was assumed no; the Foundation page says he and Olgivanna took breakfast together each morning (told by a tour guide); added as yes
+baum	letters	Was assumed no; Encyclopedia of World Biography says he answered hundreds of children’s letters in his Ozcot years; added as yes
+baum	tobacco	Mannix (American Heritage 1964) says he was forbidden to smoke because of his heart and often held an unlit cigar; the existing tobacco yes (cigar while writing) may need a note
+-	-	Several sources sit behind metered paywalls that let readers open a few articles free (LRB, NYRB, Irish Times, Rolling Stone, Slate, New Yorker), as did sources in your own list. I kept using them when the page served the full text to a plain request without login; tell me if they should be replaced
