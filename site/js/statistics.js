@@ -93,7 +93,10 @@ function overview(list, kinds) {
 }
 
 /* One box: a bar per person and a histogram of everyone in it. Rows carry the person, the minutes, the tooltip and the coloured parts of the bar. */
-function chartCard({ title, c, unk, mix, rows, sub, everyone }) {
+/* Chart cards fold. What the reader opened or closed is kept while the selection changes; otherwise a card starts as given. */
+const folded = new Map();
+function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false }) {
+  const open = !(folded.get(title) ?? closed);
   rows = [...rows].sort((a, b) => b.all - a.all || a.p.sort_name.localeCompare(b.p.sort_name));
   const top = Math.max(60, ...rows.map(r => r.all)), axis = Math.ceil(top / 60), s = step(axis), span = Math.ceil(axis / s) * s;
   const avg = rows.reduce((t, r) => t + r.all, 0) / rows.length;
@@ -112,10 +115,10 @@ function chartCard({ title, c, unk, mix, rows, sub, everyone }) {
   const last = Math.max(4, Math.max(bins.findLastIndex(b => b.length), all.findLastIndex(Boolean)) + 1);
   const round = x => `${Math.round(x)} %`;
   const cols = bins.slice(0, last).map((b, h) => `<span class="st-bin" style="--h:${(mine[h] / most * 100).toFixed(1)}%;--a:${(theirs[h] / most * 100).toFixed(1)}%" data-tip="${esc(`<strong>${h} to ${h + 1} h</strong>Chosen: ${round(mine[h])} (${b.length} of ${rows.length})<br>Everyone: ${round(theirs[h])} (${all[h]} of ${everyone.length})${b.length ? `<em>${esc(b.slice(0, 12).join(', '))}${b.length > 12 ? ` and ${b.length - 12} more` : ''}</em>` : ''}`)}" tabindex="0"><i class="all"></i><i class="me"></i>${b.length ? `<b>${round(mine[h])}</b>` : ''}<small>${h}</small></span>`).join('');
-  return `<div class="chart st-card${unk ? ' unk' : ''}" style="--c:${c}"><h2><i class="st-key${unk ? ' unknown' : ''}${mix ? ' mix' : ''}"></i>${esc(title)}</h2>
+  return `<details class="chart st-card st-fold${unk ? ' unk' : ''}" style="--c:${c}" data-card="${esc(title)}"${open ? ' open' : ''}><summary><h2><i class="st-key${unk ? ' unknown' : ''}${mix ? ' mix' : ''}"></i>${esc(title)}</h2></summary>
   <p class="bc-sub">${sub ? sub + ' ' : ''}Average ${dur(avg)}, median ${dur(median(rows.map(r => r.all)))}. Point at a bar for details.</p>
   <div class="st-two"><div class="st-bars"><h3>Per person</h3><div class="st-axis" aria-hidden="true">${ticks}</div><ol class="st-rows">${bars}</ol></div>
-  <div class="st-hist"><h3>Share of people per hour</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${h} h: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></div>`;
+  <div class="st-hist"><h3>Share of people per hour</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${h} h: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></details>`;
 }
 function card(k, list) {
   return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.parts, everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
@@ -158,7 +161,7 @@ function stretchSection(list) {
   return `<h2 class="st-h">Stretches of work</h2><div class="chart st-card st-over"><h2>Each stretch of work</h2><p class="bc-sub">Stretches are counted from getting up; a break of any length starts a new one. ${counts.map((c, n) => c ? `${c} with ${n + 1}` : '').filter(Boolean).join(', ')}${list.some(p => !stretches.get(p.id).length) ? `, ${list.filter(p => !stretches.get(p.id).length).length} with no work in the timetable` : ''}.</p>
   <div class="tbl"><table><thead><tr><th>Stretch</th><th>People</th><th>Average</th><th>Median</th><th>Least</th><th>Most</th></tr></thead><tbody>${table}</tbody></table></div></div>` +
     Array.from({ length: most }, (_, n) => chartCard({ title: `${ORD[n] ?? n + 1 + 'th'} stretch of work`, c: 'var(--creative)', rows: rowsFor(n), everyone: D.people.filter(p => stretches.get(p.id).length > n).map(p => stretches.get(p.id)[n].all),
-      sub: `${rowsFor(n).length} of the ${list.length} chosen have ${n ? `at least ${n + 1} stretches` : 'one or more'}.` })).join('');
+      closed: n >= 3, sub: `${rowsFor(n).length} of the ${list.length} chosen have ${n ? `at least ${n + 1} stretches` : 'one or more'}.` })).join('');
 }
 
 function draw() {
@@ -183,6 +186,7 @@ $('picks').addEventListener('click', e => {
   else picked.delete(o.id);
   draw(); $('picks').querySelector(`[data-id="${o.id}"]`)?.focus({ preventScroll: true });
 });
+$('stats').addEventListener('toggle', e => { const d = e.target; if (d.dataset?.card) folded.set(d.dataset.card, !d.open); }, true);
 $('mode').addEventListener('click', e => { const b = e.target.closest('[data-mode]'); if (b) { mode = b.dataset.mode; draw(); } });
 $('clear').addEventListener('click', () => { picked.clear(); hand.clear(); draw(); });
 const flip = id => {
