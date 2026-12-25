@@ -560,6 +560,14 @@ window.RITUALS = {
    "title": "A short history of insomnia",
    "url": "https://theconversation.com/a-short-history-of-insomnia-and-how-we-became-obsessed-with-sleep-211729"
   },
+  "corbusier-archiweb": {
+   "title": "Archiweb, Le Corbusier’s apartment with studio",
+   "url": "https://archiweb.cz/en/b/le-corbusieruv-byt-s-atelierem"
+  },
+  "corbusier-electa": {
+   "title": "Electa, Le Corbusier: Carnets 1, 1914-1948 (publisher’s description)",
+   "url": "https://electa.it/?p=55074"
+  },
   "cornell-lrb-wood": {
    "title": "London Review of Books, Gaby Wood, Boxing the City",
    "url": "https://pugpig.lrb.co.uk/the-paper/v19/n15/gaby-wood/boxing-the-city"
@@ -680,6 +688,14 @@ window.RITUALS = {
    "title": "VICE, Paul Maliszewski, William H. Gass",
    "url": "https://www.vice.com/en/article/william-h-gass-279-v16n12/"
   },
+  "gershwin-ewen": {
+   "title": "David Ewen, Twentieth Century Composers (1937)",
+   "url": "https://archive.org/details/twentiethcentury1937ewen"
+  },
+  "gershwin-skolsky": {
+   "title": "Sidney Skolsky, Times Square Tintypes, chapter on George Gershwin",
+   "url": "https://cladriteradio.com/times-square-tintypes-george-gershwin/"
+  },
   "goethe-eckermann": {
    "title": "Johann Peter Eckermann, Gespräche mit Goethe",
    "url": "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/"
@@ -756,6 +772,10 @@ window.RITUALS = {
    "title": "Wikipedia, Patricia Highsmith",
    "url": "https://en.wikipedia.org/wiki/Patricia_Highsmith"
   },
+  "hobbes-aubrey": {
+   "title": "John Aubrey, Brief Lives, Vol. 1, ed. Andrew Clark (1898)",
+   "url": "https://www.gutenberg.org/ebooks/47787"
+  },
   "huffpost-cigarettes": {
    "title": "HuffPost, Cigarettes in Literature",
    "url": "https://www.huffpost.com/entry/post_b_1783288"
@@ -787,6 +807,10 @@ window.RITUALS = {
   "johnson-boswell": {
    "title": "James Boswell, Life of Johnson (Osgood edition)",
    "url": "https://www.gutenberg.org/ebooks/1564"
+  },
+  "kafka-stastny": {
+   "title": "38th IVU World Vegetarian Congress, Jan Stastny, Franz Kafka – Vegetarian Activist",
+   "url": "https://herenow4u.net/index.php?id=65731"
   },
   "kahn-mcguigan": {
    "title": "Architectural Record, Cathleen McGuigan, Review of Our Days Are Like Full Years by Harriet Pattison",
@@ -835,6 +859,14 @@ window.RITUALS = {
   "lynch-open-culture": {
    "title": "Open Culture, David Lynch Explains How Simple Daily Habits Enhance His Creativity",
    "url": "https://www.openculture.com/2020/11/david-lynch-explains-how-simple-daily-habits-enhance-his-creativity.html"
+  },
+  "malamud-crimson": {
+   "title": "The Harvard Crimson, Bernard Malamud: A Writer’s Experience (1973)",
+   "url": "https://www.thecrimson.com/article/1973/1/22/bernard-malamud-a-writers-experience-pbibn/"
+  },
+  "malamud-wq": {
+   "title": "Wilson Quarterly, Ann J. Loftin, In the Shadow of His Sadness",
+   "url": "https://www.wilsonquarterly.com/quarterly/_/in-shadow-his-sadness/"
   },
   "marx-lafargue": {
    "title": "Paul Lafargue, Reminiscences of Marx",
@@ -9673,6 +9705,11 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Composed in pyjamas from late morning until past midnight.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Liked a glass of beer; no taste for spirits",
+     "source": "gershwin-skolsky"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
@@ -9693,6 +9730,21 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Tennis, golf and some basketball; home gym",
+     "source": "gershwin-ewen"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Entertained friends at home until dawn",
+     "source": "gershwin-ewen"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Valet, cook and secretary in his duplex flat",
+     "source": "gershwin-ewen"
+    },
     "night_worker": {
      "value": 1,
      "detail": "Until past midnight, or dawn after a party"
@@ -9700,6 +9752,11 @@ window.RITUALS = {
     "social_break": {
      "value": 1,
      "detail": "Went to parties and then back to work until dawn"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Cigars, smoked heavily while composing",
+     "source": "gershwin-ewen"
     },
     "walk": {
      "value": 1,
@@ -9825,11 +9882,9 @@ window.RITUALS = {
     "music",
     "screen",
     "goes_out",
-    "exercise",
     "bath",
     "chores",
-    "family",
-    "friends"
+    "family"
    ]
   },
   {
@@ -11370,9 +11425,24 @@ window.RITUALS = {
      "value": 0,
      "detail": "Gave up wine in old age"
     },
+    "away": {
+     "value": 0,
+     "detail": "Wrote up his morning thoughts in his chamber",
+     "source": "hobbes-aubrey"
+    },
     "early_riser": {
      "value": 0,
      "detail": "At about 7:00"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Much sought out by visitors in London after 1660",
+     "source": "hobbes-aubrey"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Lived in the Earl of Devonshire’s household",
+     "source": "hobbes-aubrey"
     },
     "long_break": {
      "value": 1,
@@ -11521,8 +11591,7 @@ window.RITUALS = {
     "exercise",
     "bath",
     "chores",
-    "family",
-    "friends"
+    "family"
    ]
   },
   {
@@ -12515,6 +12584,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Fitted his writing into the night, after the insurance office, a long lie-down and family dinner.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Abstained, as he wrote in a 1912 letter",
+     "source": "kafka-stastny"
+    },
     "alone": {
      "value": 1,
      "detail": "Once the family was asleep"
@@ -12522,6 +12596,11 @@ window.RITUALS = {
     "bad_sleep": {
      "value": 1,
      "detail": null
+    },
+    "coffee": {
+     "value": 0,
+     "detail": "Avoided it, along with tea and chocolate",
+     "source": "kafka-stastny"
     },
     "day_job": {
      "value": 1,
@@ -12558,6 +12637,11 @@ window.RITUALS = {
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "tea": {
+     "value": 0,
+     "detail": "Found regular tea-drinking unpleasant",
+     "source": "kafka-stastny"
     },
     "walk": {
      "value": 1,
@@ -13699,6 +13783,16 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Home by 17:30"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Always carried a small sketchbook, from about 1907",
+     "source": "corbusier-electa"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Maid sent callers to the office in the morning",
+     "source": "corbusier-archiweb"
     }
    },
    "routines": [
@@ -14333,9 +14427,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Read in the evening"
     },
+    "quiet": {
+     "value": 1,
+     "detail": "Family hushed and grabbed the phone for him",
+     "source": "malamud-wq"
+    },
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Television and films",
+     "source": "malamud-crimson"
     }
    },
    "routines": [
@@ -14541,7 +14645,6 @@ window.RITUALS = {
     "newspaper",
     "letters",
     "music",
-    "screen",
     "goes_out",
     "walk",
     "bath",
