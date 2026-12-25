@@ -1076,6 +1076,14 @@ window.RITUALS = {
    "title": "Valentine Miller, Henry Miller: Biography",
    "url": "https://henrymiller.info/bio/bio.html"
   },
+  "milton-aubrey": {
+   "title": "John Aubrey, Brief Lives, vol. 2, ed. Andrew Clark (1898)",
+   "url": "https://www.gutenberg.org/ebooks/47791"
+  },
+  "milton-darbishire": {
+   "title": "Helen Darbishire (ed.), The Early Lives of Milton (1932)",
+   "url": "https://archive.org/details/earlylivesofmilt00darb"
+  },
   "miro-fpjm-pilar": {
    "title": "Fundació Pilar i Joan Miró a Mallorca, Joan Miró and Pilar Juncosa",
    "url": "https://miromallorca.com/en/foundation/joan-miro-and-pilar-juncosa/"
@@ -1112,6 +1120,18 @@ window.RITUALS = {
    "title": "Alice Munro, The Art of Fiction No. 137, reprinted",
    "url": "https://www.theparisreview.org/interviews/1791/the-art-of-fiction-no-137-alice-munro"
   },
+  "murakami-penguin": {
+   "title": "Penguin, Haruki Murakami: How I write my novels (extract from Novelist as a Vocation, 2022)",
+   "url": "https://www.penguin.co.uk/articles/2022/11/murakami-writing-process-novelist-as-a-vocation"
+  },
+  "murakami-phelan": {
+   "title": "Stephen Phelan, In The Basement: An Interview With Haruki Murakami (Sunday Herald, 2005)",
+   "url": "https://www.stephenphelan.co.uk/articles/murakami"
+  },
+  "murakami-uniqlo": {
+   "title": "UNIQLO LifeWear Magazine, Haruki Murakami (spring/summer 2021)",
+   "url": "https://www.uniqlo.com/uk/en/contents/lifewear-magazine/archives/21ss/haruki-murakami/"
+  },
   "oates-achievement": {
    "title": "Academy of Achievement, Joyce Carol Oates",
    "url": "https://achievement.org/achiever/joyce-carol-oates/"
@@ -1147,6 +1167,14 @@ window.RITUALS = {
   "plath-lrb-biggs": {
    "title": "London Review of Books, Joanna Biggs, I’m an intelligence: Sylvia Plath at 86",
    "url": "https://www.lrb.co.uk/the-paper/v40/n24/joanna-biggs/i-m-an-intelligence"
+  },
+  "pollock-csmonitor": {
+   "title": "The Christian Science Monitor, Carol Strickland, Drop by Pollock’s Place (1995)",
+   "url": "https://csmonitor.com/1995/1013/13101.html"
+  },
+  "pollock-rose": {
+   "title": "Partisan Review, Barbara Rose, Jackson Pollock at Work: An Interview with Lee Krasner (1980)",
+   "url": "https://www.bu.edu/partisanreview/books/PR1980V47N1/HTML/files/assets/basic-html/page82.html"
   },
   "pritchett-collini": {
    "title": "London Review of Books, Stefan Collini, Life at the Pastry Board (2004)",
@@ -1215,6 +1243,10 @@ window.RITUALS = {
   "rice-windy-city": {
    "title": "Windy City Times, Anne Rice on vampires, Tab and her gay son",
    "url": "https://www.windycitytimes.com/lgbt/Anne-Rice-on-vampires-Tab-and-her-gay-son/30599.html"
+  },
+  "richter-kaufman": {
+   "title": "Jason Edward Kaufman, Painting’s Polymath: Gerhard Richter (artist profile with Corinna Belz interview, 2017)",
+   "url": "https://jasonkaufman.com/wp-content/uploads/2017/08/Richter_LUX0317_ArtistProfile_lores.pdf"
   },
   "robinson-goodreads": {
    "title": "Goodreads, Interview with Marilynne Robinson",
@@ -15851,6 +15883,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "early_bed": {
+     "value": 1,
+     "detail": "Household in bed by 22:00, New York 1847",
+     "source": "melville-weaver"
+    },
     "early_riser": {
      "value": 0,
      "detail": "At about 8:00"
@@ -15859,9 +15896,19 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "late_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "melville-weaver"
+    },
     "long_break": {
      "value": 0,
      "detail": "One stretch until 14:30"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "In a reading room on his evening walk, 1847",
+     "source": "melville-weaver"
     },
     "night_worker": {
      "value": 0,
@@ -15874,6 +15921,11 @@ window.RITUALS = {
     "tobacco": {
      "value": 1,
      "detail": "Took it up on his first voyage",
+     "source": "melville-weaver"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Before work and in the evening, 1847",
      "source": "melville-weaver"
     }
    },
@@ -15973,12 +16025,10 @@ window.RITUALS = {
     "nap",
     "day_job",
     "reading",
-    "newspaper",
     "letters",
     "music",
     "screen",
     "goes_out",
-    "walk",
     "exercise",
     "bath",
     "chores",
@@ -16330,6 +16380,16 @@ window.RITUALS = {
      "value": 0,
      "detail": "Dictated to an aide"
     },
+    "away": {
+     "value": 0,
+     "detail": "Read to and dictated to at home",
+     "source": "milton-aubrey"
+    },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "At times lay awake whole nights",
+     "source": "milton-darbishire"
+    },
     "bed": {
      "value": 1,
      "detail": "Composed there in the early morning"
@@ -16341,6 +16401,11 @@ window.RITUALS = {
     "early_riser": {
      "value": 1,
      "detail": "At 4:00, or 5:00 in winter"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "A swing, in later years",
+     "source": "milton-darbishire"
     },
     "friends": {
      "value": 1,
@@ -16354,9 +16419,24 @@ window.RITUALS = {
      "value": 0,
      "detail": null
     },
+    "music": {
+     "value": 1,
+     "detail": "Played the organ, which he kept at home",
+     "source": "milton-aubrey"
+    },
     "night_worker": {
      "value": 0,
      "detail": "In bed at about 21:00"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Rang for his daughter at any hour to take verse",
+     "source": "milton-darbishire"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Chose a house free from street noise, 1640s",
+     "source": "milton-darbishire"
     },
     "reading": {
      "value": 1,
@@ -16478,10 +16558,8 @@ window.RITUALS = {
     "day_job",
     "newspaper",
     "letters",
-    "music",
     "screen",
     "goes_out",
-    "exercise",
     "bath",
     "chores",
     "family"
@@ -17183,9 +17261,19 @@ window.RITUALS = {
      "value": 1,
      "detail": "Cut down when he changed his habits"
     },
+    "away": {
+     "value": 0,
+     "detail": "Works at home; no office to go to",
+     "source": "murakami-uniqlo"
+    },
     "chores": {
      "value": 1,
      "detail": null
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "Brews a fresh pot before starting",
+     "source": "murakami-penguin"
     },
     "early_bed": {
      "value": 1,
@@ -17202,6 +17290,11 @@ window.RITUALS = {
     "exercise": {
      "value": 1,
      "detail": "Runs, swims or both"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Listens to music with his wife",
+     "source": "murakami-phelan"
     },
     "late_bed": {
      "value": 0,
@@ -17318,7 +17411,6 @@ window.RITUALS = {
     "goes_out",
     "walk",
     "bath",
-    "family",
     "friends"
    ]
   },
@@ -18529,6 +18621,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "A beer after work, less than in the city"
     },
+    "alone": {
+     "value": 1,
+     "detail": "His wife never came into the barn unasked",
+     "source": "pollock-rose"
+    },
     "away": {
      "value": 1,
      "detail": null
@@ -18536,6 +18633,11 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Dug clams and grew vegetables",
+     "source": "pollock-csmonitor"
     },
     "coffee": {
      "value": 1,
@@ -18561,9 +18663,24 @@ window.RITUALS = {
      "value": 0,
      "detail": "One stretch in the afternoon"
     },
+    "music": {
+     "value": 1,
+     "detail": "New Orleans jazz for days and nights on end",
+     "source": "pollock-rose"
+    },
     "night_worker": {
      "value": 0,
      "detail": "Gave up working at night in the country"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Had the barn window set high to avoid distraction",
+     "source": "pollock-rose"
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Boxing on television now and then",
+     "source": "pollock-rose"
     },
     "tobacco": {
      "value": 1,
@@ -18663,12 +18780,9 @@ window.RITUALS = {
     "reading",
     "newspaper",
     "letters",
-    "music",
-    "screen",
     "goes_out",
     "exercise",
-    "bath",
-    "chores"
+    "bath"
    ]
   },
   {
@@ -19604,6 +19718,11 @@ window.RITUALS = {
    "field": "Visual art",
    "summary": "Goes to the studio every day but does not paint until he can no longer stand not to.",
    "facts": {
+    "alone": {
+     "value": 1,
+     "detail": "As a rule; two assistants in the building",
+     "source": "richter-kaufman"
+    },
     "away": {
      "value": 1,
      "detail": null
@@ -19639,6 +19758,11 @@ window.RITUALS = {
     "long_break": {
      "value": 0,
      "detail": "Only lunch"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Kurtág while painting, 2009",
+     "source": "richter-kaufman"
     },
     "tea": {
      "value": 1,
@@ -19735,7 +19859,6 @@ window.RITUALS = {
     "reading",
     "newspaper",
     "letters",
-    "music",
     "screen",
     "goes_out",
     "walk",
