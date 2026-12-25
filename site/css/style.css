@@ -53,6 +53,7 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .st-p.byhand{box-shadow:inset 0 -3px 0 var(--creative)}
 #others{margin-top:10px}#others summary{color:var(--soft);font-size:15px;cursor:pointer}#others .st-list{margin-top:8px}#others[hidden]{display:none}
 .st-card{width:auto;margin-top:18px}
+.st-intro{margin:0 0 4px;color:var(--soft);font-size:15px;max-width:62ch}
 .st-fold>summary{list-style:none;cursor:pointer;text-decoration:none;color:var(--ink);font-size:inherit;display:flex;align-items:center;gap:8px}.st-fold>summary::-webkit-details-marker{display:none}
 .st-fold>summary::before{content:"";width:7px;height:7px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .15s;flex:none;margin-right:2px}
 .st-fold[open]>summary::before{transform:rotate(45deg)}.st-fold>summary h2{margin:0}.st-fold:not([open]){padding-bottom:16px}.st-fold{margin-top:18px}.st-fold>summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
