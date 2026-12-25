@@ -356,9 +356,17 @@ window.RITUALS = {
    "title": "Max Raskin, Interview with Woody Allen",
    "url": "https://www.maxraskin.com/interviews/woody-allen"
   },
+  "allen-rs-1987": {
+   "title": "Rolling Stone, William Geist, Woody Allen: The Rolling Stone Interview, 1987",
+   "url": "https://www.rollingstone.com/tv-movies/tv-movie-features/woody-allen-the-rolling-stone-interview-105390/"
+  },
   "allen-sun-notebook": {
    "title": "Sy Safransky’s notebook, February 2001, quoting Woody Allen",
    "url": "https://www.thesunmagazine.org/issues/302/sy-safranskys-notebook-302"
+  },
+  "allen-thr-2016": {
+   "title": "The Hollywood Reporter, Stephen Galloway, The Woody Allen Interview (Which He Won’t Read), 2016",
+   "url": "https://www.yahoo.com/tv/the-woody-allen-interview-which-he-wont-read-181929202.html"
   },
   "allen-wapo-1980": {
    "title": "Washington Post, Why Woody Writes, 1980",
@@ -512,6 +520,10 @@ window.RITUALS = {
    "title": "Wikipedia, Agatha Christie",
    "url": "https://en.wikipedia.org/wiki/Agatha_Christie"
   },
+  "close-voice": {
+   "title": "Village Voice, Christian Viveros-Fauné, A Visit With Art-World Hero Chuck Close",
+   "url": "https://www.villagevoice.com/a-visit-with-art-world-hero-chuck-close/"
+  },
   "conversation-insomnia": {
    "title": "A short history of insomnia",
    "url": "https://theconversation.com/a-short-history-of-insomnia-and-how-we-became-obsessed-with-sleep-211729"
@@ -603,6 +615,14 @@ window.RITUALS = {
   "gould-stephen-wikipedia": {
    "title": "Wikipedia, Stephen Jay Gould",
    "url": "https://en.wikipedia.org/wiki/Stephen_Jay_Gould"
+  },
+  "greene-ggbt": {
+   "title": "Graham Greene Birthplace Trust, A Graham Greene timeline",
+   "url": "https://grahamgreenebt.org/a-graham-greene-timeline/"
+  },
+  "greene-ress": {
+   "title": "Global Geneva, Paul Ress, A Night with Graham Greene",
+   "url": "https://global-geneva.com/dinners-with-graham-greene/"
   },
   "greene-shakespeare": {
    "title": "Nicholas Shakespeare, Graham Greene",
@@ -836,9 +856,17 @@ window.RITUALS = {
    "title": "Tonhalle-Orchester Zürich, Between Steinway and Motorboat",
    "url": "https://tonhalle-orchester.ch/en/news/rachmaninow-in-der-schweiz"
   },
+  "rand-letters-berner": {
+   "title": "Ayn Rand, letter to Pincus Berner, 24 September 1944",
+   "url": "https://new-ideal.aynrand.org/p/a-day-in-the-life-of-ayn-rand-from-the-new-expanded-edition-of-letters-of-ayn-rand"
+  },
   "rand-peikoff": {
    "title": "Leonard Peikoff, My Thirty Years with Ayn Rand",
    "url": "https://aynrand.org/novels/the-voice-of-reason"
+  },
+  "rand-sures-2": {
+   "title": "Mary Ann Sures, Facets of Ayn Rand, part 2",
+   "url": "https://new-ideal.aynrand.org/p/facets-of-ayn-rand-part-2"
   },
   "rand-sures-7": {
    "title": "Mary Ann Sures, Facets of Ayn Rand, part 7",
@@ -1430,6 +1458,21 @@ window.RITUALS = {
    "field": "Film and stage",
    "summary": "Works out stories in his head, with extra showers whenever he gets stuck.",
    "facts": {
+    "alone": {
+     "value": 1,
+     "detail": "Writes at home in his flat",
+     "source": "allen-rs-1987"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Writes at home",
+     "source": "allen-rs-1987"
+    },
+    "bad_sleep": {
+     "value": 0,
+     "detail": "Sleeps soundly, with rare nightmares",
+     "source": "allen-thr-2016"
+    },
     "bath": {
      "value": 1,
      "detail": null
@@ -1478,6 +1521,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Practises the clarinet daily",
      "source": "allen-irish-times"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "The New York Times from habit, tabloids in the car",
+     "source": "allen-thr-2016"
     },
     "night_worker": {
      "value": 0,
@@ -5706,6 +5754,11 @@ window.RITUALS = {
    "field": "Visual art",
    "summary": "Worked three hours, had lunch and worked three more; after that he made mistakes.",
    "facts": {
+    "alone": {
+     "value": 0,
+     "detail": "Assistants around him in the studio",
+     "source": "close-voice"
+    },
     "long_break": {
      "value": 0,
      "detail": "Only lunch"
@@ -10059,6 +10112,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "day_job": {
+     "value": 1,
+     "detail": "Sub-editor, film critic and publisher’s director",
+     "source": "greene-ggbt"
+    },
     "drugs": {
      "value": 1,
      "detail": "Benzedrine twice a day while writing two books"
@@ -10121,6 +10179,21 @@ window.RITUALS = {
      "value": 1,
      "detail": "In the afternoon",
      "source": "greene-trueheart"
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Weekly film critic, 1935–1940",
+     "source": "greene-ggbt"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "With dry biscuits at an 8:30 breakfast",
+     "source": "greene-ress"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Walked briskly through Antibes to dinner",
+     "source": "greene-ress"
     }
    },
    "routines": [
@@ -17992,14 +18065,34 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Finished The Fountainhead on Benzedrine, once working for thirty hours without a break.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Only a sip of champagne at New Year",
+     "source": "rand-sures-7"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Small study in her Manhattan flat",
+     "source": "rand-sures-2"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Sometimes cooked dinner",
+     "source": "rand-sures-2"
     },
     "coffee": {
      "value": 1,
      "detail": "Black, with chocolate",
      "source": "rand-sures-7"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Screenwriting for Hal Wallis half of each year, 1944–1949",
+     "source": "rand-letters-berner"
     },
     "drugs": {
      "value": 1,
@@ -18015,10 +18108,20 @@ window.RITUALS = {
      "detail": "As a rule from noon to 18:30",
      "source": "rand-peikoff"
     },
+    "family": {
+     "value": 1,
+     "detail": "Dinner at home with her husband",
+     "source": "rand-sures-2"
+    },
     "friends": {
      "value": 1,
      "detail": "Talked with visitors until late",
      "source": "rand-peikoff"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Favourite restaurants such as the Russian Tea Room",
+     "source": "rand-sures-7"
     },
     "household": {
      "value": 1,
@@ -18028,6 +18131,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Sometimes had dinner after midnight",
      "source": "rand-peikoff"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Records of light ‘tiddlywink’ tunes and Rachmaninoff",
+     "source": "rand-sures-7"
     },
     "nap": {
      "value": 1,
@@ -18902,6 +19010,11 @@ window.RITUALS = {
      "detail": "Wrote at a desk in her room",
      "source": "sand-thomas"
     },
+    "bath": {
+     "value": 1,
+     "detail": "Daily dip in a cold stream in summer",
+     "source": "sand-flaubert-letters"
+    },
     "bed": {
      "value": 0,
      "detail": "Wrote at a desk",
@@ -18947,6 +19060,11 @@ window.RITUALS = {
      "detail": "Friends came to stay at Nohant",
      "source": "sand-flaubert-letters"
     },
+    "goes_out": {
+     "value": 1,
+     "detail": "Theatres and the Opéra in her first Paris years",
+     "source": "sand-doumic"
+    },
     "late_bed": {
      "value": 1,
      "detail": "At 6:00 in the morning",
@@ -18956,6 +19074,21 @@ window.RITUALS = {
      "value": 1,
      "detail": "At noon",
      "source": "sand-doumic"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Every morning until noon, in her last decade",
+     "source": "sand-thomas"
+    },
+    "long_break": {
+     "value": 1,
+     "detail": "Dinner, walk and games between afternoon and night work",
+     "source": "sand-thomas"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Played Mozart and Berry airs at the piano",
+     "source": "sand-thomas"
     },
     "night_worker": {
      "value": 1,
