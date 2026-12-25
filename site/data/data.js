@@ -400,6 +400,10 @@ window.RITUALS = {
    "title": "Martin Amis, How I Write, The Times, 1998",
    "url": "http://web.archive.org/web/20230521063714/https://martinamisweb.com/pre_2006/howamiswrites.htm"
   },
+  "angelou-cbc": {
+   "title": "CBC Arts, Learn from a master: In 1995, the late, great Maya Angelou shared these writing tips",
+   "url": "https://www.cbc.ca/arts/learn-from-a-master-in-1995-the-late-great-maya-angelou-shared-these-writing-tips-1.4054870"
+  },
   "armstrong-harpers": {
    "title": "Larry L. King, Everybody’s Louie (Harper’s, 1967), part 2 on Ricky Riccardi’s blog",
    "url": "https://dippermouth.blogspot.com/2014/12/everybodys-louie-by-larry-l-king-part-2.html"
@@ -419,6 +423,14 @@ window.RITUALS = {
   "asimov-wikipedia": {
    "title": "Wikipedia, Isaac Asimov",
    "url": "https://en.wikipedia.org/wiki/Isaac_Asimov"
+  },
+  "auden-musulin": {
+   "title": "Stella Musulin, The Years in Austria (typescript), Auden Musulin Papers",
+   "url": "https://amp.acdh.oeaw.ac.at/amp-transcript__0062.html"
+  },
+  "auden-spender": {
+   "title": "Partisan Review, Stephen Spender, on W. H. Auden (vol. 40, no. 3, 1973, p. 548)",
+   "url": "https://www.bu.edu/partisanreview/books/PR1973V40N3/HTML/files/assets/basic-html/page220.html"
   },
   "austen-caroline": {
    "title": "Caroline Austen, My Aunt Jane Austen (1867), quoted by Stephen Alltop, Jane Austen at the Piano, Persuasions On-Line 42.1",
@@ -1368,6 +1380,10 @@ window.RITUALS = {
    "title": "Time, Genius in a Wimple",
    "url": "https://content.time.com/time/magazine/article/0,9171,891188,00.html"
   },
+  "stafford-begley": {
+   "title": "London Review of Books, Adam Begley, Sad Stories",
+   "url": "https://www.lrb.co.uk/v11/n01/adam-begley/sad-stories"
+  },
   "stein-thomson-nyrb": {
    "title": "The New York Review of Books, Virgil Thomson, A Portrait of Gertrude Stein",
    "url": "https://www.nybooks.com/articles/1966/07/07/a-portrait-of-gertrude-stein/"
@@ -1411,6 +1427,14 @@ window.RITUALS = {
   "stravinsky-greenberg": {
    "title": "Robert Greenberg, Music History Monday: Defying the Odds",
    "url": "https://robertgreenbergmusic.com/music-history-monday-defying-the-odds/"
+  },
+  "styron-haygood": {
+   "title": "The Boston Globe Magazine, Wil Haygood, profile of William Styron (21 November 1999)",
+   "url": "https://cache.boston.com/globe/magazine/1999/11-21/featurestory2.shtml"
+  },
+  "styron-wolcott": {
+   "title": "London Review of Books, James Wolcott, I adore your moustache",
+   "url": "https://www.lrb.co.uk/v35/n02/james-wolcott/i-adore-your-moustache"
   },
   "tchaikovsky-modeste": {
    "title": "Modeste Tchaikovsky, The Life and Letters of Peter Ilich Tchaikovsky",
@@ -1499,6 +1523,14 @@ window.RITUALS = {
   "wilson-epstein-1995": {
    "title": "The New York Review of Books, Jason Epstein, The Man with Qualities (1995)",
    "url": "https://www.nybooks.com/articles/1995/06/08/the-man-with-qualities/"
+  },
+  "wodehouse-lipress": {
+   "title": "Long Island Press, P.G. Wodehouse: The master of farce",
+   "url": "https://www.longislandpress.com/2025/07/10/pg-wodehouse-life-history"
+  },
+  "wodehouse-ratcliffe": {
+   "title": "Sophie Ratcliffe (ed.), P. G. Wodehouse: A Life in Letters (publisher’s sample)",
+   "url": "https://cdn.penguin.co.uk/dam-assets/books/9781529154238/9781529154238-sample.pdf"
   },
   "wright-frank-fdn-life": {
    "title": "Frank Lloyd Wright Foundation, About Frank Lloyd Wright",
@@ -2505,6 +2537,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "At about 5:30"
     },
+    "every_day": {
+     "value": 0,
+     "detail": "Hotel room on weekdays",
+     "source": "angelou-cbc"
+    },
     "family": {
      "value": 1,
      "detail": null
@@ -2816,6 +2853,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Vodka martinis, then plenty of wine"
     },
+    "away": {
+     "value": 0,
+     "detail": "Upstairs study in the Kirchstetten house",
+     "source": "auden-musulin"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": null
@@ -2832,6 +2874,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Benzedrine in the morning and a sedative at night, for twenty years"
     },
+    "early_bed": {
+     "value": 1,
+     "detail": "In bed at 21:00 in later years",
+     "source": "auden-spender"
+    },
     "early_riser": {
      "value": 1,
      "detail": "Up shortly after 6:00"
@@ -2839,6 +2886,16 @@ window.RITUALS = {
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "Chester Kallman ran the Kirchstetten kitchen",
+     "source": "auden-musulin"
+    },
+    "late_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "auden-spender"
     },
     "late_riser": {
      "value": 0,
@@ -2851,6 +2908,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Thought little of people who worked at night"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Elevenses at 11:00 and tea again at 16:00",
+     "source": "auden-spender"
     },
     "tobacco": {
      "value": 1,
@@ -2967,8 +3029,6 @@ window.RITUALS = {
     }
    ],
    "assumed": [
-    "early_bed",
-    "late_bed",
     "social_break",
     "nap",
     "day_job",
@@ -21887,6 +21947,11 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "One stretch alone"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Heavy smoking alongside heavy drinking",
+     "source": "stafford-begley"
     }
    },
    "routines": [
@@ -22749,6 +22814,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Never while writing, but afterwards"
     },
+    "alone": {
+     "value": 1,
+     "detail": "In a bare cabin behind the Vineyard house",
+     "source": "styron-haygood"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
@@ -22796,6 +22866,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Stopped at 20:00"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Family kept silent while a book was under way",
+     "source": "styron-wolcott"
     },
     "reading": {
      "value": 1,
@@ -25083,6 +25158,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Servants, including a cook"
     },
+    "letters": {
+     "value": 1,
+     "detail": "Typed several letters a day, almost daily",
+     "source": "wodehouse-ratcliffe"
+    },
     "long_break": {
      "value": 1,
      "detail": "Lunch, a walk, a soap opera and tea"
@@ -25090,6 +25170,11 @@ window.RITUALS = {
     "nap": {
      "value": 1,
      "detail": "Sometimes, in his armchair"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "Walked to the village shop for it every morning",
+     "source": "wodehouse-lipress"
     },
     "night_worker": {
      "value": 0,
@@ -25268,8 +25353,6 @@ window.RITUALS = {
    "assumed": [
     "late_riser",
     "day_job",
-    "newspaper",
-    "letters",
     "music",
     "goes_out",
     "chores"
