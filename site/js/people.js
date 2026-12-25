@@ -29,7 +29,8 @@ let mode = location.hash.slice(1).split(',').includes('and') ? 'and' : 'or';
 function matchAll(p, ids) {
   if (!ids.length) return true;
   if (mode === 'and') return ids.every(id => fits(p, id)) ? true : ids.some(id => answer(p, id) != null && !fits(p, id)) ? false : null;
-  return ids.some(id => fits(p, id)) ? true : ids.every(id => answer(p, id) != null) ? false : null;
+  // In "or" mode everyone with at least one known answer counts: a person who matches none of the known ones does not match.
+  return ids.some(id => fits(p, id)) ? true : ids.some(id => answer(p, id) != null) ? false : null;
 }
 const fits = (p, id) => answer(p, id) === picked.get(id);
 const label = id => picked.get(id) === 0 ? byId.get(id).negative : byId.get(id).label;
@@ -102,11 +103,11 @@ function draw() {
   $('chart').setAttribute('aria-label', bars.map(b => `${b.name}: ${share(b.n, b.of)}, ${b.n} of ${b.of}`).join('; '));
   $('chart').innerHTML = !bars.length ? '' : `<h2>How many match</h2><p class="bc-sub">Percentages are out of the people shown whose answer is known, so each column has its own total. Point at a column for the numbers.</p>` +
     `<div class="bc-plot" style="--n:${bars.length}"><div class="bc-y" aria-hidden="true">${[1, .5, 0].map(y => `<span style="--y:${y}">${y * 100} %</span>`).join('')}</div>` +
-    bars.map(b => `<div class="bc-col ${b.cls}" tabindex="0" style="--k:${b.k};--p:${b.of ? b.n / b.of : 0}" data-tip="${esc(`<strong>${esc(b.name)}</strong>${b.n} of ${b.of} people whose ${b.cls === 'all' ? 'answers decide it' : 'answer is known'}`)}">` +
+    bars.map(b => `<div class="bc-col ${b.cls}" tabindex="0" style="--k:${b.k};--p:${b.of ? b.n / b.of : 0}" data-tip="${esc(`<strong>${esc(b.name)}</strong>${b.n} of ${b.of} people whose ${b.cls === 'all' ? (mode === 'and' ? 'answers decide it' : 'answer is known for at least one') : 'answer is known'}`)}">` +
       `<div class="bc-track"><span class="bc-bar"><b>${b.of ? Math.round(b.n / b.of * 100) + ' %' : '–'}</b></span></div><span class="bc-name">${esc(b.name)}</span></div>`).join('') + '</div>';
   $('result').hidden = habits.length < 2;
   // Out of everyone for whom the known answers decide it, whether or not they are on show.
-  $('result').innerHTML = habits.length < 2 ? '' : `<strong>${all} of ${sure}</strong> people for whom it is known match ${mode === 'and' ? (habits.length === 2 ? 'both' : `all ${habits.length}`) : (habits.length === 2 ? 'at least one of the two' : `at least one of the ${habits.length}`)}${sure ? ` (${share(all, sure)})` : ''}: ${esc(habits.map(id => label(id).toLowerCase()).join(mode === 'and' ? ' + ' : ' or '))}.`;
+  $('result').innerHTML = habits.length < 2 ? '' : `<strong>${all} of ${sure}</strong> people ${mode === 'and' ? 'for whom it is known' : 'with at least one known answer'} match ${mode === 'and' ? (habits.length === 2 ? 'both' : `all ${habits.length}`) : (habits.length === 2 ? 'at least one of the two' : `at least one of the ${habits.length}`)}${sure ? ` (${share(all, sure)})` : ''}: ${esc(habits.map(id => label(id).toLowerCase()).join(mode === 'and' ? ' + ' : ' or '))}.`;
   $('mode').hidden = habits.length < 2;
   for (const b of $('mode').querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.mode === mode);
   $('segkey').querySelector('.everything').textContent = mode === 'and' ? 'matches everything selected' : 'matches at least one';
