@@ -73,11 +73,15 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .st-val{font-size:13px;padding-left:8px;white-space:nowrap;color:var(--ink)}
 .st-bins{display:flex;align-items:flex-end;gap:2px;height:160px;border-bottom:1px solid var(--ink);padding-top:18px}
 .st-bin{position:relative;flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;cursor:default;outline:none}
-.st-bin i{display:block;width:100%;background:var(--c);border-radius:3px 3px 0 0}
-.unk .st-bin i{box-sizing:border-box;border:1px dashed var(--soft);border-bottom:0;background:repeating-linear-gradient(135deg,var(--line) 0 3px,transparent 3px 6px)}
-.st-bin b{position:absolute;bottom:calc(var(--h,0%) + 2px);font-size:11.5px;font-weight:650;line-height:1}
+.st-bin i{position:absolute;bottom:0;border-radius:3px 3px 0 0}
+.st-bin i.all{left:28%;right:0;height:var(--a);background:#b9c4d2}
+.st-bin i.me{left:0;right:28%;height:var(--h);background:var(--c);box-shadow:1px 0 0 var(--sheet)}
+.unk .st-bin i.me{box-sizing:border-box;border:1px dashed var(--soft);border-bottom:0;background:repeating-linear-gradient(135deg,var(--line) 0 3px,transparent 3px 6px)}
+.st-bin b{position:absolute;left:0;right:28%;text-align:center;bottom:calc(max(var(--h,0%),0%) + 2px);font-size:10.5px;font-weight:650;line-height:1;white-space:nowrap;z-index:1}
 .st-bin small{position:absolute;top:100%;margin-top:3px;font-size:11px;color:var(--soft)}
-.st-bin:hover i,.st-bin:focus-visible i{outline:2px solid var(--ink);outline-offset:1px}
+.st-bin:hover i.me,.st-bin:focus-visible i.me{outline:2px solid var(--ink);outline-offset:1px}
+.st-legend{margin:0 0 4px;font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.st-legend i{display:inline-block;width:12px;height:12px}.st-legend i.me{background:var(--c)}.st-legend i.all{background:#b9c4d2;margin-left:10px}
 .st-hist .nm{margin-top:22px}
 .st-note{margin-top:18px;max-width:80ch}
 .st-h{margin:34px 0 0;font-size:24px;font-weight:700;font-stretch:85%}

@@ -93,7 +93,7 @@ function overview(list, kinds) {
 }
 
 /* One box: a bar per person and a histogram of everyone in it. Rows carry the person, the minutes, the tooltip and the coloured parts of the bar. */
-function chartCard({ title, c, unk, mix, rows, sub }) {
+function chartCard({ title, c, unk, mix, rows, sub, everyone }) {
   rows = [...rows].sort((a, b) => b.all - a.all || a.p.sort_name.localeCompare(b.p.sort_name));
   const top = Math.max(60, ...rows.map(r => r.all)), axis = Math.ceil(top / 60), s = step(axis), span = Math.ceil(axis / s) * s;
   const avg = rows.reduce((t, r) => t + r.all, 0) / rows.length;
@@ -101,20 +101,25 @@ function chartCard({ title, c, unk, mix, rows, sub }) {
   const width = m => (m / (span * 60) * 100).toFixed(3);
   const bars = rows.map(r => `<li data-tip="${esc(r.tip)}" tabindex="0">` +
     `<span class="st-name">${esc(r.p.name)}</span><span class="st-track" style="--g:${(s / span * 100).toFixed(4)}%">${(r.segs ?? [{ m: r.all }]).map(x => `<i style="width:${width(x.m)}%${x.c ? `;background:${x.c}` : ''}"></i>`).join('')}</span><span class="st-val">${r.all ? dur(r.all) : '–'}</span></li>`).join('');
-  // Histogram: one column per hour, 7 means 7 h to just under 8 h.
-  const bins = Array.from({ length: 24 }, () => []);
-  for (const r of rows) bins[Math.min(Math.floor(r.all / 60), 23)].push(r.p.name);
-  const most = Math.max(1, ...bins.map(b => b.length));
-  const last = Math.max(4, bins.findLastIndex(b => b.length) + 1);
-  const cols = bins.slice(0, last).map((b, h) => `<span class="st-bin" style="--h:${(b.length / most * 100).toFixed(1)}%" data-tip="${esc(`<strong>${h} to ${h + 1} h: ${b.length} ${b.length === 1 ? 'person' : 'people'}</strong>${b.length ? `<em>${esc(b.slice(0, 12).join(', '))}${b.length > 12 ? ` and ${b.length - 12} more` : ''}</em>` : ''}`)}" tabindex="0"><i style="height:var(--h)"></i>${b.length ? `<b>${b.length}</b>` : ''}<small>${h}</small></span>`).join('');
+  /* Histogram: one column per hour, 7 means 7 h to just under 8 h. The chosen people in colour, in front of everyone on the site in grey,
+     both as shares of their group so that they can be compared. */
+  const binOf = m => Math.min(Math.floor(m / 60), 23);
+  const bins = Array.from({ length: 24 }, () => []), all = Array(24).fill(0);
+  for (const r of rows) bins[binOf(r.all)].push(r.p.name);
+  for (const m of everyone) all[binOf(m)]++;
+  const pc = (n, of) => of ? n / of * 100 : 0, mine = bins.map(b => pc(b.length, rows.length)), theirs = all.map(n => pc(n, everyone.length));
+  const most = Math.max(1, ...mine, ...theirs);
+  const last = Math.max(4, Math.max(bins.findLastIndex(b => b.length), all.findLastIndex(Boolean)) + 1);
+  const round = x => `${Math.round(x)} %`;
+  const cols = bins.slice(0, last).map((b, h) => `<span class="st-bin" style="--h:${(mine[h] / most * 100).toFixed(1)}%;--a:${(theirs[h] / most * 100).toFixed(1)}%" data-tip="${esc(`<strong>${h} to ${h + 1} h</strong>Chosen: ${round(mine[h])} (${b.length} of ${rows.length})<br>Everyone: ${round(theirs[h])} (${all[h]} of ${everyone.length})${b.length ? `<em>${esc(b.slice(0, 12).join(', '))}${b.length > 12 ? ` and ${b.length - 12} more` : ''}</em>` : ''}`)}" tabindex="0"><i class="all"></i><i class="me"></i>${b.length ? `<b>${round(mine[h])}</b>` : ''}<small>${h}</small></span>`).join('');
   return `<div class="chart st-card${unk ? ' unk' : ''}" style="--c:${c}"><h2><i class="st-key${unk ? ' unknown' : ''}${mix ? ' mix' : ''}"></i>${esc(title)}</h2>
   <p class="bc-sub">${sub ? sub + ' ' : ''}Average ${dur(avg)}, median ${dur(median(rows.map(r => r.all)))}. Point at a bar for details.</p>
   <div class="st-two"><div class="st-bars"><h3>Per person</h3><div class="st-axis" aria-hidden="true">${ticks}</div><ol class="st-rows">${bars}</ol></div>
-  <div class="st-hist"><h3>Everyone in this chart</h3><div class="st-bins" role="img" aria-label="${esc(`Histogram of ${rows.length} people: ${bins.map((b, h) => b.length ? `${h} h: ${b.length}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the number of people; the tallest column is ${most}.</p></div></div></div>`;
+  <div class="st-hist"><h3>Share of people per hour</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${h} h: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></div>`;
 }
 const estWords = (est, all) => !all ? '' : est ? `<em>${est === all ? 'All of it estimated' : `${dur(est)} of it estimated`}</em>` : '<em>All of it stated in the book</em>';
 function card(k, list) {
-  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.parts, rows: list.map(p => {
+  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.parts, everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
     const m = minutes.get(p.id)[k.id];
     const t = minutes.get(p.id), parts = k.parts?.filter(a => t[a].all);
     return { p, all: m.all, segs: k.parts && parts.map(a => ({ c: `var(--${a})`, m: t[a].all })),
@@ -153,7 +158,7 @@ function stretchSection(list) {
   const counts = Array.from({ length: most }, (_, n) => list.filter(p => stretches.get(p.id).length === n + 1).length);
   return `<h2 class="st-h">Stretches of work</h2><div class="chart st-card st-over"><h2>Each stretch of work</h2><p class="bc-sub">Stretches are counted from getting up; a break of any length starts a new one. ${counts.map((c, n) => c ? `${c} with ${n + 1}` : '').filter(Boolean).join(', ')}${list.some(p => !stretches.get(p.id).length) ? `, ${list.filter(p => !stretches.get(p.id).length).length} with no work in the timetable` : ''}.</p>
   <div class="tbl"><table><thead><tr><th>Stretch</th><th>People</th><th>Average</th><th>Median</th><th>Least</th><th>Most</th></tr></thead><tbody>${table}</tbody></table></div></div>` +
-    Array.from({ length: most }, (_, n) => chartCard({ title: `${ORD[n] ?? n + 1 + 'th'} stretch of work`, c: 'var(--creative)', rows: rowsFor(n),
+    Array.from({ length: most }, (_, n) => chartCard({ title: `${ORD[n] ?? n + 1 + 'th'} stretch of work`, c: 'var(--creative)', rows: rowsFor(n), everyone: D.people.filter(p => stretches.get(p.id).length > n).map(p => stretches.get(p.id)[n].all),
       sub: `${rowsFor(n).length} of the ${list.length} chosen have ${n ? `at least ${n + 1} stretches` : 'one or more'}.` })).join('');
 }
 
