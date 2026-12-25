@@ -488,9 +488,21 @@ window.RITUALS = {
    "title": "Encyclopedia of World Biography, L. Frank Baum (Encyclopedia.com)",
    "url": "https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/l-frank-baum"
   },
+  "beattie-artsatl": {
+   "title": "ArtsATL, Parul Kapur Hinzen, Q&A: Short story master and “Mrs. Nixon” author Ann Beattie on the art of fiction",
+   "url": "https://www.artsatl.org/short-story-master-ann-beattie-discusses-writers-art/"
+  },
+  "beattie-interview": {
+   "title": "Interview Magazine, Heidi Julavits, Ann Beattie",
+   "url": "https://interviewmagazine.com/culture/ann-beattie"
+  },
   "beattie-paris": {
    "title": "Ann Beattie, The Art of Fiction No. 209",
    "url": "https://www.theparisreview.org/interviews/6070/the-art-of-fiction-no-209-ann-beattie"
+  },
+  "beattie-weber": {
+   "title": "Weber Studies, Neila C. Seshachari, Picturing Ann Beattie: A Dialogue",
+   "url": "https://www.weber.edu/weberjournal/journal_archives/archive_a/vol_7-1/abeattieconv.html"
   },
   "beckett-calder": {
    "title": "The Irish Times, John Calder, Paris, Beckett and Me",
@@ -4467,6 +4479,16 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "A night person who likes to write between midnight and three.",
    "facts": {
+    "away": {
+     "value": 0,
+     "detail": "A desk in each home; in Key West a bookcase",
+     "source": "beattie-artsatl"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Cooks; calls herself a good cook",
+     "source": "beattie-interview"
+    },
     "day_job": {
      "value": 1,
      "detail": "Taught at the University of Virginia",
@@ -4476,9 +4498,24 @@ window.RITUALS = {
      "value": 0,
      "detail": "Feels awake only in the evening"
     },
+    "every_day": {
+     "value": 0,
+     "detail": "Writes some days, not daily, by choice",
+     "source": "beattie-artsatl"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Many summer visitors at the Maine house",
+     "source": "beattie-interview"
+    },
     "night_worker": {
      "value": 1,
      "detail": "Best between midnight and 3:00"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Walks around Charlottesville",
+     "source": "beattie-weber"
     }
    },
    "routines": [
