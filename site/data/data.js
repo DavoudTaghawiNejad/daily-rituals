@@ -7893,7 +7893,8 @@ window.RITUALS = {
    "profession": "Statesman, printer and scientist",
    "summary": "Drew up an ideal timetable for the day, and admitted that he often failed to keep it.",
    "fields": [
-    "Science"
+    "Science",
+    "Politics"
    ],
    "facts": {
     "alcohol": {
@@ -9898,11 +9899,12 @@ window.RITUALS = {
    "sort_name": "Hugo",
    "born": 1802,
    "died": 1885,
-   "profession": "Novelist, poet and playwright",
+   "profession": "Novelist, poet, playwright and politician",
    "summary": "Wrote standing in a glass room on the roof, then washed in icy water in full view of the street.",
    "fields": [
     "Writing",
-    "Film and stage"
+    "Film and stage",
+    "Politics"
    ],
    "facts": {
     "alcohol": {
@@ -13079,10 +13081,11 @@ window.RITUALS = {
    "sort_name": "Marx",
    "born": 1818,
    "died": 1883,
-   "profession": "Philosopher and economist",
+   "profession": "Philosopher, economist and revolutionary",
    "summary": "Read in the British Museum from nine to seven and worked on through the night.",
    "fields": [
-    "Philosophy"
+    "Philosophy",
+    "Politics"
    ],
    "facts": {
     "away": {
@@ -22793,11 +22796,12 @@ window.RITUALS = {
    "sort_name": "Yeats",
    "born": 1865,
    "died": 1939,
-   "profession": "Poet and playwright",
+   "profession": "Poet, playwright and senator",
    "summary": "Kept regular hours because he wrote so slowly: five or six good lines were a full day.",
    "fields": [
     "Writing",
-    "Film and stage"
+    "Film and stage",
+    "Politics"
    ],
    "facts": {
     "break_60": {

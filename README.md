@@ -60,7 +60,7 @@ SQLite files show no readable differences on GitHub. `data.js` does, so review c
 - A person with several routines has exactly one marked `is_typical`. The hour comparison uses that one.
 - Use 0 in `facts` only when the book says no, or describes something that rules the habit out. For example, someone who cooked and cleaned does not have others running the household.
 - No row in `facts` means not known, with one exception. If `timetable_shows` is 1 for the fact type, such as naps or walks, and the person has a timetable without it, the site counts it as no. `tools/build.py` works this out and lists it as `assumed`. It leaves out early and late rising and bedtimes that are only estimated, and anything that the timetable contradicts.
-- A person can have several fields, one row each in `person_fields`; position 0 is the main one. Add a second field only for a substantial body of work in it, and name it in `profession`. Playwrights count as both Writing and Film and stage.
+- A person can have several fields, one row each in `person_fields`; position 0 is the main one. Add a second field only for a substantial body of work in it, and name it in `profession`. Playwrights count as both Writing and Film and stage. Politics means having held political office or led a political movement; political writing, party membership or a lost election is not enough.
 - Use your own words. Do not add passages or photos from the book.
 
 The Bricolage Grotesque font is under the SIL Open Font License, included in `site/fonts/`.
