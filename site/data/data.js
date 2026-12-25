@@ -368,9 +368,21 @@ window.RITUALS = {
    "title": "City Journal, Reading Martin Amis",
    "url": "https://www.city-journal.org/article/reading-martin-amis"
   },
+  "amis-martin-esquire": {
+   "title": "Esquire UK, Martin Amis: What I’ve Learned",
+   "url": "https://www.esquire.co.uk/uk/life/a166/what-ive-learned-martin-amis/"
+  },
   "amis-martin-express": {
    "title": "Daily Express obituary of Martin Amis",
    "url": "https://www.pressreader.com/uk/daily-express/20230522/282080576199334"
+  },
+  "amis-martin-goodreads": {
+   "title": "Goodreads, Interview with Martin Amis (2012)",
+   "url": "https://www.goodreads.com/interviews/show/800.Martin_Amis"
+  },
+  "amis-martin-irish-times": {
+   "title": "The Irish Times, Keith Duggan, An Englishman in New York (2013)",
+   "url": "https://www.irishtimes.com/life-and-style/people/an-englishman-in-new-york-1.1411784"
   },
   "amis-martin-paris": {
    "title": "Martin Amis, The Art of Fiction No. 151",
@@ -780,6 +792,10 @@ window.RITUALS = {
    "title": "Mozart, the Man and the Artist, as Revealed in His Own Words",
    "url": "https://www.gutenberg.org/ebooks/4042"
   },
+  "munro-cbc": {
+   "title": "CBC Books, 92 things to know about master short story writer Alice Munro",
+   "url": "https://www.cbc.ca/lite/story/1.4088507"
+  },
   "munro-creative-echo": {
    "title": "The Creative Echo, Alice Munro on Her Writing Routine",
    "url": "https://thecreativeecho.com/alice-munro/"
@@ -884,6 +900,10 @@ window.RITUALS = {
    "title": "Bertha Thomas, George Sand",
    "url": "https://www.gutenberg.org/ebooks/28209"
   },
+  "satie-lrb": {
+   "title": "London Review of Books, Nick Richardson, Velvet Gentleman (2015)",
+   "url": "https://lrb.co.uk/v37/n11/nick-richardson/velvet-gentleman"
+  },
   "satie-wikipedia": {
    "title": "Wikipedia, Erik Satie",
    "url": "https://en.wikipedia.org/wiki/Erik_Satie"
@@ -912,6 +932,10 @@ window.RITUALS = {
    "title": "London Review of Books, No False Modesty: Edith Sitwell",
    "url": "https://www.lrb.co.uk/v33/n20/rosemary-hill/no-false-modesty"
   },
+  "sitwell-nyrb": {
+   "title": "The New York Review of Books, Alan Pryce-Jones, The Clowning Victim (1981)",
+   "url": "https://www.nybooks.com/articles/1981/12/17/the-clowning-victim/"
+  },
   "sitwell-time": {
    "title": "Time, Genius in a Wimple",
    "url": "https://content.time.com/time/magazine/article/0,9171,891188,00.html"
@@ -939,6 +963,14 @@ window.RITUALS = {
   "tolstoy-journal": {
    "title": "The Journal of Leo Tolstoi, 1895–1899",
    "url": "https://www.gutenberg.org/ebooks/46272"
+  },
+  "toulouse-coquiot": {
+   "title": "Gustave Coquiot, Lautrec ou Quinze ans de mœurs parisiennes (1921)",
+   "url": "https://www.gutenberg.org/ebooks/34422"
+  },
+  "toulouse-time": {
+   "title": "Time, Food: Dining with Toulouse-Lautrec (1966)",
+   "url": "https://time.com/archive/6834214/food-dining-with-toulouse-lautrec/"
   },
   "trollope-autobiography": {
    "title": "Anthony Trollope, An Autobiography",
@@ -1818,6 +1850,11 @@ window.RITUALS = {
      "detail": "A dedicated drinker",
      "source": "amis-martin-city-journal"
     },
+    "alone": {
+     "value": 1,
+     "detail": "Alone in his study from breakfast until 19:00",
+     "source": "amis-martin-goodreads"
+    },
     "away": {
      "value": 1,
      "detail": null
@@ -1825,6 +1862,11 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Fetched his youngest daughter from school",
+     "source": "amis-martin-goodreads"
     },
     "coffee": {
      "value": 1,
@@ -1845,6 +1887,16 @@ window.RITUALS = {
      "detail": "Tennis",
      "source": "amis-martin-paris"
     },
+    "family": {
+     "value": 1,
+     "detail": "Evenings given over to the baby in 1998",
+     "source": "amis-martin-times-1998"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Four decades of talk and drink with his best friend",
+     "source": "amis-martin-irish-times"
+    },
     "long_break": {
      "value": 0,
      "detail": "Did not stop for lunch",
@@ -1859,10 +1911,20 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "social_break": {
+     "value": 0,
+     "detail": "Stayed in until the day’s work was done",
+     "source": "amis-martin-times-1998"
+    },
     "tobacco": {
      "value": 1,
      "detail": "Could not give it up while writing",
      "source": "amis-martin-times-1998"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "In later years, walked off a writing problem",
+     "source": "amis-martin-esquire"
     }
    },
    "routines": [
@@ -15902,6 +15964,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote while one daughter was at school and the other asleep, and told hardly anyone.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "White wine, preferably sauvignon blanc",
+     "source": "munro-cbc"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
@@ -15918,6 +15985,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Before she started to write",
      "source": "munro-creative-echo"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Two days a week in the family bookshop",
+     "source": "munro-cbc"
     },
     "every_day": {
      "value": 1,
@@ -19091,6 +19163,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Played piano in cabarets when he could"
     },
+    "early_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "satie-lrb"
+    },
     "friends": {
      "value": 1,
      "detail": null
@@ -19103,6 +19180,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Lived alone in one room and let nobody in",
      "source": "satie-wikipedia"
+    },
+    "late_bed": {
+     "value": 1,
+     "detail": "Walked home from Paris in the small hours",
+     "source": "satie-lrb"
     },
     "notes": {
      "value": 1,
@@ -19859,6 +19941,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote in bed from half past five, the only hour when she could be sure of quiet.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Martinis",
+     "source": "sitwell-time"
+    },
     "alone": {
      "value": 1,
      "detail": "The only time she was sure of quiet"
@@ -19880,6 +19967,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Writers came every Saturday",
      "source": "sitwell-lrb"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Large luncheon parties at her London club",
+     "source": "sitwell-nyrb"
     },
     "late_riser": {
      "value": 0,
@@ -21978,9 +22070,19 @@ window.RITUALS = {
      "value": 1,
      "detail": "Constantly, including cocktails of his own invention"
     },
+    "alone": {
+     "value": 0,
+     "detail": "Friends sat in the garden while he painted",
+     "source": "toulouse-coquiot"
+    },
     "away": {
      "value": 1,
      "detail": null
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Cooked elaborate dishes for friends",
+     "source": "toulouse-time"
     },
     "early_bed": {
      "value": 0,
@@ -21989,6 +22091,21 @@ window.RITUALS = {
     "early_riser": {
      "value": 1,
      "detail": "Often, even after a long night"
+    },
+    "every_day": {
+     "value": 0,
+     "detail": "Kept summers free for swimming and sailing",
+     "source": "toulouse-coquiot"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Swam and sailed every summer at Arcachon",
+     "source": "toulouse-coquiot"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Often dined with his mother, from 1887",
+     "source": "toulouse-coquiot"
     },
     "friends": {
      "value": 1,
@@ -22013,6 +22130,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Sketched in cabarets and brothels"
+    },
+    "quiet": {
+     "value": 0,
+     "detail": "Welcomed visitors and drank with them at work",
+     "source": "toulouse-coquiot"
     }
    },
    "routines": [
