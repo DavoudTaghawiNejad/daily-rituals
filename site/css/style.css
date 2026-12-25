@@ -36,6 +36,8 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .neg .bc-bar{border:2px dashed var(--not);border-bottom:0;background:var(--not-fill)}
 .all .bc-bar{background:var(--ink)}
 .bc-col.all{margin-left:16px}
+.bc-col.all+.bc-col.all{margin-left:0}.bc-col.all+.bc-col.all::before{display:none}
+.full .bc-bar{background:repeating-linear-gradient(135deg,var(--ink) 0 6px,#3a4566 6px 9px)}
 .bc-col.all::before{content:"";position:absolute;left:-9px;top:14px;height:162px;border-left:1px dashed var(--soft)}
 .bc-col .bc-name{margin-top:8px;padding-inline:4px;font-size:13px;line-height:1.25;text-align:center;color:var(--ink);overflow-wrap:break-word;hyphens:auto}
 .bc-col.all .bc-name{font-weight:700}

@@ -99,11 +99,16 @@ function draw() {
      Shares are of the people whose answers are known; the numbers themselves appear on hovering. */
   const bars = habits.map(id => ({ cls: picked.get(id) === 0 ? 'neg' : '', k: colour(id), name: label(id), n: here.filter(p => fits(p, id)).length, of: known(here, id).length }));
   if (habits.length > 1) bars.push({ cls: 'all', k: '', name: together, n: all, of: sure });
+  // In "or" mode a second column counts only the people for whom every selected habit is known.
+  if (habits.length > 1 && mode === 'or') {
+    const full = here.filter(p => habits.every(id => answer(p, id) != null));
+    bars.push({ cls: 'all full', k: '', name: `${together}, all known`, n: full.filter(p => habits.some(id => fits(p, id))).length, of: full.length });
+  }
   $('chart').hidden = !bars.length;
   $('chart').setAttribute('aria-label', bars.map(b => `${b.name}: ${share(b.n, b.of)}, ${b.n} of ${b.of}`).join('; '));
   $('chart').innerHTML = !bars.length ? '' : `<h2>How many match</h2><p class="bc-sub">Percentages are out of the people shown whose answer is known, so each column has its own total. Point at a column for the numbers.</p>` +
     `<div class="bc-plot" style="--n:${bars.length}"><div class="bc-y" aria-hidden="true">${[1, .5, 0].map(y => `<span style="--y:${y}">${y * 100} %</span>`).join('')}</div>` +
-    bars.map(b => `<div class="bc-col ${b.cls}" tabindex="0" style="--k:${b.k};--p:${b.of ? b.n / b.of : 0}" data-tip="${esc(`<strong>${esc(b.name)}</strong>${b.n} of ${b.of} people whose ${b.cls === 'all' ? (mode === 'and' ? 'answers decide it' : 'answer is known for at least one') : 'answer is known'}`)}">` +
+    bars.map(b => `<div class="bc-col ${b.cls}" tabindex="0" style="--k:${b.k};--p:${b.of ? b.n / b.of : 0}" data-tip="${esc(`<strong>${esc(b.name)}</strong>${b.n} of ${b.of} people whose ${b.cls === 'all full' ? 'answers are all known' : b.cls === 'all' ? (mode === 'and' ? 'answers decide it' : 'answer is known for at least one') : 'answer is known'}`)}">` +
       `<div class="bc-track"><span class="bc-bar"><b>${b.of ? Math.round(b.n / b.of * 100) + ' %' : '–'}</b></span></div><span class="bc-name">${esc(b.name)}</span></div>`).join('') + '</div>';
   $('result').hidden = habits.length < 2;
   // Out of everyone for whom the known answers decide it, whether or not they are on show.
