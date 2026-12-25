@@ -43,6 +43,7 @@ SQLite files show no readable differences on GitHub. `data.js` does, so review c
 - Times are minutes after midnight. A block that ends after midnight goes above 1440: 23:00 to 02:00 is 1380 to 1560.
 - `certainty` is `stated` or `estimated`. An estimate needs a `basis` that says where it comes from. Where the book gives a range, the middle is used and the basis says so.
 - `company` is `family` (relatives or a partner), `friends` (friends, guests or other company) or empty. Shared meals and walks keep their own activity and set `company`.
+- Reading in one’s own field is work, not rest: a scientist reading a scientific book counts as other work.
 - When the details of a gap are missing, use the activity `nonwork`, `sleep` or one of the work activities if the text around it supports that, and say why in `basis`.
 - Leave time out when nothing supports even that. The page shows it as not known.
 - Give a timetable only if it stands for a usual day, or for a period or season that shaped the person's work. If the book only describes one visit, event, stay or single date, leave the blocks out and say so in `note`.

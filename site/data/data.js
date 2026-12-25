@@ -6096,8 +6096,8 @@ window.RITUALS = {
      "typical": true,
      "note": null,
      "totals": {
-      "work": 295,
-      "rest": 330,
+      "work": 340,
+      "rest": 285,
       "family": 360,
       "friends": 0,
       "awake": 930,
@@ -6252,7 +6252,7 @@ window.RITUALS = {
       {
        "start": 1245,
        "end": 1290,
-       "activity": "rest",
+       "activity": "otherwork",
        "label": "Reading a scientific book",
        "company": null,
        "estimated": true,
