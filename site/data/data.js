@@ -384,6 +384,10 @@ window.RITUALS = {
    "title": "Wikipedia, Louis Armstrong",
    "url": "https://en.wikipedia.org/wiki/Louis_Armstrong"
   },
+  "asimov-prh": {
+   "title": "Penguin Random House, Stanley Asimov (ed.), Yours, Isaac Asimov: A Lifetime of Letters",
+   "url": "https://www.penguinrandomhouse.com/books/5824/yours-isaac-asimov-by-isaac-asimov-edited-by-stanley-asimov/"
+  },
   "asimov-wikipedia": {
    "title": "Wikipedia, Isaac Asimov",
    "url": "https://en.wikipedia.org/wiki/Isaac_Asimov"
@@ -488,6 +492,10 @@ window.RITUALS = {
    "title": "University of South Carolina, Big man on campus",
    "url": "https://www.sc.edu/uofsc/posts/2018/10/james_dickey_big_man_on_campus.php"
   },
+  "fellini-angelucci": {
+   "title": "Gianfranco Angelucci, Le notti di Federico (IBC, 1998)",
+   "url": "https://patrimonioculturale.regione.emilia-romagna.it/piani-programmi-progetti/valorizzazione-del-patrimonio-culturale/centenari/federico-fellini/allegati/Angelucci.pdf/@@download/file"
+  },
   "fellini-chandler": {
    "title": "Charlotte Chandler, I, Fellini",
    "url": "https://archive.org/details/ifellini00chan"
@@ -571,6 +579,14 @@ window.RITUALS = {
   "hemingway-bianchi": {
    "title": "Nicole Bianchi, How to Keep a Writing Notebook",
    "url": "https://nicolebianchi.com/how-to-keep-writing-notebook/"
+  },
+  "highsmith-bfi": {
+   "title": "Sight and Sound, Gerald Peary, “I don’t want to know movie directors”: Patricia Highsmith on her film adaptations",
+   "url": "https://www.bfi.org.uk/sight-and-sound/interviews/patricia-highsmith-1988-film-adaptations-novels"
+  },
+  "highsmith-swissinfo": {
+   "title": "SWI swissinfo.ch, Thomas Stephens, The talented Ms Highsmith’s life in ‘club-like’ Switzerland",
+   "url": "https://www.swissinfo.ch/eng/culture/the-talented-ms-highsmith-s-life-in-club-like-switzerland/46289738"
   },
   "highsmith-wikipedia": {
    "title": "Wikipedia, Patricia Highsmith",
@@ -687,6 +703,14 @@ window.RITUALS = {
   "miller-henry-huffpost": {
    "title": "HuffPost, Henry Miller: The Last Days",
    "url": "https://www.huffpost.com/entry/henry-miller-the-last-days_b_4454628"
+  },
+  "miller-henry-notice": {
+   "title": "The Marginalian, Maria Popova, Henry Miller’s Notice to Visitors",
+   "url": "https://www.themarginalian.org/2013/05/27/henry-miller-notice-to-visitors/"
+  },
+  "miller-henry-rollingstone": {
+   "title": "Rolling Stone, Jonathan Cott, Henry Miller: Reflections of a Cosmic Tourist (1975)",
+   "url": "https://www.rollingstone.com/culture/culture-features/henry-miller-reflections-of-a-cosmic-tourist-171175/"
   },
   "miller-henry-valentine": {
    "title": "Valentine Miller, Henry Miller: Biography",
@@ -811,6 +835,18 @@ window.RITUALS = {
   "satie-wikipedia": {
    "title": "Wikipedia, Erik Satie",
    "url": "https://en.wikipedia.org/wiki/Erik_Satie"
+  },
+  "shostakovich-ardov": {
+   "title": "Mikhail Ardov, Velikaya dusha. Vospominaniya o Shostakoviche (fragments)",
+   "url": "https://russianway.rhga.ru/upload/main/29)%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%20%D0%90%D1%80%D0%B4%D0%BE%D0%B2.pdf"
+  },
+  "shostakovich-moscowtimes": {
+   "title": "The Moscow Times, Michele A. Berdy, Dmitri Shostakovich, Football Fanatic",
+   "url": "https://www.themoscowtimes.com/2019/08/18/dmitri-shostakovich-football-fanatic-a66908"
+  },
+  "shostakovich-rg": {
+   "title": "Rossiyskaya Gazeta, Vslushatsya v geniya (republished by Mail.ru)",
+   "url": "https://vfokuse.mail.ru/news/69644676-vslushatsya-v-geniya/"
   },
   "shostakovich-wikipedia": {
    "title": "Wikipedia, Dmitri Shostakovich",
@@ -2043,6 +2079,11 @@ window.RITUALS = {
     "late_riser": {
      "value": 0,
      "detail": null
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Answered over 90,000 of some 100,000 letters",
+     "source": "asimov-prh"
     }
    },
    "routines": [
@@ -7810,6 +7851,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Made it himself, badly in his own view"
     },
+    "drugs": {
+     "value": 1,
+     "detail": "Tavor to get four or five hours’ sleep",
+     "source": "fellini-angelucci"
+    },
     "early_riser": {
      "value": 1,
      "detail": "Up at 6:00"
@@ -7827,6 +7873,11 @@ window.RITUALS = {
     "late_riser": {
      "value": 0,
      "detail": null
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Wrote to everyone, writers included, but kept nothing",
+     "source": "fellini-angelucci"
     },
     "notes": {
      "value": 1,
@@ -10251,6 +10302,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "A stiff drink before starting to write"
     },
+    "alone": {
+     "value": 1,
+     "detail": "Only when nobody else was in the house",
+     "source": "highsmith-bfi"
+    },
     "bed": {
      "value": 1,
      "detail": "Sat on the bed to write"
@@ -10268,10 +10324,20 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "friends": {
+     "value": 1,
+     "detail": "Guests at home in Ticino, 1981–1995",
+     "source": "highsmith-swissinfo"
+    },
     "letters": {
      "value": 1,
      "detail": "Wrote often to friends in Europe and America",
      "source": "highsmith-wikipedia"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Not even a cleaner allowed in while writing",
+     "source": "highsmith-bfi"
     },
     "reading": {
      "value": 1,
@@ -14790,6 +14856,16 @@ window.RITUALS = {
      "value": 0,
      "detail": "Gave it up after his early years"
     },
+    "quiet": {
+     "value": 1,
+     "detail": "Mock notice on his Big Sur door to deter callers",
+     "source": "miller-henry-notice"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Incessantly from 25; gave up in old age",
+     "source": "miller-henry-rollingstone"
+    },
     "walk": {
      "value": 1,
      "detail": "All over New York and Paris",
@@ -19274,6 +19350,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "Football"
     },
+    "friends": {
+     "value": 1,
+     "detail": "Friends invited to dinner, Khachaturian among them",
+     "source": "shostakovich-ardov"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Football matches wherever he was",
+     "source": "shostakovich-moscowtimes"
+    },
     "household": {
      "value": 1,
      "detail": "A housemaid",
@@ -19283,6 +19369,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Wrote all of them himself",
      "source": "shostakovich-wikipedia"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "About 20 periodicals, Sovetsky Sport included",
+     "source": "shostakovich-rg"
     },
     "social_break": {
      "value": 1,
