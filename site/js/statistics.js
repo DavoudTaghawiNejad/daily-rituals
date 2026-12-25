@@ -13,7 +13,7 @@ const answer = (p, id) => p.facts[id]?.value ?? (p.assumed.includes(id) ? 0 : un
 /* Minutes per activity on the typical day, and how many of them are estimated. Blocks never overlap. */
 const KINDS = [...D.activities.map(a => ({ id: a.id, label: a.label })), { id: 'unknown', label: 'Not known' }];
 // Total work, creative and other work together, right after them.
-KINDS.splice(KINDS.findIndex(k => k.id === 'otherwork') + 1, 0, { id: 'work', label: 'Total work', parts: ['creative', 'otherwork'] });
+KINDS.splice(KINDS.findIndex(k => k.id === 'creative'), 0, { id: 'work', label: 'Total work', parts: ['creative', 'otherwork'] });
 const minutes = new Map(D.people.map(p => {
   const t = Object.fromEntries(KINDS.map(k => [k.id, { all: 0, est: 0 }]));
   for (const b of typical(p).blocks) { t[b.activity].all += b.end - b.start; if (b.estimated) t[b.activity].est += b.end - b.start; }
@@ -95,7 +95,7 @@ function overview(list, kinds) {
 /* One box: a bar per person and a histogram of everyone in it. Rows carry the person, the minutes, the tooltip and the coloured parts of the bar. */
 /* Chart cards fold. What the reader opened or closed is kept while the selection changes; otherwise a card starts as given. */
 const folded = new Map();
-function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false }) {
+function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false, legend }) {
   const open = !(folded.get(title) ?? closed);
   rows = [...rows].sort((a, b) => b.all - a.all || a.p.sort_name.localeCompare(b.p.sort_name));
   const top = Math.max(60, ...rows.map(r => r.all)), axis = Math.ceil(top / 60), s = step(axis), span = Math.ceil(axis / s) * s;
@@ -117,11 +117,12 @@ function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false }) 
   const cols = bins.slice(0, last).map((b, h) => `<span class="st-bin" style="--h:${(mine[h] / most * 100).toFixed(1)}%;--a:${(theirs[h] / most * 100).toFixed(1)}%" data-tip="${esc(`<strong>${h} to ${h + 1} h</strong>Chosen: ${round(mine[h])} (${b.length} of ${rows.length})<br>Everyone: ${round(theirs[h])} (${all[h]} of ${everyone.length})${b.length ? `<em>${esc(b.slice(0, 12).join(', '))}${b.length > 12 ? ` and ${b.length - 12} more` : ''}</em>` : ''}`)}" tabindex="0"><i class="all"></i><i class="me"></i>${b.length ? `<b>${round(mine[h])}</b>` : ''}<small>${h}</small></span>`).join('');
   return `<details class="chart st-card st-fold${unk ? ' unk' : ''}" style="--c:${c}" data-card="${esc(title)}"${open ? ' open' : ''}><summary><h2><i class="st-key${unk ? ' unknown' : ''}${mix ? ' mix' : ''}"></i>${esc(title)}</h2></summary>
   <p class="bc-sub">${sub ? sub + ' ' : ''}Average ${dur(avg)}, median ${dur(median(rows.map(r => r.all)))}. Point at a bar for details.</p>
-  <div class="st-two"><div class="st-bars"><h3>Per person</h3><div class="st-axis" aria-hidden="true">${ticks}</div><ol class="st-rows">${bars}</ol></div>
+  <div class="st-two"><div class="st-bars"><h3>Per person</h3>${legend ? `<p class="st-legend">${legend.map(([c, l]) => `<i style="background:${c}"></i>${esc(l)}`).join(' ')}</p>` : ''}<div class="st-axis" aria-hidden="true">${ticks}</div><ol class="st-rows">${bars}</ol></div>
   <div class="st-hist"><h3>Share of people per hour</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${h} h: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></details>`;
 }
 function card(k, list) {
-  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.parts, everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
+  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.parts, closed: k.id === 'creative' || k.id === 'otherwork',
+    legend: k.parts?.map(a => [`var(--${a})`, D.activities.find(q => q.id === a).label]), everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
     const m = minutes.get(p.id)[k.id];
     const t = minutes.get(p.id), parts = k.parts?.filter(a => t[a].all);
     return { p, all: m.all, segs: k.parts && parts.map(a => ({ c: `var(--${a})`, m: t[a].all })),

@@ -84,7 +84,7 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .st-bin small{position:absolute;top:100%;margin-top:3px;font-size:11px;color:var(--soft)}
 .st-bin:hover i.me,.st-bin:focus-visible i.me{outline:2px solid var(--ink);outline-offset:1px}
 .st-legend{margin:0 0 4px;font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.st-legend i{display:inline-block;width:12px;height:12px}.st-legend i.me{background:var(--c)}.st-legend i.all{background:#b9c4d2;margin-left:10px}
+.st-legend i{display:inline-block;width:12px;height:12px}.st-legend i+i,.st-legend i:not(:first-child){margin-left:10px}.st-legend i.me{background:var(--c)}.st-legend i.all{background:#b9c4d2;margin-left:10px}
 .st-hist .nm{margin-top:22px}
 .st-note{margin-top:18px;max-width:80ch}
 .st-h{margin:34px 0 0;font-size:24px;font-weight:700;font-stretch:85%}
