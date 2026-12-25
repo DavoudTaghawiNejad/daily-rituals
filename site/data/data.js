@@ -9983,6 +9983,10 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "social_break": {
+     "value": 1,
+     "detail": "Cards or a walk with the family before the evening’s writing"
+    },
     "tobacco": {
      "value": 1,
      "detail": "Up to twenty cigars a day"
@@ -10103,7 +10107,6 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
-    "social_break",
     "nap",
     "music",
     "screen",

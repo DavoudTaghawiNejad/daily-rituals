@@ -84,7 +84,8 @@ def missing(fact, routines, counts):
             if any(first < (b["start"] - (night["end"] if night else DAY_START)) % DAY < last
                    and counts.get(b["activity"]) != "work"
                    and (b["company"] == "friends" or b["activity"] == "social"
-                        or (b["activity"] == "exercise" and b["company"])) for b in blocks):
+                        or (b["company"] and (b["activity"] == "exercise" or re.search(r"\bwalk", b["label"], re.I))))
+                   for b in blocks):
                 return False
         if fact in ("nap", "walk") and any(re.search(rf"\b{fact}", b["label"], re.I) for b in blocks):
             return False
