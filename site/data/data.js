@@ -428,6 +428,14 @@ window.RITUALS = {
    "title": "The Letters of Jane Austen",
    "url": "https://www.gutenberg.org/ebooks/42078"
   },
+  "bacon-clarke": {
+   "title": "Estate of Francis Bacon, Brian Clarke, The Studio",
+   "url": "https://www.francis-bacon.com/content/studio"
+  },
+  "bacon-edwards": {
+   "title": "Estate of Francis Bacon, John Edwards, Francis Bacon and Reece Mews",
+   "url": "https://www.francis-bacon.com/content/francis-bacon-and-reece-mews"
+  },
   "baker-levy": {
    "title": "Interview Magazine, Jared Levy, Nicholson Baker Navigates the Buffet (2013)",
    "url": "https://www.interviewmagazine.com/culture/nicholson-baker-traveling-sprinkler"
@@ -1360,6 +1368,14 @@ window.RITUALS = {
    "title": "Time, Genius in a Wimple",
    "url": "https://content.time.com/time/magazine/article/0,9171,891188,00.html"
   },
+  "stein-thomson-nyrb": {
+   "title": "The New York Review of Books, Virgil Thomson, A Portrait of Gertrude Stein",
+   "url": "https://www.nybooks.com/articles/1966/07/07/a-portrait-of-gertrude-stein/"
+  },
+  "stein-toklas": {
+   "title": "Gertrude Stein, The Autobiography of Alice B. Toklas",
+   "url": "https://gutenberg.net.au/ebooks06/0608711h.html"
+  },
   "stevens-ellmann": {
    "title": "The New York Review of Books, Richard Ellmann, The Ghost of Westerly Terrace (1983)",
    "url": "https://www.nybooks.com/articles/1983/11/24/the-ghost-of-westerly-terrace/"
@@ -1495,6 +1511,14 @@ window.RITUALS = {
   "writers-write-addictions": {
    "title": "Writers Write, 58 Famous Writers and Their Addictions",
    "url": "https://www.writerswrite.co.za/58-famous-writers-and-their-addictions/"
+  },
+  "wyeth-amheritage": {
+   "title": "American Heritage, N. C. Wyeth (October 1965, vol. 16, no. 6)",
+   "url": "https://www.americanheritage.com/n-c-wyeth"
+  },
+  "wyeth-podmaniczky": {
+   "title": "PBS American Masters, interview with Christine Podmaniczky, Brandywine River Museum",
+   "url": "https://www.pbs.org/wnet/americanmasters/archive/interview/christine-podmaniczky/"
   },
   "yeats-jeffares": {
    "title": "A. Norman Jeffares, W. B. Yeats: Man and Poet (1949)",
@@ -3132,9 +3156,19 @@ window.RITUALS = {
      "value": 1,
      "detail": "Around six bottles of wine a day"
     },
+    "away": {
+     "value": 0,
+     "detail": "Studio across the landing from his bedroom",
+     "source": "bacon-clarke"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": null
+    },
+    "bath": {
+     "value": 1,
+     "detail": "In the kitchen, with the gas oven on for warmth",
+     "source": "bacon-clarke"
     },
     "coffee": {
      "value": 0,
@@ -3179,6 +3213,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Usually finished painting around noon"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Let only his closest friends into the studio",
+     "source": "bacon-edwards"
     },
     "reading": {
      "value": 1,
@@ -3288,7 +3327,6 @@ window.RITUALS = {
     "music",
     "screen",
     "walk",
-    "bath",
     "chores",
     "family"
    ]
@@ -21950,6 +21988,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote for half an hour a day and spent the rest of it getting ready to.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "From the mid-1920s; wine in younger days",
+     "source": "stein-thomson-nyrb"
+    },
     "alone": {
      "value": 0,
      "detail": "Worked with Alice Toklas beside her"
@@ -21969,6 +22012,11 @@ window.RITUALS = {
     "early_riser": {
      "value": 0,
      "detail": "Up at about 10:00"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "Wrote at some point every day, all year",
+     "source": "stein-thomson-nyrb"
     },
     "family": {
      "value": 1,
@@ -21990,9 +22038,34 @@ window.RITUALS = {
      "value": 1,
      "detail": "About 10:00"
     },
+    "letters": {
+     "value": 1,
+     "detail": "Wrote letters in the morning",
+     "source": "stein-thomson-nyrb"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "The Paris Herald, later the Daily Mail too",
+     "source": "stein-toklas"
+    },
     "night_worker": {
      "value": 0,
      "detail": "Kept evenings for friends"
+    },
+    "reading": {
+     "value": 1,
+     "detail": "History, memoirs and crime fiction",
+     "source": "stein-thomson-nyrb"
+    },
+    "tobacco": {
+     "value": 0,
+     "detail": "From the mid-1920s; cigars in younger days",
+     "source": "stein-thomson-nyrb"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Long walks around Paris, later with the dog",
+     "source": "stein-toklas"
     }
    },
    "routines": [
@@ -22109,13 +22182,9 @@ window.RITUALS = {
     "social_break",
     "nap",
     "day_job",
-    "reading",
-    "newspaper",
-    "letters",
     "music",
     "screen",
     "goes_out",
-    "walk",
     "exercise",
     "chores"
    ]
@@ -24267,6 +24336,11 @@ window.RITUALS = {
      "detail": "Painted outdoors",
      "source": "vangogh-letters"
     },
+    "coffee": {
+     "value": 1,
+     "detail": "Needed his pipe and coffee in peace to work",
+     "source": "vangogh-letters"
+    },
     "early_bed": {
      "value": 1,
      "detail": null
@@ -25705,6 +25779,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "chores": {
+     "value": 1,
+     "detail": "Made the children’s breakfast before work",
+     "source": "wyeth-podmaniczky"
+    },
     "coffee": {
      "value": 1,
      "detail": "At breakfast"
@@ -25716,6 +25795,16 @@ window.RITUALS = {
     "exercise": {
      "value": 1,
      "detail": "Chopped wood every morning"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Breakfast at dawn, often with his daughter Ann",
+     "source": "wyeth-amheritage"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Frequent guests in the studio and at dinner",
+     "source": "wyeth-amheritage"
     },
     "late_riser": {
      "value": 0,
@@ -25729,6 +25818,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Only lunch"
     },
+    "music": {
+     "value": 1,
+     "detail": "Beethoven or Sibelius records while painting",
+     "source": "wyeth-amheritage"
+    },
     "night_worker": {
      "value": 0,
      "detail": "Almost never worked in artificial light"
@@ -25740,6 +25834,11 @@ window.RITUALS = {
     "tobacco": {
      "value": 1,
      "detail": "A pipe while painting"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Walked the fields and hills through the seasons",
+     "source": "wyeth-amheritage"
     }
    },
    "routines": [
@@ -25839,14 +25938,9 @@ window.RITUALS = {
     "day_job",
     "reading",
     "newspaper",
-    "music",
     "screen",
     "goes_out",
-    "walk",
-    "bath",
-    "chores",
-    "family",
-    "friends"
+    "bath"
    ]
   },
   {
