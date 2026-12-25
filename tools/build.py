@@ -191,6 +191,11 @@ def main():
         print("Error:", e)
     if errors:
         sys.exit("Nothing written. Correct the errors in the database and run this again.")
+    # People without any timetable are left out of the site completely; their rows stay in the database.
+    hidden = [p for p in people if not any(r["blocks"] for r in p["routines"])]
+    people = [p for p in people if p not in hidden]
+    used = {f["source"] for p in people for f in p["facts"].values() if "source" in f}
+    sources = {k: v for k, v in sources.items() if k in used}
     if "--check" not in sys.argv:
         data = {"dayStart": DAY_START, "activities": activities, "factTypes": fact_types, "sources": sources, "people": people}
         out = ROOT / "site" / "data" / "data.js"
@@ -200,7 +205,8 @@ def main():
         print(f"Wrote {out.relative_to(ROOT)}")
     print(f"{len(people)} people, {sum(len(p['routines']) for p in people)} routines, "
           f"{sum(len(r['blocks']) for p in people for r in p['routines'])} blocks, "
-          f"{sum(len(p['facts']) for p in people)} facts, {len(sources)} sources: no errors.")
+          f"{sum(len(p['facts']) for p in people)} facts, {len(sources)} sources; "
+          f"{len(hidden)} people without a timetable left out: no errors.")
 
 
 if __name__ == "__main__":

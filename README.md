@@ -1,6 +1,6 @@
 # Daily rituals
 
-A static website that compares how remarkable people spent their 24 hours. It covers all 161 people in [*Daily Rituals: How Artists Work*](https://www.masoncurrey.com/daily-rituals) by Mason Currey.
+A static website that compares how remarkable people spent their 24 hours. It covers the people in [*Daily Rituals: How Artists Work*](https://www.masoncurrey.com/daily-rituals) by Mason Currey for whom the book gives a timetable.
 
 | Path | What it is |
 |---|---|
@@ -52,7 +52,7 @@ SQLite files show no readable differences on GitHub. `data.js` does, so review c
 - When the details of a gap are missing, use the activity `nonwork`, `sleep` or one of the work activities if the text around it supports that, and say why in `basis`.
 - Leave time out when nothing supports even that. The page shows it as not known.
 - Give a timetable only if it stands for a usual day, or for a period or season that shaped the person's work. If the book only describes one visit, event, stay or single date, leave the blocks out and say so in `note`.
-- Routines without blocks are not drawn, and need a `note` that says what the book does tell. People without any blocks are left out of the timetables, but still count in the filters and have a square on the Habits page.
+- Routines without blocks are not drawn, and need a `note` that says what the book does tell. People without any blocks are left out of the site completely (`tools/build.py` skips them); their rows stay in the database.
 - A person with several routines has exactly one marked `is_typical`. The hour comparison uses that one.
 - Use 0 in `facts` only when the book says no, or describes something that rules the habit out. For example, someone who cooked and cleaned does not have others running the household.
 - No row in `facts` means not known, with one exception. If `timetable_shows` is 1 for the fact type, such as naps or walks, and the person has a timetable without it, the site counts it as no. `tools/build.py` works this out and lists it as `assumed`. It leaves out early and late rising and bedtimes that are only estimated, and anything that the timetable contradicts.

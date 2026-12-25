@@ -2,7 +2,7 @@
 
 For an AI (or a person) asked to fill gaps in the habits database. Read all of it before the first search. It sums up the rules of the first round of research (December 2026) and what that round learned about sources.
 
-The site compares the daily habits of the 161 people in Mason Currey's *Daily Rituals*. For each person and each of 37 habits the answer is yes, no or not known. The job is to turn "not known" into a **sourced** yes or no. A correct "not known" is better than a guess: never fill a gap because it seems likely.
+The site compares the daily habits of the people in Mason Currey's *Daily Rituals* who have a timetable (people without one are kept in the database but not shown). For each person and each of 37 habits the answer is yes, no or not known. The job is to turn "not known" into a **sourced** yes or no. A correct "not known" is better than a guess: never fill a gap because it seems likely.
 
 ## Working in the repository
 
