@@ -584,6 +584,14 @@ window.RITUALS = {
    "title": "Doppiozero, Marco Belpoliti, Umberto Eco: How I Wrote my Books (2015)",
    "url": "https://en.doppiozero.com/materiali/interviste/umberto-eco-how-I-wrote-my-books"
   },
+  "einstein-frank": {
+   "title": "Philipp Frank, Einstein: la sua vita ed il suo tempo (1949)",
+   "url": "https://archive.org/details/frank-einstein-la-sua-vita-ed-il-suo-tempo-1949"
+  },
+  "einstein-moszkowski": {
+   "title": "Alexander Moszkowski, Einstein the Searcher",
+   "url": "https://archive.org/details/einsteinsearch00moszrich"
+  },
   "eliot-lrb-collini": {
    "title": "London Review of Books, Stefan Collini, Capital Brandy: Eliot on the Run",
    "url": "https://www.lrb.co.uk/the-paper/v48/n05/stefan-collini/capital-brandy"
@@ -760,6 +768,14 @@ window.RITUALS = {
    "title": "Thomas De Quincey, The Last Days of Immanuel Kant",
    "url": "https://www.gutenberg.org/ebooks/6147"
   },
+  "king-freshair": {
+   "title": "NPR Fresh Air, Stephen King: The Craft of Writing Horror Stories",
+   "url": "https://www.hawaiipublicradio.org/2010-07-02/stephen-king-the-craft-of-writing-horror-stories"
+  },
+  "king-rollingstone": {
+   "title": "Rolling Stone, Andy Greene, Stephen King: The Rolling Stone Interview",
+   "url": "https://www.rollingstone.com/culture/culture-news/stephen-king-the-rolling-stone-interview-191529/"
+  },
   "kosinski-encyclopedia": {
    "title": "Encyclopedia.com, Kosinski, Jerzy 1933–1991 (Contemporary Authors)",
    "url": "https://www.encyclopedia.com/arts/culture-magazines/kosinski-jerzy-1933-1991"
@@ -791,6 +807,10 @@ window.RITUALS = {
   "lynch-open-culture": {
    "title": "Open Culture, David Lynch Explains How Simple Daily Habits Enhance His Creativity",
    "url": "https://www.openculture.com/2020/11/david-lynch-explains-how-simple-daily-habits-enhance-his-creativity.html"
+  },
+  "marx-lafargue": {
+   "title": "Paul Lafargue, Reminiscences of Marx",
+   "url": "https://www.marxists.org/archive/lafargue/1890/xx/marx.htm"
   },
   "maugham-bu": {
    "title": "Howard Gotlieb Archival Research Center, Inventory of the Rothschild-Maugham Collection",
@@ -931,6 +951,14 @@ window.RITUALS = {
   "oates-newstatesman-2026": {
    "title": "New Statesman, George Monaghan, Joyce Carol Oates contradicts herself (2026)",
    "url": "https://www.newstatesman.com/the-weekend-interview/2026/10/joyce-carol-oates-contradicts-herself"
+  },
+  "orwell-cigarettes": {
+   "title": "George Orwell, Books v. Cigarettes (Fifty Orwell Essays)",
+   "url": "http://gutenberg.net.au/ebooks03/0300011h.html"
+  },
+  "orwell-tea": {
+   "title": "George Orwell, A Nice Cup of Tea",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/a-nice-cup-of-tea/"
   },
   "prose-how-i-write": {
    "title": "How I Write, Francine Prose",
@@ -7372,6 +7400,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "bad_sleep": {
+     "value": 0,
+     "detail": "Put problems aside when bedtime came, he said",
+     "source": "einstein-moszkowski"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
@@ -7392,6 +7425,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Lunch, a nap and tea"
     },
+    "music": {
+     "value": 1,
+     "detail": "Violin with visitors who could accompany him",
+     "source": "einstein-frank"
+    },
     "nap": {
      "value": 1,
      "detail": "After lunch"
@@ -7407,6 +7445,11 @@ window.RITUALS = {
     "tea": {
      "value": 1,
      "detail": "After his nap"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Rarely seen without his pipe",
+     "source": "einstein-frank"
     },
     "walk": {
      "value": 1,
@@ -7579,7 +7622,6 @@ window.RITUALS = {
    "assumed": [
     "night_worker",
     "reading",
-    "music",
     "screen",
     "goes_out",
     "exercise",
@@ -13190,6 +13232,21 @@ window.RITUALS = {
      "detail": "Sober since; drank heavily in the 1980s",
      "source": "writers-write-addictions"
     },
+    "away": {
+     "value": 1,
+     "detail": "Goes out to a small office after his walk",
+     "source": "king-rollingstone"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Made the children’s breakfast in the 1980s",
+     "source": "king-rollingstone"
+    },
+    "coffee": {
+     "value": 0,
+     "detail": "Family drinks it, he does not",
+     "source": "king-rollingstone"
+    },
     "drugs": {
      "value": 0,
      "detail": "Sober since; many drugs in the 1980s",
@@ -13211,6 +13268,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "One stretch in the morning"
     },
+    "music": {
+     "value": 1,
+     "detail": "Plays the guitar in breaks between drafts",
+     "source": "king-rollingstone"
+    },
     "nap": {
      "value": 1,
      "detail": "In the afternoon"
@@ -13230,6 +13292,21 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "One stretch in the morning"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Prefers it to coffee",
+     "source": "king-rollingstone"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Two packs a day before giving it up",
+     "source": "king-freshair"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "About 5.6 km after breakfast",
+     "source": "king-rollingstone"
     }
    },
    "routines": [
@@ -13308,12 +13385,9 @@ window.RITUALS = {
    "assumed": [
     "day_job",
     "newspaper",
-    "music",
     "goes_out",
-    "walk",
     "exercise",
     "bath",
-    "chores",
     "friends"
    ]
   },
@@ -14571,17 +14645,77 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "coffee": {
+     "value": 1,
+     "detail": "Black coffee after getting up",
+     "source": "marx-lafargue"
+    },
     "day_job": {
      "value": 0,
      "detail": "Never had a regular one"
+    },
+    "early_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "marx-lafargue"
+    },
+    "early_riser": {
+     "value": 0,
+     "detail": "Up between 8:00 and 9:00",
+     "source": "marx-lafargue"
+    },
+    "every_day": {
+     "value": 0,
+     "detail": "Sundays belonged to his daughters",
+     "source": "marx-lafargue"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Country walks with the family on Sundays",
+     "source": "marx-lafargue"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Sunday evenings with friends",
+     "source": "marx-lafargue"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Helene Demuth kept the house going",
+     "source": "marx-lafargue"
+    },
+    "late_bed": {
+     "value": 1,
+     "detail": "Worked in his study until 2:00 or 3:00",
+     "source": "marx-lafargue"
+    },
+    "nap": {
+     "value": 1,
+     "detail": "An hour or two on the study sofa by day",
+     "source": "marx-lafargue"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "Went through his papers before starting work",
+     "source": "marx-lafargue"
     },
     "night_worker": {
      "value": 1,
      "detail": "Long hours of work at home"
     },
+    "reading": {
+     "value": 1,
+     "detail": "Novels on the sofa, two or three at once",
+     "source": "marx-lafargue"
+    },
     "tobacco": {
      "value": 1,
      "detail": "Smoked constantly while working"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Evenings on Hampstead Heath, weather permitting",
+     "source": "marx-lafargue"
     }
    },
    "routines": [
@@ -14651,19 +14785,13 @@ window.RITUALS = {
    "assumed": [
     "long_break",
     "social_break",
-    "nap",
-    "reading",
-    "newspaper",
     "letters",
     "music",
     "screen",
     "goes_out",
-    "walk",
     "exercise",
     "bath",
-    "chores",
-    "family",
-    "friends"
+    "chores"
    ]
   },
   {
@@ -17374,6 +17502,16 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "One stretch between two shifts"
+    },
+    "tea": {
+     "value": 1,
+     "detail": "Strong Indian tea, made by his own eleven rules",
+     "source": "orwell-tea"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "About 170 g a week by his own count, 1946",
+     "source": "orwell-cigarettes"
     },
     "walk": {
      "value": 1,
