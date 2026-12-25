@@ -648,6 +648,10 @@ window.RITUALS = {
    "title": "Slate, Arthur Danto, Little Boxes",
    "url": "https://www.slate.com/articles/arts/books/1997/03/little_boxes.html"
   },
+  "darwin-dcp-working-home": {
+   "title": "Darwin Correspondence Project, Darwin and working from home",
+   "url": "https://www.darwinproject.ac.uk/commentary/curious/darwin-and-working-home"
+  },
   "darwin-life-letters-1": {
    "title": "Francis Darwin, Life and Letters of Charles Darwin, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/2087"
@@ -675,6 +679,10 @@ window.RITUALS = {
   "dickens-forster": {
    "title": "John Forster, The Life of Charles Dickens",
    "url": "https://www.gutenberg.org/ebooks/25851"
+  },
+  "dickens-museum-b81": {
+   "title": "Charles Dickens Museum, Letter from Georgina Hogarth to Mr Armatage, 1870 (B81)",
+   "url": "https://www.collections.dickensmuseum.com/object-b81"
   },
   "dickey-mirabile": {
    "title": "Mirabile Dictu, A Sense of Flight: An Interview with James Dickey",
@@ -1460,6 +1468,10 @@ window.RITUALS = {
    "title": "Time, Genius in a Wimple",
    "url": "https://content.time.com/time/magazine/article/0,9171,891188,00.html"
   },
+  "skinner-kohn-boston": {
+   "title": "Alfie Kohn, B. F. Skinner: Reinforced by Life (Boston Magazine, 1984)",
+   "url": "https://www.alfiekohn.org/?p=478"
+  },
   "stafford-begley": {
    "title": "London Review of Books, Adam Begley, Sad Stories",
    "url": "https://www.lrb.co.uk/v11/n01/adam-begley/sad-stories"
@@ -1531,6 +1543,10 @@ window.RITUALS = {
   "tolstoy-chertkov": {
    "title": "V. G. Chertkov, The Last Days of Tolstoy",
    "url": "https://www.gutenberg.org/ebooks/40260"
+  },
+  "tolstoy-ilya-snob": {
+   "title": "Сноб, Илья Львович Толстой, «Мои воспоминания»: глава из книги",
+   "url": "https://snob.ru/literature/makhaon-blinchik-i-travnik-ilia-lvovich-tolstoi-moi-vospominaniia/"
   },
   "tolstoy-journal": {
    "title": "The Journal of Leo Tolstoi, 1895–1899",
@@ -6865,6 +6881,11 @@ window.RITUALS = {
      "detail": "A butler and other servants",
      "source": "darwin-life-letters-1"
     },
+    "late_riser": {
+     "value": 0,
+     "detail": "Breakfast alone at 7:45",
+     "source": "darwin-dcp-working-home"
+    },
     "letters": {
      "value": 1,
      "detail": null
@@ -7501,6 +7522,11 @@ window.RITUALS = {
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "Sister-in-law Georgina Hogarth, with servants",
+     "source": "dickens-museum-b81"
     },
     "late_bed": {
      "value": 1,
@@ -22045,6 +22071,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "quiet": {
+     "value": 1,
+     "detail": "Up at 4:40 to write before the telephone rang",
+     "source": "skinner-kohn-boston"
+    },
     "reading": {
      "value": 1,
      "detail": null
@@ -23960,6 +23991,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Worked behind locked doors all day and became sociable only at dinner.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "A small herbal vodka before dinner, 1870s",
+     "source": "tolstoy-ilya-snob"
+    },
     "alone": {
      "value": 1,
      "detail": "With the doors on both sides locked"
@@ -23971,6 +24007,11 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "In the hall each morning, then tea to the study",
+     "source": "tolstoy-ilya-snob"
     },
     "early_bed": {
      "value": 0,
