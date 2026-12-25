@@ -9,12 +9,12 @@ const inTimetable = new Set(D.factTypes.filter(f => f.timetableShows).map(f => f
 const answer = (p, id) => p.facts[id]?.value ?? (p.assumed.includes(id) ? 0 : undefined);
 
 /* Everything that can be selected. Every selected habit gets a colour and its own strip in each square.
-   A person has only one field and one century, so several of those mean any of them.
+   Several fields or centuries mean any of them; a person can have more than one field.
    These two decide who is shown at all; habits only colour the squares. */
 const options = D.factTypes.map(f => ({ id: f.id, label: f.label, negative: f.negative, group: f.group, hint: f.definition, has: p => answer(p, f.id) === 1 }));
-const single = (group, prefix, get, name) => [...new Set(D.people.map(get))].sort((a, b) => a > b ? 1 : -1)
-  .forEach(v => options.push({ id: prefix + String(v).toLowerCase().replace(/[^a-z0-9]+/g, '-'), label: name(v), group, single: true, has: p => get(p) === v }));
-single('Field', 'field-', p => p.field, v => v);
+const single = (group, prefix, get, name) => [...new Set(D.people.flatMap(get))].sort((a, b) => a > b ? 1 : -1)
+  .forEach(v => options.push({ id: prefix + String(v).toLowerCase().replace(/[^a-z0-9]+/g, '-'), label: name(v), group, single: true, has: p => [get(p)].flat().includes(v) }));
+single('Field', 'field-', p => p.fields, v => v);
 single('Born in the', 'born-', century, v => `${v}th century`);
 options.unshift(...options.splice(D.factTypes.length));  // first, because these decide who is shown
 const byId = new Map(options.map(o => [o.id, o]));

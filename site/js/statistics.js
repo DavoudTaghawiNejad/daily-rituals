@@ -29,9 +29,9 @@ const minutes = new Map(D.people.map(p => {
 
 /* What can be chosen: fields and centuries (any of them), and habits, each yes or "not". */
 const options = [];
-const single = (group, prefix, get, name) => [...new Set(D.people.map(get))].sort((a, b) => a > b ? 1 : -1)
-  .forEach(v => options.push({ id: prefix + String(v).toLowerCase().replace(/[^a-z0-9]+/g, '-'), label: name(v), group, single: true, has: p => get(p) === v }));
-single('Field', 'field-', p => p.field, v => v);
+const single = (group, prefix, get, name) => [...new Set(D.people.flatMap(get))].sort((a, b) => a > b ? 1 : -1)
+  .forEach(v => options.push({ id: prefix + String(v).toLowerCase().replace(/[^a-z0-9]+/g, '-'), label: name(v), group, single: true, has: p => [get(p)].flat().includes(v) }));
+single('Field', 'field-', p => p.fields, v => v);
 single('Born in the', 'born-', century, v => `${v}th century`);
 for (const f of D.factTypes) options.push({ id: f.id, label: f.label, negative: f.negative, group: f.group, hint: f.definition });
 const byOpt = new Map(options.map(o => [o.id, o]));

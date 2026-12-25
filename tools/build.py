@@ -125,6 +125,9 @@ def main():
     people = []
     for p in sorted(rows(db, "SELECT * FROM people"), key=by_last_name):
         name = p["name"]
+        p["fields"] = [f["field"] for f in rows(db, "SELECT field FROM person_fields WHERE person_id=? ORDER BY position, field", p["id"])]
+        if not p["fields"]:
+            errors.append(f"{name}: has no field")
         p["facts"] = {f["fact_type"]: {"value": f["value"], "detail": f["detail"],
                                        **({"source": f["source_id"]} if f["source_id"] else {})}
                       for f in rows(db, "SELECT * FROM facts WHERE person_id=? ORDER BY fact_type", p["id"])}

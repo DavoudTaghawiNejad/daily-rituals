@@ -2,8 +2,14 @@
 -- A block that runs past midnight ends above 1440 (02:00 the next day = 1560).
 CREATE TABLE people(
   id TEXT PRIMARY KEY, name TEXT NOT NULL, sort_name TEXT NOT NULL,
-  born INTEGER, died INTEGER, profession TEXT NOT NULL, field TEXT NOT NULL,
+  born INTEGER, died INTEGER, profession TEXT NOT NULL,
   summary TEXT NOT NULL);
+-- One row per field a person belongs to; position 0 is the main one.
+CREATE TABLE person_fields(
+  person_id TEXT NOT NULL REFERENCES people(id),
+  field TEXT NOT NULL,
+  position INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY(person_id,field));
 CREATE TABLE activities(
   id TEXT PRIMARY KEY, label TEXT NOT NULL, position INTEGER NOT NULL,
   counts_as TEXT CHECK(counts_as IN('work','rest','sleep')));

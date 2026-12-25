@@ -1113,8 +1113,10 @@ window.RITUALS = {
    "born": 1947,
    "died": null,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Works in the studio from nine until four or five, on endless cups of green tea.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -1299,8 +1301,10 @@ window.RITUALS = {
    "born": 1922,
    "died": 1995,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Dreaded the typewriter every morning and relied on the bar opening at six.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -1640,8 +1644,10 @@ window.RITUALS = {
    "born": 1928,
    "died": 2014,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Wrote in a bare hotel room from seven until two, with a Bible, playing cards and sherry.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -1836,8 +1842,10 @@ window.RITUALS = {
    "born": 1907,
    "died": 1973,
    "profession": "Poet",
-   "field": "Writing",
    "summary": "Ran his day by the clock, from an early start at the desk to cocktails at 6:30 sharp.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -2047,8 +2055,10 @@ window.RITUALS = {
    "born": 1775,
    "died": 1817,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote in the family sitting room, hiding her pages whenever a visitor came.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -2208,8 +2218,10 @@ window.RITUALS = {
    "born": 1909,
    "died": 1992,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Painted from first light until noon, then spent the rest of the day and night eating, drinking and seeing friends.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -2403,8 +2415,10 @@ window.RITUALS = {
    "born": 1957,
    "died": null,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Squeezes two mornings out of a day by writing at four and then going back to sleep.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "break_60": {
      "value": 1,
@@ -2595,8 +2609,10 @@ window.RITUALS = {
    "born": 1904,
    "died": 1983,
    "profession": "Choreographer",
-   "field": "Film and stage",
    "summary": "Did most of his thinking while ironing his own shirts early in the morning.",
+   "fields": [
+    "Film and stage"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -2781,8 +2797,10 @@ window.RITUALS = {
    "born": 1908,
    "died": 2001,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Began with a prayer, then sat smoking before the canvas, sometimes without a single stroke.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -2961,8 +2979,10 @@ window.RITUALS = {
    "born": 1799,
    "died": 1850,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Got up at one in the morning and wrote for over thirteen hours on black coffee.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -3147,8 +3167,10 @@ window.RITUALS = {
    "born": 1931,
    "died": 1989,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Typed on the porch all morning and called out to his wife whenever he needed a spelling.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -3289,8 +3311,10 @@ window.RITUALS = {
    "born": 1856,
    "died": 1919,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Gave the whole morning to his flowers and wrote after lunch, if they let him.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "coffee": {
      "value": 1,
@@ -3422,8 +3446,11 @@ window.RITUALS = {
    "born": 1908,
    "died": 1986,
    "profession": "Writer and philosopher",
-   "field": "Writing",
    "summary": "Worked in the morning and again from late afternoon, with friends and lunch in between.",
+   "fields": [
+    "Writing",
+    "Philosophy"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -3578,8 +3605,10 @@ window.RITUALS = {
    "born": 1770,
    "died": 1827,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Composed from dawn to mid-afternoon, then walked with a pencil and music paper in his pocket.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -3822,8 +3851,10 @@ window.RITUALS = {
    "born": 1847,
    "died": 1922,
    "profession": "Inventor",
-   "field": "Science",
    "summary": "Worked around the clock until his wife insisted on breakfast and a free evening.",
+   "fields": [
+    "Science"
+   ],
    "facts": {
     "alone": {
      "value": 0,
@@ -3996,8 +4027,10 @@ window.RITUALS = {
    "born": 1915,
    "died": 2005,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Dictated in his dressing gown amid phone calls and visitors, and did headstands to concentrate.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -4169,9 +4202,12 @@ window.RITUALS = {
    "sort_name": "Bergman",
    "born": 1918,
    "died": 2007,
-   "profession": "Film director",
-   "field": "Film and stage",
+   "profession": "Film director and writer",
    "summary": "Kept the same writing schedule on his island for decades, down to an identical lunch.",
+   "fields": [
+    "Film and stage",
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -4371,8 +4407,10 @@ window.RITUALS = {
    "born": 1740,
    "died": 1795,
    "profession": "Diarist and biographer",
-   "field": "Writing",
    "summary": "Lay in bed until the maid had lit the fire, then read for an hour over breakfast.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -4548,8 +4586,10 @@ window.RITUALS = {
    "born": 1913,
    "died": 1976,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Composed to an exact timetable, planning the next session on his afternoon walk.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -4732,8 +4772,10 @@ window.RITUALS = {
    "born": 1912,
    "died": 1982,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Put on his only suit, took the lift to the basement and wrote there in his underwear.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -4886,8 +4928,10 @@ window.RITUALS = {
    "born": 1810,
    "died": 1849,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Composed all day at George Sand’s country house, then spent the evening with the household.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -5047,8 +5091,10 @@ window.RITUALS = {
    "born": 1940,
    "died": 2021,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Worked three hours, had lunch and worked three more; after that he made mistakes.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alone": {
      "value": 0,
@@ -5183,8 +5229,10 @@ window.RITUALS = {
    "born": 1903,
    "died": 1972,
    "profession": "Artist",
-   "field": "Visual art",
    "summary": "Built his boxes at the kitchen table at night, after a job he disliked.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -5324,8 +5372,10 @@ window.RITUALS = {
    "born": 1809,
    "died": 1882,
    "profession": "Naturalist",
-   "field": "Science",
    "summary": "Worked in a few short bursts, separated by walks, letters, naps and novels read aloud.",
+   "fields": [
+    "Science"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -5637,8 +5687,10 @@ window.RITUALS = {
    "born": 1904,
    "died": 1997,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Got up late, drank strong coffee and painted deep into the night.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -5792,9 +5844,12 @@ window.RITUALS = {
    "sort_name": "Descartes",
    "born": 1596,
    "died": 1650,
-   "profession": "Philosopher",
-   "field": "Philosophy",
+   "profession": "Philosopher and mathematician",
    "summary": "Slept ten hours, then thought and wrote in bed until eleven; that was his work for the day.",
+   "fields": [
+    "Philosophy",
+    "Science"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -5975,8 +6030,10 @@ window.RITUALS = {
    "born": 1812,
    "died": 1870,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Kept office hours in total silence, then walked for three hours.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -6204,8 +6261,11 @@ window.RITUALS = {
    "born": 1932,
    "died": 2016,
    "profession": "Novelist and philosopher",
-   "field": "Writing",
    "summary": "Claimed to have no routine, except at his country house, where he had one.",
+   "fields": [
+    "Writing",
+    "Philosophy"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -6376,8 +6436,10 @@ window.RITUALS = {
    "born": 1703,
    "died": 1758,
    "profession": "Theologian",
-   "field": "Philosophy",
    "summary": "Spent thirteen hours a day in his study and pinned ideas to his clothes when out riding.",
+   "fields": [
+    "Philosophy"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -6533,8 +6595,10 @@ window.RITUALS = {
    "born": 1879,
    "died": 1955,
    "profession": "Physicist",
-   "field": "Science",
    "summary": "Kept a simple routine in Princeton: mornings at the office, afternoons and evenings working at home.",
+   "fields": [
+    "Science"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -6782,9 +6846,12 @@ window.RITUALS = {
    "sort_name": "Eliot",
    "born": 1888,
    "died": 1965,
-   "profession": "Poet",
-   "field": "Writing",
+   "profession": "Poet, playwright and critic",
    "summary": "Worked in a bank by day and was glad to have the evenings left for poetry.",
+   "fields": [
+    "Writing",
+    "Film and stage"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -6970,8 +7037,10 @@ window.RITUALS = {
    "born": 1904,
    "died": 1979,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote through the night on amphetamines, until a new partner helped him into a regular day.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "away": {
      "value": 0,
@@ -7170,8 +7239,10 @@ window.RITUALS = {
    "born": 1897,
    "died": 1962,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote all morning and took the doorknob with him so nobody could come in.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -7424,8 +7495,10 @@ window.RITUALS = {
    "born": 1896,
    "died": 1940,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Meant to write from five in the afternoon until half past three, but often went out instead.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -7593,8 +7666,10 @@ window.RITUALS = {
    "born": 1821,
    "died": 1880,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote Madame Bovary at night, when the house was finally quiet.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -7816,8 +7891,10 @@ window.RITUALS = {
    "born": 1706,
    "died": 1790,
    "profession": "Statesman, printer and scientist",
-   "field": "Science",
    "summary": "Drew up an ideal timetable for the day, and admitted that he often failed to keep it.",
+   "fields": [
+    "Science"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -7999,8 +8076,10 @@ window.RITUALS = {
    "born": 1856,
    "died": 1939,
    "profession": "Founder of psychoanalysis",
-   "field": "Science",
    "summary": "Saw patients from morning until nine at night and wrote until one.",
+   "fields": [
+    "Science"
+   ],
    "facts": {
     "alcohol": {
      "value": 0,
@@ -8227,8 +8306,11 @@ window.RITUALS = {
    "born": 1924,
    "died": 2017,
    "profession": "Novelist and philosopher",
-   "field": "Writing",
    "summary": "Photographed decaying corners of the city before sitting down to write, preferably angry.",
+   "fields": [
+    "Writing",
+    "Philosophy"
+   ],
    "facts": {
     "bed": {
      "value": 0,
@@ -8379,8 +8461,10 @@ window.RITUALS = {
    "born": 1898,
    "died": 1937,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Composed in pyjamas from late morning until past midnight.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -8573,8 +8657,10 @@ window.RITUALS = {
    "born": 1932,
    "died": 1982,
    "profession": "Pianist",
-   "field": "Music",
    "summary": "Slept until late afternoon, phoned friends for hours at night and ate once a day before dawn.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "away": {
      "value": 0,
@@ -8819,8 +8905,10 @@ window.RITUALS = {
    "born": 1927,
    "died": 2015,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Needed daylight to write and never worked at night.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 0,
@@ -8963,8 +9051,10 @@ window.RITUALS = {
    "born": 1905,
    "died": 1973,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Spent his days in the family firm, mostly over gin, and wrote at night in an armchair.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -9114,8 +9204,10 @@ window.RITUALS = {
    "born": 1804,
    "died": 1864,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Shut himself in his study until early afternoon, and wrote only in autumn and winter.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -9318,8 +9410,10 @@ window.RITUALS = {
    "born": 1899,
    "died": 1961,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote standing up from first light, and stopped while he still knew what came next.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -9451,8 +9545,10 @@ window.RITUALS = {
    "born": 1903,
    "died": 2003,
    "profession": "Caricaturist",
-   "field": "Visual art",
    "summary": "Still worked full days in his nineties and went to the theatre most nights.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "away": {
      "value": 0,
@@ -9612,8 +9708,10 @@ window.RITUALS = {
    "born": 1588,
    "died": 1679,
    "profession": "Philosopher",
-   "field": "Philosophy",
    "summary": "Thought while walking, wrote it down before dinner at eleven and sang in bed for his lungs.",
+   "fields": [
+    "Philosophy"
+   ],
    "facts": {
     "alcohol": {
      "value": 0,
@@ -9800,9 +9898,12 @@ window.RITUALS = {
    "sort_name": "Hugo",
    "born": 1802,
    "died": 1885,
-   "profession": "Novelist and poet",
-   "field": "Writing",
+   "profession": "Novelist, poet and playwright",
    "summary": "Wrote standing in a glass room on the roof, then washed in icy water in full view of the street.",
+   "fields": [
+    "Writing",
+    "Film and stage"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -10023,8 +10124,10 @@ window.RITUALS = {
    "born": 1843,
    "died": 1916,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Dictated his novels to a secretary all morning and made notes for the next day in the evening.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 0,
@@ -10209,8 +10312,10 @@ window.RITUALS = {
    "born": 1709,
    "died": 1784,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Talked with visitors all morning, went out at four and seldom came home before two.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 0,
@@ -10368,8 +10473,10 @@ window.RITUALS = {
    "born": 1882,
    "died": 1941,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Stayed in bed until eleven, gave lessons all afternoon and preferred cafés to early nights.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -10534,8 +10641,10 @@ window.RITUALS = {
    "born": 1875,
    "died": 1961,
    "profession": "Psychiatrist",
-   "field": "Science",
    "summary": "Retreated to a tower without electricity, where he wrote for two hours a day.",
+   "fields": [
+    "Science"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -10719,8 +10828,10 @@ window.RITUALS = {
    "born": 1883,
    "died": 1924,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Fitted his writing into the night, after the insurance office, a long lie-down and family dinner.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 0,
@@ -10939,8 +11050,10 @@ window.RITUALS = {
    "born": 1901,
    "died": 1974,
    "profession": "Architect",
-   "field": "Architecture",
    "summary": "Taught by day and began a second working day in his office at half past ten at night.",
+   "fields": [
+    "Architecture"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -11078,9 +11191,12 @@ window.RITUALS = {
    "sort_name": "Kalman",
    "born": 1949,
    "died": null,
-   "profession": "Illustrator",
-   "field": "Visual art",
+   "profession": "Illustrator and author",
    "summary": "Reads the obituaries, walks with a friend and irons to get in the mood for work.",
+   "fields": [
+    "Visual art",
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -11289,8 +11405,10 @@ window.RITUALS = {
    "born": 1724,
    "died": 1804,
    "profession": "Philosopher",
-   "field": "Philosophy",
    "summary": "Kept the same day without exception after forty, including one pipe and one famous walk.",
+   "fields": [
+    "Philosophy"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -11517,8 +11635,10 @@ window.RITUALS = {
    "born": 1813,
    "died": 1855,
    "profession": "Philosopher",
-   "field": "Philosophy",
    "summary": "Wrote in the morning, walked through Copenhagen at noon and wrote again into the evening.",
+   "fields": [
+    "Philosophy"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -11663,8 +11783,10 @@ window.RITUALS = {
    "born": 1947,
    "died": null,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Writes two thousand words every day of the year, including his birthday.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 0,
@@ -11842,9 +11964,12 @@ window.RITUALS = {
    "sort_name": "Le Corbusier",
    "born": 1887,
    "died": 1965,
-   "profession": "Architect",
-   "field": "Architecture",
+   "profession": "Architect and painter",
    "summary": "Painted all morning and kept surprisingly short office hours in the afternoon.",
+   "fields": [
+    "Architecture",
+    "Visual art"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -12024,8 +12149,10 @@ window.RITUALS = {
    "born": 1811,
    "died": 1886,
    "profession": "Composer and pianist",
-   "field": "Music",
    "summary": "Got up at four whatever the night had been like, and drank steadily through the day.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -12228,8 +12355,10 @@ window.RITUALS = {
    "born": 1860,
    "died": 1911,
    "profession": "Composer and conductor",
-   "field": "Music",
    "summary": "Spent his summers composing in a hut in the woods, where nobody was allowed to disturb him.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -12416,8 +12545,10 @@ window.RITUALS = {
    "born": 1914,
    "died": 1986,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Was obsessively punctual and wrote around his teaching jobs all his life.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -12700,8 +12831,10 @@ window.RITUALS = {
    "born": 1875,
    "died": 1955,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Shut his study door from nine to noon, and the whole house had to be silent.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -12947,8 +13080,10 @@ window.RITUALS = {
    "born": 1818,
    "died": 1883,
    "profession": "Philosopher and economist",
-   "field": "Philosophy",
    "summary": "Read in the British Museum from nine to seven and worked on through the night.",
+   "fields": [
+    "Philosophy"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -13116,8 +13251,10 @@ window.RITUALS = {
    "born": 1869,
    "died": 1954,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Painted morning and afternoon, every day of the week, including Sundays.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alone": {
      "value": 0,
@@ -13290,9 +13427,12 @@ window.RITUALS = {
    "sort_name": "Maugham",
    "born": 1874,
    "died": 1965,
-   "profession": "Writer",
-   "field": "Writing",
+   "profession": "Novelist and playwright",
    "summary": "Wrote every morning facing a blank wall, starting in his head while still in the bath.",
+   "fields": [
+    "Writing",
+    "Film and stage"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -13457,8 +13597,10 @@ window.RITUALS = {
    "born": 1819,
    "died": 1891,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Fed the horse and the cow, wrote until someone knocked at half past two, then fed them again.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -13642,8 +13784,10 @@ window.RITUALS = {
    "born": 1880,
    "died": 1956,
    "profession": "Journalist",
-   "field": "Writing",
    "summary": "Worked twelve to fourteen hours a day and thought himself lazy.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -13822,8 +13966,10 @@ window.RITUALS = {
    "born": 1608,
    "died": 1674,
    "profession": "Poet",
-   "field": "Writing",
    "summary": "Blind, composed verses in his head from before dawn and waited for someone to write them down.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 0,
@@ -14024,8 +14170,10 @@ window.RITUALS = {
    "born": 1893,
    "died": 1983,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Kept a rigid routine with boxing or running, partly to keep depression away.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -14227,8 +14375,10 @@ window.RITUALS = {
    "born": 1931,
    "died": 2019,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Got up around five to make coffee and be there before the light came.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "chores": {
      "value": 1,
@@ -14354,8 +14504,10 @@ window.RITUALS = {
    "born": 1756,
    "died": 1791,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Squeezed composing into the edges of days full of lessons, concerts and visits in Vienna.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -14652,8 +14804,10 @@ window.RITUALS = {
    "born": 1949,
    "died": null,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Starts at four in the morning, moves in the afternoon and is in bed by nine.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -14824,9 +14978,12 @@ window.RITUALS = {
    "sort_name": "Nabokov",
    "born": 1899,
    "died": 1977,
-   "profession": "Novelist",
-   "field": "Writing",
+   "profession": "Novelist and butterfly scientist",
    "summary": "Began the day at a lectern, moved to an armchair and ended up on the couch.",
+   "fields": [
+    "Writing",
+    "Science"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -15081,8 +15238,10 @@ window.RITUALS = {
    "born": 1938,
    "died": null,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Writes most of the day and calls herself no faster than anyone else, only longer at the desk.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "away": {
      "value": 0,
@@ -15251,8 +15410,10 @@ window.RITUALS = {
    "born": 1925,
    "died": 1964,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Wrote for exactly three hours between morning mass and noon, the most her illness allowed.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -15464,8 +15625,10 @@ window.RITUALS = {
    "born": 1887,
    "died": 1986,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Loved the hours when nobody else was about, and collected rattles from the snakes she killed.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -15648,8 +15811,10 @@ window.RITUALS = {
    "born": 1903,
    "died": 1950,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Found the ideal job in a bookshop, which left him free from ten until two.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "chores": {
      "value": 1,
@@ -15792,8 +15957,10 @@ window.RITUALS = {
    "born": 1881,
    "died": 1973,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Shut himself in the studio from two in the afternoon and was silent at dinner.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alcohol": {
      "value": 0,
@@ -15949,8 +16116,10 @@ window.RITUALS = {
    "born": 1932,
    "died": 1963,
    "profession": "Poet",
-   "field": "Writing",
    "summary": "Wrote most of Ariel between five in the morning and the moment her children woke.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -16086,8 +16255,10 @@ window.RITUALS = {
    "born": 1912,
    "died": 1956,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Slept until one, had coffee and cigarettes for breakfast and painted in a barn until the evening.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -16270,8 +16441,10 @@ window.RITUALS = {
    "born": 1900,
    "died": 1997,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Did the crossword and burnt his toast before climbing four floors to his desk.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -16488,8 +16661,10 @@ window.RITUALS = {
    "born": 1871,
    "died": 1922,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Slept through the day and wrote through the night, lying almost flat in a cork-lined room.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -16688,8 +16863,10 @@ window.RITUALS = {
    "born": 1936,
    "died": null,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Not a morning person: nearly all his music was written between noon and midnight.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "away": {
      "value": 0,
@@ -16854,8 +17031,10 @@ window.RITUALS = {
    "born": 1932,
    "died": null,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Goes to the studio every day but does not paint until he can no longer stand not to.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -17015,8 +17194,10 @@ window.RITUALS = {
    "born": 1933,
    "died": 2018,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Lived alone in the country so that nothing kept him from going back to his desk.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -17185,8 +17366,11 @@ window.RITUALS = {
    "born": 1933,
    "died": 2015,
    "profession": "Neurologist and writer",
-   "field": "Science",
    "summary": "Swam every morning, or the day would be lost to laziness.",
+   "fields": [
+    "Science",
+    "Writing"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -17409,9 +17593,13 @@ window.RITUALS = {
    "sort_name": "Sartre",
    "born": 1905,
    "died": 1980,
-   "profession": "Philosopher",
-   "field": "Philosophy",
+   "profession": "Philosopher, novelist and playwright",
    "summary": "Worked three hours in the morning and three in the evening, on a heavy mix of stimulants.",
+   "fields": [
+    "Philosophy",
+    "Writing",
+    "Film and stage"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -17576,8 +17764,11 @@ window.RITUALS = {
    "born": 1759,
    "died": 1805,
    "profession": "Poet and playwright",
-   "field": "Writing",
    "summary": "Wrote through the night, kept awake by coffee, wine and the smell of rotting apples.",
+   "fields": [
+    "Writing",
+    "Film and stage"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -17728,8 +17919,10 @@ window.RITUALS = {
    "born": 1797,
    "died": 1828,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Composed from six until one and never in the afternoon.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -17925,8 +18118,10 @@ window.RITUALS = {
    "born": 1922,
    "died": 2000,
    "profession": "Cartoonist",
-   "field": "Visual art",
    "summary": "Drew all 17,897 Peanuts strips himself, seven hours a day, five days a week.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -18096,8 +18291,10 @@ window.RITUALS = {
    "born": 1903,
    "died": 1989,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote whole novels in two or three weeks, three hours a day, always in the same clothes.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -18316,8 +18513,10 @@ window.RITUALS = {
    "born": 1904,
    "died": 1990,
    "profession": "Psychologist",
-   "field": "Science",
    "summary": "Started and stopped writing by a timer and plotted his output on a graph.",
+   "fields": [
+    "Science"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -18557,8 +18756,10 @@ window.RITUALS = {
    "born": 1915,
    "died": 1979,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Wrote from eleven to three alone in her farmhouse, on coffee and a chocolate bar.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -18716,8 +18917,10 @@ window.RITUALS = {
    "born": 1874,
    "died": 1946,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Wrote for half an hour a day and spent the rest of it getting ready to.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 0,
@@ -18930,8 +19133,10 @@ window.RITUALS = {
    "born": 1879,
    "died": 1955,
    "profession": "Poet",
-   "field": "Writing",
    "summary": "Composed poems on his walk to and from an insurance office and had his secretary type them.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -19095,8 +19300,11 @@ window.RITUALS = {
    "born": 1937,
    "died": 2025,
    "profession": "Playwright",
-   "field": "Writing",
    "summary": "Wrote out of fear of the deadline, usually from midday to midnight.",
+   "fields": [
+    "Writing",
+    "Film and stage"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -19219,8 +19427,10 @@ window.RITUALS = {
    "born": 1882,
    "died": 1971,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Composed from nine to one with the windows shut, and stood on his head when stuck.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -19367,8 +19577,10 @@ window.RITUALS = {
    "born": 1925,
    "died": 2006,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Slept until noon and needed an hour of music before he could face writing at four.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -19561,8 +19773,10 @@ window.RITUALS = {
    "born": 1840,
    "died": 1893,
    "profession": "Composer",
-   "field": "Music",
    "summary": "Was sure that a walk had to last exactly two hours and never dared come back early.",
+   "fields": [
+    "Music"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -19833,8 +20047,10 @@ window.RITUALS = {
    "born": 1856,
    "died": 1943,
    "profession": "Inventor",
-   "field": "Science",
    "summary": "Worked from noon to midnight behind closed blinds and dined alone with eighteen napkins.",
+   "fields": [
+    "Science"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -20052,8 +20268,10 @@ window.RITUALS = {
    "born": 1941,
    "died": null,
    "profession": "Choreographer",
-   "field": "Film and stage",
    "summary": "Says that her daily ritual is not the workout but getting into the taxi.",
+   "fields": [
+    "Film and stage"
+   ],
    "facts": {
     "alone": {
      "value": 0,
@@ -20239,8 +20457,10 @@ window.RITUALS = {
    "born": 1828,
    "died": 1910,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Worked behind locked doors all day and became sociable only at dinner.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -20450,8 +20670,10 @@ window.RITUALS = {
    "born": 1815,
    "died": 1882,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote for three hours before breakfast, by the clock, then went to work at the Post Office.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -20615,8 +20837,10 @@ window.RITUALS = {
    "born": 1835,
    "died": 1910,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Wrote all day in a hut on a farm, and the family blew a horn if they needed him.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -20790,8 +21014,10 @@ window.RITUALS = {
    "born": 1932,
    "died": 2009,
    "profession": "Writer",
-   "field": "Writing",
    "summary": "Wrote above a restaurant until the smell of food became too much.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -20951,8 +21177,10 @@ window.RITUALS = {
    "born": 1853,
    "died": 1890,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Painted from seven until six almost without stopping to eat.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -21090,9 +21318,13 @@ window.RITUALS = {
    "sort_name": "Voltaire",
    "born": 1694,
    "died": 1778,
-   "profession": "Writer and philosopher",
-   "field": "Philosophy",
+   "profession": "Writer, playwright and philosopher",
    "summary": "Dictated from bed all morning and often kept working deep into the night.",
+   "fields": [
+    "Philosophy",
+    "Writing",
+    "Film and stage"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -21271,9 +21503,12 @@ window.RITUALS = {
    "sort_name": "Warhol",
    "born": 1928,
    "died": 1987,
-   "profession": "Artist",
-   "field": "Visual art",
+   "profession": "Artist and film-maker",
    "summary": "Told his whole previous day to a friend by phone every morning, then went shopping.",
+   "fields": [
+    "Visual art",
+    "Film and stage"
+   ],
    "facts": {
     "alone": {
      "value": 0,
@@ -21470,8 +21705,10 @@ window.RITUALS = {
    "born": 1895,
    "died": 1972,
    "profession": "Critic",
-   "field": "Writing",
    "summary": "Could drink six martinis in a row and was back at work at nine.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -21613,8 +21850,10 @@ window.RITUALS = {
    "born": 1881,
    "died": 1975,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "At eighty-nine still did his exercises, walked the dogs and wrote about a thousand words a day.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -21865,8 +22104,10 @@ window.RITUALS = {
    "born": 1900,
    "died": 1938,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote standing up from midnight until dawn, using the top of a refrigerator as a desk.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alcohol": {
      "value": 1,
@@ -22055,8 +22296,10 @@ window.RITUALS = {
    "born": 1867,
    "died": 1959,
    "profession": "Architect",
-   "field": "Architecture",
    "summary": "Designed between four and seven in the morning, so nobody ever saw him do it.",
+   "fields": [
+    "Architecture"
+   ],
    "facts": {
     "bad_sleep": {
      "value": 1,
@@ -22222,8 +22465,10 @@ window.RITUALS = {
    "born": 1908,
    "died": 1960,
    "profession": "Novelist",
-   "field": "Writing",
    "summary": "Wrote Native Son on a park bench from six to ten in the morning, whatever the weather.",
+   "fields": [
+    "Writing"
+   ],
    "facts": {
     "alone": {
      "value": 1,
@@ -22363,8 +22608,10 @@ window.RITUALS = {
    "born": 1882,
    "died": 1945,
    "profession": "Painter",
-   "field": "Visual art",
    "summary": "Chopped wood from five to half past six, then painted until the daylight was gone.",
+   "fields": [
+    "Visual art"
+   ],
    "facts": {
     "away": {
      "value": 1,
@@ -22546,9 +22793,12 @@ window.RITUALS = {
    "sort_name": "Yeats",
    "born": 1865,
    "died": 1939,
-   "profession": "Poet",
-   "field": "Writing",
+   "profession": "Poet and playwright",
    "summary": "Kept regular hours because he wrote so slowly: five or six good lines were a full day.",
+   "fields": [
+    "Writing",
+    "Film and stage"
+   ],
    "facts": {
     "break_60": {
      "value": 1,

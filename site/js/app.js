@@ -20,10 +20,12 @@ const cls = b => (LIGHT.has(b.activity) ? ' darktext' : '') + (b.estimated ? ' e
 const century = p => Math.floor((p.born - 1) / 100) + 1;
 const CENTURIES = [...new Set(D.people.map(century))].sort((a, b) => a - b);
 const centuryName = c => `${c}th century`;
-const FIELDS = [...new Set(D.people.map(p => p.field))].sort();
+const FIELDS = [...new Set(D.people.flatMap(p => p.fields))].sort();
 // Number of work stretches on a typical day; five or more count as one group.
 const COUNTS = [1, 2, 3, 4, 5];
 const countName = n => `${n}${n === 5 ? ' or more' : ''}`;
+// A person can have several fields; one of the chosen ones is enough.
+const inFields = p => !state.fields.size || p.fields.some(f => state.fields.has(f));
 const state = { fields: new Set(), counts: new Set(), born: new Set(), facts: {}, active: null };
 let shown = [], timed = [];  // people who match the filters, and those of them with a timetable
 
@@ -91,7 +93,7 @@ const inTimetable = new Set(D.factTypes.filter(f => f.timetableShows).map(f => f
 const answer = (p, id) => p.facts[id]?.value ?? (p.assumed.includes(id) ? 0 : undefined);
 const count = p => { const r = typical(p); return r.blocks.length ? Math.min(stretches(r).length, 5) : null; };
 const passes = (p, skip) =>
-  (skip === 'field' || !state.fields.size || state.fields.has(p.field)) &&
+  (skip === 'field' || inFields(p)) &&
   (skip === 'born' || !state.born.size || state.born.has(century(p))) &&
   (skip === 'counts' || !state.counts.size || state.counts.has(count(p))) &&
   Object.entries(state.facts).every(([k, v]) => k === skip || answer(p, k) === v);
@@ -100,7 +102,7 @@ const matches = (k, v) => D.people.filter(p => passes(p, k) && answer(p, k) === 
 
 // Habits and stretches show percentages, as on the Habits page: the share of the people in the chosen fields and centuries
 // whose answer is known. Other filters do not change them. Fields and centuries themselves show numbers of people.
-const here = () => D.people.filter(p => (!state.fields.size || state.fields.has(p.field)) && (!state.born.size || state.born.has(century(p))));
+const here = () => D.people.filter(p => inFields(p) && (!state.born.size || state.born.has(century(p))));
 const share = (n, of) => of ? `${Math.round(n / of * 100)} %` : 'not known';
 
 /* A row of buttons where any of the selected values is enough, such as 18th or 19th century. */
@@ -111,7 +113,7 @@ const several = (title, key, values, name, get, percent) => `<div class="group" 
 }).join('') + '</div>';
 function drawFilters() {
   $('fields').innerHTML = '<span>Field</span>' + FIELDS.map(f => {
-    const n = D.people.filter(p => p.field === f && passes(p, 'field')).length, on = state.fields.has(f);
+    const n = D.people.filter(p => p.fields.includes(f) && passes(p, 'field')).length, on = state.fields.has(f);
     return `<button type="button" class="chip${n || on ? '' : ' empty'}" data-field="${esc(f)}" ${on ? 'data-state="1"' : ''} aria-pressed="${on}">${esc(f)}<small>${n}</small></button>`;
   }).join('') + (state.fields.size ? '<button type="button" class="clear" id="clearField">Clear field</button>' : '');
   const groups = [...new Set(D.factTypes.map(f => f.group))];
