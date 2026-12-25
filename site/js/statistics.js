@@ -98,21 +98,23 @@ function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false, le
   const width = m => (m / (span * 60) * 100).toFixed(3);
   const bars = rows.map(r => `<li data-tip="${esc(r.tip)}" tabindex="0">` +
     `<a class="st-name" href="index.html#${encodeURIComponent(r.p.id)}">${esc(r.p.name)}</a><span class="st-track" style="--g:${(s / span * 100).toFixed(4)}%">${(r.segs ?? [{ m: r.all }]).map(x => `<i style="width:${width(x.m)}%${x.c ? `;background:${x.c}` : ''}"></i>`).join('')}</span><span class="st-val">${r.all ? dur(r.all) : '–'}</span></li>`).join('');
-  /* Histogram: one column per hour, 7 means 7 h to just under 8 h. The chosen people in colour, in front of everyone on the site in grey,
-     both as shares of their group so that they can be compared. */
-  const binOf = m => Math.min(Math.floor(m / 60), 23);
-  const bins = Array.from({ length: 24 }, () => []), all = Array(24).fill(0);
+  /* Histogram: a column for none at all, one for under an hour, then one per hour, 7 meaning 7 h to just under 8 h.
+     The chosen people in colour, in front of everyone on the site in grey, both as shares of their group so that they can be compared. */
+  const binOf = m => m <= 0 ? 0 : Math.min(Math.floor(m / 60), 23) + 1;
+  const bins = Array.from({ length: 25 }, () => []), all = Array(25).fill(0);
+  const binName = i => i === 0 ? 'None' : i === 1 ? 'Some, under 1 h' : `${i - 1} to ${i} h`;
+  const binMark = i => i === 0 ? '0' : i === 1 ? '<1' : String(i - 1);
   for (const r of rows) bins[binOf(r.all)].push(r.p.name);
   for (const m of everyone) all[binOf(m)]++;
   const pc = (n, of) => of ? n / of * 100 : 0, mine = bins.map(b => pc(b.length, rows.length)), theirs = all.map(n => pc(n, everyone.length));
   const most = Math.max(1, ...mine, ...theirs);
-  const last = Math.max(4, Math.max(bins.findLastIndex(b => b.length), all.findLastIndex(Boolean)) + 1);
+  const last = Math.max(5, Math.max(bins.findLastIndex(b => b.length), all.findLastIndex(Boolean)) + 1);
   const round = x => `${Math.round(x)} %`;
-  const cols = bins.slice(0, last).map((b, h) => `<span class="st-bin" style="--h:${(mine[h] / most * 100).toFixed(1)}%;--a:${(theirs[h] / most * 100).toFixed(1)}%" data-tip="${esc(`<strong>${h} to ${h + 1} h</strong>Chosen: ${round(mine[h])} (${b.length} of ${rows.length})<br>Everyone: ${round(theirs[h])} (${all[h]} of ${everyone.length})${b.length ? `<em>${esc(b.slice(0, 12).join(', '))}${b.length > 12 ? ` and ${b.length - 12} more` : ''}</em>` : ''}`)}" tabindex="0"><i class="all"></i><i class="me"></i>${b.length ? `<b>${round(mine[h])}</b>` : ''}<small>${h}</small></span>`).join('');
+  const cols = bins.slice(0, last).map((b, h) => `<span class="st-bin" style="--h:${(mine[h] / most * 100).toFixed(1)}%;--a:${(theirs[h] / most * 100).toFixed(1)}%" data-tip="${esc(`<strong>${binName(h)}</strong>Chosen: ${round(mine[h])} (${b.length} of ${rows.length})<br>Everyone: ${round(theirs[h])} (${all[h]} of ${everyone.length})${b.length ? `<em>${esc(b.slice(0, 12).join(', '))}${b.length > 12 ? ` and ${b.length - 12} more` : ''}</em>` : ''}`)}" tabindex="0"><i class="all"></i><i class="me"></i>${b.length ? `<b>${round(mine[h])}</b>` : ''}<small>${esc(binMark(h))}</small></span>`).join('');
   return `<details class="chart st-card st-fold${unk ? ' unk' : ''}" style="--c:${c}" data-card="${esc(title)}"${open ? ' open' : ''}><summary><h2><i class="st-key${unk ? ' unknown' : ''}${mix ? ' mix' : ''}"></i>${esc(title)}</h2></summary>
   <p class="bc-sub">${sub ? sub + ' ' : ''}Average ${dur(avg)}, median ${dur(median(rows.map(r => r.all)))}. Point at a bar for details.</p>
   <div class="st-two"><div class="st-bars"><h3>Per person</h3>${legend ? `<p class="st-legend">${legend.map(([c, l]) => `<i style="background:${c}"></i>${esc(l)}`).join(' ')}</p>` : ''}<div class="st-axis" aria-hidden="true">${ticks}</div><ol class="st-rows">${bars}</ol></div>
-  <div class="st-hist"><h3>Share of people per hour</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${h} h: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></details>`;
+  <div class="st-hist"><h3>Share of people per hour</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${binName(h)}: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours: 0 is none at all, &lt;1 some but under an hour, then from 1 to ${last - 1} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></details>`;
 }
 function card(k, list) {
   return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.split, closed: ['creative', 'otherwork', 'everyday'].includes(k.id),
