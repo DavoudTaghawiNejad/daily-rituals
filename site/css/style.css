@@ -67,8 +67,8 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .st-axis span{position:absolute;transform:translateX(-50%);line-height:16px;white-space:nowrap}
 .st-rows{list-style:none;margin:0;padding:0;max-height:430px;overflow-y:auto;overflow-x:hidden}
 .st-rows li{display:grid;grid-template-columns:var(--nw,150px) minmax(0,1fr) var(--vw,96px);align-items:center;min-height:22px;cursor:default;outline:none}
-.st-rows li:hover,.st-rows li:focus-visible{background:var(--page)}
-.st-name{font-size:13.5px;line-height:1.15;padding-right:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st-rows li:hover,.st-rows li:focus-visible{background:var(--page)}.st-rows li{cursor:pointer}.st-rows li:hover .st-name,.st-name:focus-visible{text-decoration:underline}
+.st-name{color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.15;padding-right:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .st-track{height:22px;display:flex;align-items:center;border-left:1px solid var(--ink);
   background:repeating-linear-gradient(90deg,transparent 0 calc(var(--g) - 1px),var(--line) calc(var(--g) - 1px) var(--g))}
 .st-track i{display:block;height:14px;min-width:0;background:var(--c);border-radius:0 3px 3px 0}

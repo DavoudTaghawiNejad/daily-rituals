@@ -103,7 +103,7 @@ function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false, le
   const ticks = Array.from({ length: span / s + 1 }, (_, i) => `<span style="left:${(i * s / span * 100).toFixed(3)}%">${i * s} h</span>`).join('');
   const width = m => (m / (span * 60) * 100).toFixed(3);
   const bars = rows.map(r => `<li data-tip="${esc(r.tip)}" tabindex="0">` +
-    `<span class="st-name">${esc(r.p.name)}</span><span class="st-track" style="--g:${(s / span * 100).toFixed(4)}%">${(r.segs ?? [{ m: r.all }]).map(x => `<i style="width:${width(x.m)}%${x.c ? `;background:${x.c}` : ''}"></i>`).join('')}</span><span class="st-val">${r.all ? dur(r.all) : '–'}</span></li>`).join('');
+    `<a class="st-name" href="index.html#${encodeURIComponent(r.p.id)}">${esc(r.p.name)}</a><span class="st-track" style="--g:${(s / span * 100).toFixed(4)}%">${(r.segs ?? [{ m: r.all }]).map(x => `<i style="width:${width(x.m)}%${x.c ? `;background:${x.c}` : ''}"></i>`).join('')}</span><span class="st-val">${r.all ? dur(r.all) : '–'}</span></li>`).join('');
   /* Histogram: one column per hour, 7 means 7 h to just under 8 h. The chosen people in colour, in front of everyone on the site in grey,
      both as shares of their group so that they can be compared. */
   const binOf = m => Math.min(Math.floor(m / 60), 23);
@@ -187,6 +187,8 @@ $('picks').addEventListener('click', e => {
   else picked.delete(o.id);
   draw(); $('picks').querySelector(`[data-id="${o.id}"]`)?.focus({ preventScroll: true });
 });
+// A click anywhere on a person's bar row opens them on the Days page, like the name.
+$('stats').addEventListener('click', e => { const li = e.target.closest('.st-rows li'); if (li && !e.target.closest('a')) li.querySelector('a.st-name').click(); });
 $('stats').addEventListener('toggle', e => { const d = e.target; if (d.dataset?.card) folded.set(d.dataset.card, !d.open); }, true);
 $('mode').addEventListener('click', e => { const b = e.target.closest('[data-mode]'); if (b) { mode = b.dataset.mode; draw(); } });
 $('clear').addEventListener('click', () => { picked.clear(); hand.clear(); draw(); });
