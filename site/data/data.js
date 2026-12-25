@@ -452,6 +452,10 @@ window.RITUALS = {
    "title": "Mary F. Sandars, Honoré de Balzac",
    "url": "https://www.gutenberg.org/ebooks/9548"
   },
+  "barthelme-mcgrath": {
+   "title": "Literary Hub, Charles McGrath, On the Avant-Garde Literary Genius of Donald Barthelme",
+   "url": "https://lithub.com/charles-mcgrath-on-the-avant-garde-literary-genius-of-donald-barthelme"
+  },
   "baum-ewb": {
    "title": "Encyclopedia of World Biography, L. Frank Baum (Encyclopedia.com)",
    "url": "https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/l-frank-baum"
@@ -604,6 +608,18 @@ window.RITUALS = {
    "title": "Francis Darwin, Life and Letters of Charles Darwin, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/2087"
   },
+  "dekooning-ehstar-obit": {
+   "title": "The East Hampton Star, Sheridan Sansegundo, De Kooning Dies At 92 (1997)",
+   "url": "https://www.easthamptonstar.com/archive/de-kooning-dies-92"
+  },
+  "dekooning-schloss": {
+   "title": "Literary Hub, Edith Schloss, In Willem de Kooning’s Loft at the Dawn of Bohemian New York",
+   "url": "https://lithub.com/in-willem-de-koonings-loft-at-the-dawn-of-bohemian-new-york"
+  },
+  "dekooning-slivka": {
+   "title": "The East Hampton Star, Rose C. S. Slivka, From The Studio: De Kooning’s Coda (1997)",
+   "url": "https://www.easthamptonstar.com/archive/studio-de-koonings-coda"
+  },
   "descartes-baillet1": {
    "title": "Adrien Baillet, La Vie de Monsieur Des-Cartes (1691), première partie",
    "url": "https://archive.org/details/laviedemonsieurd01bail"
@@ -635,6 +651,14 @@ window.RITUALS = {
   "eco-doppiozero-belpoliti": {
    "title": "Doppiozero, Marco Belpoliti, Umberto Eco: How I Wrote my Books (2015)",
    "url": "https://en.doppiozero.com/materiali/interviste/umberto-eco-how-I-wrote-my-books"
+  },
+  "edwards-dwight": {
+   "title": "Sereno E. Dwight, The Life of President Edwards (1830)",
+   "url": "https://archive.org/details/lifeofpresiden00dwig"
+  },
+  "edwards-hopkins": {
+   "title": "Samuel Hopkins, The Life and Character of the Late Reverend Jonathan Edwards (1765)",
+   "url": "https://archive.org/details/lifecharacterofl00hopk"
   },
   "einstein-frank": {
    "title": "Philipp Frank, Einstein: la sua vita ed il suo tempo (1949)",
@@ -3856,6 +3880,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Typed on the porch all morning and called out to his wife whenever he needed a spelling.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Heavy drinking, often followed by guilt",
+     "source": "barthelme-mcgrath"
+    },
     "alone": {
      "value": 0,
      "detail": "Read passages to his wife"
@@ -6741,6 +6770,11 @@ window.RITUALS = {
    "field": "Visual art",
    "summary": "Got up late, drank strong coffee and painted deep into the night.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "A heavy drinker",
+     "source": "dekooning-ehstar-obit"
+    },
     "coffee": {
      "value": 1,
      "detail": "Several very strong cups, boiled"
@@ -6752,6 +6786,11 @@ window.RITUALS = {
     "early_riser": {
      "value": 0,
      "detail": "Up around 10:00 or 11:00"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Cycled from his Springs studio to Louse Point",
+     "source": "dekooning-slivka"
     },
     "family": {
      "value": 1,
@@ -6776,6 +6815,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Often well into the night"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Opened the door to nobody while painting",
+     "source": "dekooning-schloss"
     },
     "screen": {
      "value": 1,
@@ -6865,7 +6909,6 @@ window.RITUALS = {
     "newspaper",
     "letters",
     "music",
-    "exercise",
     "bath",
     "chores",
     "friends"
@@ -7539,9 +7582,24 @@ window.RITUALS = {
      "value": 1,
      "detail": "At 4:00 or 5:00"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "Thirteen hours in his study each day",
+     "source": "edwards-hopkins"
+    },
     "exercise": {
      "value": 1,
      "detail": "Chopped wood in winter, rode in summer"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Spent evenings relaxing with his family",
+     "source": "edwards-dwight"
+    },
+    "household": {
+     "value": 1,
+     "detail": "His wife ran the family’s worldly affairs",
+     "source": "edwards-hopkins"
     },
     "late_riser": {
      "value": 0,
@@ -7646,7 +7704,6 @@ window.RITUALS = {
     "goes_out",
     "bath",
     "chores",
-    "family",
     "friends"
    ]
   },
