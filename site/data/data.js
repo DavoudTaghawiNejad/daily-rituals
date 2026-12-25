@@ -123,7 +123,7 @@ window.RITUALS = {
    "label": "Takes a socialising break",
    "negative": "No socialising break",
    "group": "Rhythm",
-   "definition": "Time with friends, guests or colleagues between two stretches of work; family does not count",
+   "definition": "Time with friends, guests or colleagues between two stretches of work; family counts only for a walk or other physical activity together",
    "timetableShows": 1
   },
   {
@@ -17910,6 +17910,10 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "social_break": {
+     "value": 1,
+     "detail": "A short stroll by the lake with his wife between stretches"
+    },
     "tobacco": {
      "value": 0,
      "detail": "Quit after chain-smoking as a young man"
@@ -18057,7 +18061,6 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
-    "social_break",
     "nap",
     "day_job",
     "letters",
