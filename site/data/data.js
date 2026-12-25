@@ -420,6 +420,10 @@ window.RITUALS = {
    "title": "Wikipedia, Isaac Asimov",
    "url": "https://en.wikipedia.org/wiki/Isaac_Asimov"
   },
+  "austen-caroline": {
+   "title": "Caroline Austen, My Aunt Jane Austen (1867), quoted by Stephen Alltop, Jane Austen at the Piano, Persuasions On-Line 42.1",
+   "url": "https://jasna.org/publications-2/persuasions-online/vol-42-no-1/alltop/"
+  },
   "austen-letters": {
    "title": "The Letters of Jane Austen",
    "url": "https://www.gutenberg.org/ebooks/42078"
@@ -1284,6 +1288,14 @@ window.RITUALS = {
    "title": "Modeste Tchaikovsky, The Life and Letters of Peter Ilich Tchaikovsky",
    "url": "https://www.gutenberg.org/ebooks/45259"
   },
+  "tesla-oneill": {
+   "title": "John J. O’Neill, Prodigal Genius: The Life of Nikola Tesla",
+   "url": "https://archive.org/details/Prodigal_Genius_-_Biography_of_Nikola_Tesla"
+  },
+  "tharp-huberman": {
+   "title": "Huberman Lab, Master the Creative Process | Twyla Tharp (2025)",
+   "url": "https://www.hubermanlab.com/episode/master-the-creative-process-twyla-tharp"
+  },
   "tolstoy-chertkov": {
    "title": "V. G. Chertkov, The Last Days of Tolstoy",
    "url": "https://www.gutenberg.org/ebooks/40260"
@@ -1311,6 +1323,10 @@ window.RITUALS = {
   "twain-paine": {
    "title": "Albert Bigelow Paine, Mark Twain: A Biography",
    "url": "https://www.gutenberg.org/ebooks/2988"
+  },
+  "updike-tnr": {
+   "title": "The New Republic, William Deresiewicz, A Great Symphony of American Junk (review of Adam Begley, Updike)",
+   "url": "https://newrepublic.com/article/119200/updike-reviewed-william-deresiewicz"
   },
   "vangogh-letters": {
    "title": "The Letters of a Post-Impressionist: Vincent van Gogh",
@@ -1343,6 +1359,10 @@ window.RITUALS = {
   "wallace-sothebys": {
    "title": "Sotheby’s, correspondence of David Foster Wallace",
    "url": "https://www.sothebys.com/en/buy/auction/2025/fine-books-and-manuscripts-part-2/wallace-david-foster-a-highly-intimate-collection"
+  },
+  "warhol-obrien": {
+   "title": "Interview Magazine, Glenn O’Brien, Andy Warhol on Junk Food, Coca-Cola, Drugs, Painting, God and His Morning Routine (1977)",
+   "url": "https://www.interviewmagazine.com/art/andy-warhol-glenn-obrien-1977-interview"
   },
   "wilson-epstein-1972": {
    "title": "The New York Review of Books, Jason Epstein, E. W. 1895–1972",
@@ -2855,6 +2875,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "chores": {
+     "value": 1,
+     "detail": "Made breakfast at 9:00",
+     "source": "austen-caroline"
+    },
     "family": {
      "value": 1,
      "detail": null
@@ -2978,7 +3003,6 @@ window.RITUALS = {
     "walk",
     "exercise",
     "bath",
-    "chores",
     "friends"
    ]
   },
@@ -22669,6 +22693,11 @@ window.RITUALS = {
    "field": "Science",
    "summary": "Worked from noon to midnight behind closed blinds and dined alone with eighteen napkins.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Whisky, until Prohibition",
+     "source": "tesla-oneill"
+    },
     "alone": {
      "value": 1,
      "detail": "In the dark, and ate alone"
@@ -22680,6 +22709,11 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "coffee": {
+     "value": 0,
+     "detail": "Gave it up but had a cup poured for the smell",
+     "source": "tesla-oneill"
     },
     "early_bed": {
      "value": 0,
@@ -22708,6 +22742,21 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "Dined alone"
+    },
+    "tea": {
+     "value": 0,
+     "detail": "Thought tea and cocoa harmful",
+     "source": "tesla-oneill"
+    },
+    "tobacco": {
+     "value": 0,
+     "detail": "Gave up cigars in his early twenties",
+     "source": "tesla-oneill"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Brisk walks to help him concentrate",
+     "source": "tesla-oneill"
     }
    },
    "routines": [
@@ -22844,7 +22893,6 @@ window.RITUALS = {
     "letters",
     "music",
     "screen",
-    "walk",
     "exercise",
     "bath",
     "chores",
@@ -22862,6 +22910,11 @@ window.RITUALS = {
    "field": "Film and stage",
    "summary": "Says that her daily ritual is not the workout but getting into the taxi.",
    "facts": {
+    "alone": {
+     "value": 0,
+     "detail": "Makes new pieces with dancers in the studio",
+     "source": "tharp-huberman"
+    },
     "away": {
      "value": 1,
      "detail": null
@@ -23661,6 +23714,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "From 1977 his second wife managed it",
+     "source": "updike-tnr"
+    },
     "late_riser": {
      "value": 1,
      "detail": "Called himself a late riser"
@@ -23676,6 +23734,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Never a night writer"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "From 1977 his wife kept others at a distance",
+     "source": "updike-tnr"
     },
     "tobacco": {
      "value": 1,
@@ -24193,6 +24256,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "early_riser": {
+     "value": 0,
+     "detail": "Up at 7:30, waking without an alarm",
+     "source": "warhol-obrien"
+    },
     "every_day": {
      "value": 0,
      "detail": "Kept to a weekday routine"
@@ -24208,6 +24276,11 @@ window.RITUALS = {
     "household": {
      "value": 1,
      "detail": "Two housekeepers"
+    },
+    "late_riser": {
+     "value": 0,
+     "detail": "Up at 7:30",
+     "source": "warhol-obrien"
     },
     "letters": {
      "value": 1,
