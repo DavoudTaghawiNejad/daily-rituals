@@ -15,7 +15,9 @@ const KINDS = [...D.activities.map(a => ({ id: a.id, label: a.label })), { id: '
 // Total work, creative and other work together, right after them.
 KINDS.splice(KINDS.findIndex(k => k.id === 'creative'), 0, { id: 'work', label: 'Total work', parts: ['creative', 'otherwork'], split: true });
 // Time known only not to be work goes with rest and leisure, in one chart in its place.
-KINDS.splice(KINDS.findIndex(k => k.id === 'rest'), 0, { id: 'leisure', label: 'Rest and leisure', parts: ['rest', 'nonwork'], colour: 'rest' });
+KINDS.splice(KINDS.findIndex(k => k.id === 'rest'), 0, { id: 'leisure', label: 'Rest and leisure', parts: ['rest', 'nonwork'], split: true,
+  // The not-work time is drawn hatched in the rest colour, so it reads as part of rest yet stays apart from it.
+  look: { nonwork: 'repeating-linear-gradient(135deg,var(--rest) 0 2px,#c9dff3 2px 5px)' } });
 const CHARTED = KINDS.filter(k => k.id !== 'rest' && k.id !== 'nonwork');
 const minutes = new Map(D.people.map(p => {
   const t = Object.fromEntries(KINDS.map(k => [k.id, { all: 0, est: 0 }]));
@@ -117,11 +119,11 @@ function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false, le
   <div class="st-hist"><h3>Share of people per hour</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${binName(h)}: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours: 0 is none at all, &lt;1 some but under an hour, then from 1 to ${last - 1} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></details>`;
 }
 function card(k, list) {
-  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.split, closed: ['creative', 'otherwork', 'everyday'].includes(k.id),
-    legend: k.split && k.parts.map(a => [`var(--${a})`, D.activities.find(q => q.id === a).label]), everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
+  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: k.id === 'work', closed: ['creative', 'otherwork', 'everyday'].includes(k.id),
+    legend: k.split && k.parts.map(a => [k.look?.[a] ?? `var(--${a})`, D.activities.find(q => q.id === a).label]), everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
     const m = minutes.get(p.id)[k.id];
     const t = minutes.get(p.id), parts = k.parts?.filter(a => t[a].all);
-    return { p, all: m.all, segs: k.split && parts.map(a => ({ c: `var(--${a})`, m: t[a].all })),
+    return { p, all: m.all, segs: k.split && parts.map(a => ({ c: k.look?.[a] ?? `var(--${a})`, m: t[a].all })),
       tip: `<strong>${esc(p.name)}</strong>${dur(m.all)} ${esc(k.label.toLowerCase())}${parts?.length ? `<em>${parts.map(a => `${esc(D.activities.find(q => q.id === a).label.toLowerCase())} ${dur(t[a].all)}`).join(', ')}</em>` : ''}` };
   }) });
 }
