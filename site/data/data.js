@@ -372,6 +372,10 @@ window.RITUALS = {
    "title": "Washington Post, Why Woody Writes, 1980",
    "url": "https://www.washingtonpost.com/archive/entertainment/books/1980/09/21/why-woody-writes/fdc67db1-a38f-4c26-89a7-0597eca508f3/"
   },
+  "amis-kingsley-lithub": {
+   "title": "Literary Hub, Carmela Ciuraru, An Unequal Partnership: On the Marriage of Kingsley Amis and Jane Howard",
+   "url": "https://lithub.com/an-unequal-partnership-on-the-marriage-of-kingsley-amis-and-jane-howard"
+  },
   "amis-martin-city-journal": {
    "title": "City Journal, Reading Martin Amis",
    "url": "https://www.city-journal.org/article/reading-martin-amis"
@@ -912,6 +916,10 @@ window.RITUALS = {
    "title": "Juliette Drouet’s Love-Letters to Victor Hugo",
    "url": "https://www.gutenberg.org/ebooks/44034"
   },
+  "hugo-quotidien": {
+   "title": "Le Quotidien du Médecin, Alain Létot, L’hygiène de Victor Hugo",
+   "url": "https://infectiologie.lequotidiendumedecin.fr/archives/lhygiene-de-victor-hugo"
+  },
   "james-henry-letters-1": {
    "title": "The Letters of Henry James, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/38776"
@@ -955,6 +963,10 @@ window.RITUALS = {
   "kant-de-quincey": {
    "title": "Thomas De Quincey, The Last Days of Immanuel Kant",
    "url": "https://www.gutenberg.org/ebooks/6147"
+  },
+  "kant-naragon-house": {
+   "title": "Steve Naragon, Kant in the Classroom: Kant’s Life, The House on Prinzessinstraße",
+   "url": "https://users.manchester.edu/FacStaff/SSNaragon/Kant/Helps/Life/KantHouse.html"
   },
   "kierkegaard-ree-lrb": {
    "title": "London Review of Books, Jonathan Rée, Dancing in the Service of Thought",
@@ -1015,6 +1027,14 @@ window.RITUALS = {
   "malamud-wq": {
    "title": "Wilson Quarterly, Ann J. Loftin, In the Shadow of His Sadness",
    "url": "https://www.wilsonquarterly.com/quarterly/_/in-shadow-his-sadness/"
+  },
+  "mann-kellen": {
+   "title": "The Yale Review, Konrad Kellen, Reminiscences of Thomas Mann",
+   "url": "https://yalereview.org/article/konrad-kellen-reminiscences-thomas-mann"
+  },
+  "mann-weiss": {
+   "title": "Andrea Weiss, In the Shadow of the Magic Mountain (excerpt, University of Chicago Press)",
+   "url": "https://www.press.uchicago.edu/Misc/Chicago/886725.html"
   },
   "marx-lafargue": {
    "title": "Paul Lafargue, Reminiscences of Marx",
@@ -2176,6 +2196,11 @@ window.RITUALS = {
     "goes_out": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "Run by his second wife at Lemmons, budget included",
+     "source": "amis-kingsley-lithub"
     },
     "late_bed": {
      "value": 1,
@@ -12166,6 +12191,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote standing in a glass room on the roof, then washed in icy water in full view of the street.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Heavily sugared wine, but never spirits",
+     "source": "hugo-quotidien"
+    },
     "alone": {
      "value": 1,
      "detail": "In his lookout on the roof"
@@ -12241,6 +12271,11 @@ window.RITUALS = {
     "social_break": {
      "value": 1,
      "detail": "Lunch with almost anyone who called"
+    },
+    "tobacco": {
+     "value": 0,
+     "detail": "Never smoked a cigar, says his son-in-law",
+     "source": "hugo-quotidien"
     },
     "walk": {
      "value": 1,
@@ -13767,6 +13802,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "In bed at exactly 22:00"
     },
+    "quiet": {
+     "value": 1,
+     "detail": "Kept study windows shut against prisoners’ hymns",
+     "source": "kant-naragon-house"
+    },
     "reading": {
      "value": 1,
      "detail": null
@@ -15288,6 +15328,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Shut his study door from nine to noon, and the whole house had to be silent.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "A Cinzano each afternoon, beer or wine at times",
+     "source": "mann-kellen"
+    },
     "alone": {
      "value": 1,
      "detail": "No visitors, calls or family in the study"
@@ -15316,9 +15361,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Awake by 8:00"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "Every day of the week, 9:00 to 12:00",
+     "source": "mann-kellen"
+    },
     "family": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "Servants in the Munich house",
+     "source": "mann-weiss"
     },
     "late_bed": {
      "value": 1,
