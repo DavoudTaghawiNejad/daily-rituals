@@ -10,6 +10,7 @@ A static website that compares how remarkable people spent their 24 hours. It co
 | `tools/build.py` | Checks the database and writes `site/data/data.js`, the copy the page reads. |
 | `tools/gaps.py` | Lists the people with the most habits still not known; with a person’s id, shows what is known, assumed and open for them. |
 | `tools/add_facts.py` | Adds the new lines of `research/facts.tsv` to the database, checking each one first. |
+| `RESEARCH.md` | How to research new facts: rules, which sources to use and avoid, and the file formats. |
 | `research/` | The research behind facts from outside the book: `facts.tsv` (facts with their sources), `people.tsv` (who was searched, where and what is still open), `questions.tsv` (doubts and conflicts to decide), plus the restored list and notes on sources. |
 
 The website needs no build step, database server or internet access to other hosts. `site/data/data.js` is committed, so a fresh clone is ready to serve.
