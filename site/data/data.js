@@ -336,6 +336,14 @@ window.RITUALS = {
    "title": "Tucson Weekly, Renée Downing, Desert Solipsist",
    "url": "https://www.tucsonweekly.com/artsculture/desert-solipsist-1069281/"
   },
+  "abramovic-r29": {
+   "title": "Refinery29, Marina Abramović interview on Walk Through Walls (2016)",
+   "url": "https://www.refinery29.com/en-gb/2016/11/128404/marina-abramovic-interview"
+  },
+  "abramovic-wsj": {
+   "title": "WSJ Magazine, Lane Florsheim, Marina Abramović on why the best ideas are the ones that surprise you (2022)",
+   "url": "https://skny.com/attachment/en/56d5695ecfaf342a038b4568/Press/6230bd5ec828853080347361"
+  },
   "allen-irish-times": {
    "title": "The Irish Times, Neurotic? Who, me?",
    "url": "https://www.irishtimes.com/culture/film/neurotic-who-me-1.577344"
@@ -412,6 +420,10 @@ window.RITUALS = {
    "title": "Ann Beattie, The Art of Fiction No. 209",
    "url": "https://www.theparisreview.org/interviews/6070/the-art-of-fiction-no-209-ann-beattie"
   },
+  "beckett-calder": {
+   "title": "The Irish Times, John Calder, Paris, Beckett and Me",
+   "url": "https://www.irishtimes.com/culture/books/paris-beckett-and-me-1.1460605"
+  },
   "beckett-guy-knowlson": {
    "title": "David Guy, review of James Knowlson, Damned to Fame",
    "url": "https://davidguy.org/2020/09/24/portrait-of-the-artist-as-nervous-wreck/"
@@ -419,6 +431,14 @@ window.RITUALS = {
   "beckett-imt": {
    "title": "Irish Medical Times, The last days of Samuel Beckett",
    "url": "https://www.imt.ie/opinion/guest-posts/the-last-days-of-samuel-beckett-21-04-2010/"
+  },
+  "beckett-lrb-tayler": {
+   "title": "London Review of Books, Christopher Tayler, Under the Table Talk (Letters 1957–65)",
+   "url": "https://www.lrb.co.uk/v37/n06/christopher-tayler/under-the-table-talk"
+  },
+  "beckett-regensburg": {
+   "title": "University of Regensburg Library, Samuel Beckett: Schubert and Beethoven",
+   "url": "https://www.uni-regensburg.de/en/library/ul/events/samuel-beckett/beckett-and-german-literature/schubert-and-beethoven"
   },
   "beckett-vallely": {
    "title": "Paul Vallely, Samuel Beckett: His life story",
@@ -463,6 +483,18 @@ window.RITUALS = {
   "chopin-niecks": {
    "title": "Frederick Niecks, Frederick Chopin as a Man and Musician",
    "url": "https://www.gutenberg.org/ebooks/4973"
+  },
+  "christie-ac-100": {
+   "title": "Agatha Christie Ltd, 100 facts about Agatha Christie",
+   "url": "https://www.agathachristie.com/news/2020/100-facts-about-agatha-christie"
+  },
+  "christie-ac-inspiration": {
+   "title": "Agatha Christie Ltd, Agatha Christie’s Everyday Inspiration",
+   "url": "https://www.agathachristie.com/news/2021/agatha-christies-everyday-inspiration"
+  },
+  "christie-qi": {
+   "title": "Quote Investigator, I got my plots in the tub (Christie press quotes 1954–1974)",
+   "url": "https://quoteinvestigator.com/2017/07/31/plots/"
   },
   "christie-wikipedia": {
    "title": "Wikipedia, Agatha Christie",
@@ -884,6 +916,18 @@ window.RITUALS = {
    "title": "Time, Genius in a Wimple",
    "url": "https://content.time.com/time/magazine/article/0,9171,891188,00.html"
   },
+  "strauss-rs-memoirs": {
+   "title": "Richard Strauss family website, Memoirs: A totally normal grandfather",
+   "url": "https://richardstrauss.at/memoirs.html"
+  },
+  "strauss-rs-private": {
+   "title": "Richard Strauss family website, Every day life in the House of Strauss",
+   "url": "https://richardstrauss.at/private-life.html"
+  },
+  "strauss-time": {
+   "title": "Time, Music: Ein Heldenleben (obituary, 19 September 1949)",
+   "url": "https://time.com/archive/6603042/music-ein-heldenleben"
+  },
   "tchaikovsky-modeste": {
    "title": "Modeste Tchaikovsky, The Life and Letters of Peter Ilich Tchaikovsky",
    "url": "https://www.gutenberg.org/ebooks/45259"
@@ -931,6 +975,10 @@ window.RITUALS = {
   "wallace-mcsweeneys": {
    "title": "McSweeney’s, Memories of David Foster Wallace",
    "url": "https://www.mcsweeneys.net/pages/memories-of-david-foster-wallace"
+  },
+  "wallace-rs-lipsky": {
+   "title": "Rolling Stone, David Lipsky, The Lost Years and Last Days of David Foster Wallace",
+   "url": "https://www.rollingstone.com/culture/culture-features/the-lost-years-and-last-days-of-david-foster-wallace-883224/"
   },
   "wallace-sothebys": {
    "title": "Sotheby’s, correspondence of David Foster Wallace",
@@ -1049,6 +1097,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "bad_sleep": {
+     "value": 0,
+     "detail": "Likes to sleep eight hours or more",
+     "source": "abramovic-wsj"
+    },
     "bath": {
      "value": 1,
      "detail": null
@@ -1056,6 +1109,21 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Makes her own breakfast",
+     "source": "abramovic-wsj"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Teaching as a professor and in workshops",
+     "source": "abramovic-wsj"
+    },
+    "drugs": {
+     "value": 0,
+     "detail": "Says she never takes pills",
+     "source": "abramovic-r29"
     },
     "early_bed": {
      "value": 1,
@@ -1069,6 +1137,16 @@ window.RITUALS = {
      "value": 0,
      "detail": "Six days a week during the performance"
     },
+    "exercise": {
+     "value": 1,
+     "detail": "55 minutes of yoga, push-ups and cycling",
+     "source": "abramovic-wsj"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "Jazz clubs and concerts",
+     "source": "abramovic-wsj"
+    },
     "late_bed": {
      "value": 0,
      "detail": null
@@ -1081,6 +1159,16 @@ window.RITUALS = {
      "value": 0,
      "detail": "Sat without a pause"
     },
+    "music": {
+     "value": 1,
+     "detail": "Goes to hear jazz and concerts",
+     "source": "abramovic-wsj"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "Reads it in bed with tea each morning",
+     "source": "abramovic-wsj"
+    },
     "night_worker": {
      "value": 0,
      "detail": "In bed by 22:00"
@@ -1088,6 +1176,16 @@ window.RITUALS = {
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Good books, to relax",
+     "source": "abramovic-wsj"
+    },
+    "screen": {
+     "value": 1,
+     "detail": "Films and long-running TV series",
+     "source": "abramovic-wsj"
     },
     "social_break": {
      "value": 0,
@@ -3786,6 +3884,11 @@ window.RITUALS = {
      "detail": "Insomnia since his youth",
      "source": "beckett-guy-knowlson"
     },
+    "coffee": {
+     "value": 1,
+     "detail": "Espresso with friends in the local café",
+     "source": "beckett-vallely"
+    },
     "day_job": {
      "value": 1,
      "detail": "Lectured in Paris and Dublin for a short time",
@@ -3821,10 +3924,35 @@ window.RITUALS = {
      "value": 1,
      "detail": "Early afternoon"
     },
+    "letters": {
+     "value": 1,
+     "detail": "Deep in letters to directors and translators",
+     "source": "beckett-lrb-tayler"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Played Schubert and Beethoven on the piano",
+     "source": "beckett-regensburg"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Poems on café bills and hotel notepaper",
+     "source": "beckett-imt"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Met visitors at a hotel, not in his flat",
+     "source": "beckett-calder"
+    },
     "screen": {
      "value": 1,
      "detail": "Rugby on television",
      "source": "beckett-imt"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Thin cigarettes in cafés and bars",
+     "source": "beckett-vallely"
     },
     "walk": {
      "value": 1,
@@ -5430,9 +5558,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at home"
     },
+    "bath": {
+     "value": 1,
+     "detail": "Plotted in the bath, eating apples, in the 1950s",
+     "source": "christie-qi"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Did the washing-up and plotted while doing it",
+     "source": "christie-ac-inspiration"
     },
     "day_job": {
      "value": 1,
@@ -5444,6 +5582,11 @@ window.RITUALS = {
      "detail": "Surfed on her travels",
      "source": "christie-wikipedia"
     },
+    "family": {
+     "value": 1,
+     "detail": "Read new stories aloud to her family to guess",
+     "source": "christie-ac-100"
+    },
     "goes_out": {
      "value": 1,
      "detail": "Theatres and concerts",
@@ -5453,6 +5596,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Concerts and the piano",
      "source": "christie-wikipedia"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Jotted plot ideas in an exercise book",
+     "source": "christie-ac-inspiration"
     },
     "quiet": {
      "value": 1,
@@ -20593,9 +20741,34 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Orchestrated for four hours a day in an Egyptian hotel, between walks, cards and the sunset.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Beer, often away from Pauline’s eyes",
+     "source": "strauss-time"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Study in his villa in Garmisch",
+     "source": "strauss-rs-memoirs"
+    },
     "bath": {
      "value": 1,
      "detail": null
+    },
+    "bed": {
+     "value": 0,
+     "detail": "At the desk in his study",
+     "source": "strauss-rs-memoirs"
+    },
+    "coffee": {
+     "value": 1,
+     "detail": "With a buttered roll at breakfast around 9:00",
+     "source": "strauss-rs-memoirs"
+    },
+    "day_job": {
+     "value": 1,
+     "detail": "Conducted mainly in autumn and winter",
+     "source": "strauss-rs-private"
     },
     "early_bed": {
      "value": 1,
@@ -20605,9 +20778,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Up at 8:00"
     },
+    "family": {
+     "value": 1,
+     "detail": "Walks with Pauline twice a day; meals at 13:00",
+     "source": "strauss-rs-memoirs"
+    },
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "Pauline ran the house, with housekeeper Anni",
+     "source": "strauss-rs-private"
     },
     "late_bed": {
      "value": 0,
@@ -20621,9 +20804,19 @@ window.RITUALS = {
      "value": 1,
      "detail": "From 13:00 to 15:00"
     },
+    "nap": {
+     "value": 1,
+     "detail": "Half an hour on the study sofa after lunch",
+     "source": "strauss-rs-memoirs"
+    },
     "night_worker": {
      "value": 0,
      "detail": "Lights out at 22:00"
+    },
+    "quiet": {
+     "value": 0,
+     "detail": "Let his grandsons burst into his study",
+     "source": "strauss-rs-memoirs"
     },
     "reading": {
      "value": 1,
@@ -22600,6 +22793,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "Struggled with addiction",
      "source": "writers-write-addictions"
+    },
+    "away": {
+     "value": 0,
+     "detail": "A desk in a tiny Syracuse flat, 1992–93",
+     "source": "wallace-rs-lipsky"
+    },
+    "bed": {
+     "value": 0,
+     "detail": "Wrote longhand at his desk",
+     "source": "wallace-rs-lipsky"
     },
     "coffee": {
      "value": 1,
