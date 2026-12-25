@@ -56,6 +56,8 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .tally i{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-1px;background:var(--k,var(--ink))}
 .count .switch{display:inline-flex;align-items:center;gap:8px;margin-left:14px;text-decoration:none}
 .count .switch[hidden]{display:none}
+.count .controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 0;margin-top:6px}.count .controls:not(:has(>:not([hidden]))){display:none}
+.count .controls #clear{margin-left:-6px}
 .count .mode{display:inline-flex;margin-left:14px;vertical-align:middle}.count .mode[hidden]{display:none}
 .count .mode button{border:1px solid var(--ink);background:var(--sheet);color:var(--ink);text-decoration:none;padding:4px 10px;font-size:14.5px}
 .count .mode button+button{border-left:0}
