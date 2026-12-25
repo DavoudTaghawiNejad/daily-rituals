@@ -150,15 +150,14 @@ function stretchSection(list) {
       tip: `<strong>${esc(p.name)}</strong>${ORD[n].toLowerCase()} stretch: ${clock(x.start)} to ${clock(x.start + x.all)}, ${dur(x.all)}` +
         (kinds.length > 1 ? `<em>${kinds.map(([a, m]) => `${esc(D.activities.find(q => q.id === a).label.toLowerCase())} ${dur(m)}`).join(', ')}</em>` : '') };
   });
-  const shown = Math.min(most, 3); // Fourth and later stretches are too rare to chart.
-  const table = Array.from({ length: shown }, (_, n) => {
+  const table = Array.from({ length: most }, (_, n) => {
     const xs = rowsFor(n).map(r => r.all);
     return `<tr><th scope="row">${ORD[n] ?? n + 1 + 'th'}</th><td>${xs.length} of ${list.length}</td><td>${dur(xs.reduce((a, b) => a + b, 0) / xs.length)}</td><td>${dur(median(xs))}</td><td>${dur(Math.min(...xs))}</td><td>${dur(Math.max(...xs))}</td></tr>`;
   }).join('');
   const counts = Array.from({ length: most }, (_, n) => list.filter(p => stretches.get(p.id).length === n + 1).length);
   return `<h2 class="st-h">Stretches of work</h2><div class="chart st-card st-over"><h2>Each stretch of work</h2><p class="bc-sub">Stretches are counted from getting up; a break of any length starts a new one. ${counts.map((c, n) => c ? `${c} with ${n + 1}` : '').filter(Boolean).join(', ')}${list.some(p => !stretches.get(p.id).length) ? `, ${list.filter(p => !stretches.get(p.id).length).length} with no work in the timetable` : ''}.</p>
   <div class="tbl"><table><thead><tr><th>Stretch</th><th>People</th><th>Average</th><th>Median</th><th>Least</th><th>Most</th></tr></thead><tbody>${table}</tbody></table></div></div>` +
-    Array.from({ length: shown }, (_, n) => chartCard({ title: `${ORD[n] ?? n + 1 + 'th'} stretch of work`, c: 'var(--creative)', rows: rowsFor(n), everyone: D.people.filter(p => stretches.get(p.id).length > n).map(p => stretches.get(p.id)[n].all),
+    Array.from({ length: most }, (_, n) => chartCard({ title: `${ORD[n] ?? n + 1 + 'th'} stretch of work`, c: 'var(--creative)', rows: rowsFor(n), everyone: D.people.filter(p => stretches.get(p.id).length > n).map(p => stretches.get(p.id)[n].all),
       sub: `${rowsFor(n).length} of the ${list.length} chosen have ${n ? `at least ${n + 1} stretches` : 'one or more'}.` })).join('');
 }
 
