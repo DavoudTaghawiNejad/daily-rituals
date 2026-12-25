@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How long they spent on what</title>
+<meta name="description" content="Choose writers, scientists, composers and painters and compare how many hours of their day went to work, meals, rest, company and sleep.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="pages" aria-label="Pages"><a href="index.html">Days</a><a href="people.html">Habits</a><a href="statistics.html" aria-current="page">Statistics</a></nav>
+<header class="top">
+  <h1>How long they spent on what</h1>
+  <p>Choose people by field, century and habits, then tick people out or add others. For everyone chosen, the charts show how many hours of their typical day went to each activity: one bar per person, and a histogram of the whole group.</p>
+</header>
+<main class="habits">
+  <section id="picks" aria-label="Fields, centuries and habits"></section>
+  <p class="count"><span id="count" role="status"></span><span class="controls"><button type="button" id="clear" hidden>Clear choices</button> <span class="mode" id="mode" role="group" aria-label="Combine habits" hidden><button type="button" data-mode="or">Any of them (or)</button><button type="button" data-mode="and">All of them (and)</button></span></span></p>
+  <section class="st-people" aria-label="Chosen people">
+    <div class="st-add"><label for="find">Add a person</label> <input id="find" list="names" autocomplete="off" placeholder="Type a name"> <datalist id="names"></datalist> <span id="findmsg" role="status"></span></div>
+    <div id="chosen" class="st-list" role="group" aria-label="Chosen people: press to leave someone out"></div>
+    <details id="others"><summary></summary><div id="rest" class="st-list" role="group" aria-label="Not chosen: press to add"></div></details>
+  </section>
+  <section id="stats" aria-label="Hours per activity"></section>
+</main>
+<footer>
+  <p>Hours come from each person’s typical day, as drawn on the Days page; estimated times count like stated ones. Facts are drawn from <a href="https://www.masoncurrey.com/daily-rituals"><cite>Daily Rituals: How Artists Work</cite></a> by Mason Currey (2013) and summarised here in new words.</p>
+</footer>
+<div id="tip" role="tooltip" hidden></div>
+<noscript><p>This page needs JavaScript to draw the charts.</p></noscript>
+<script src="data/data.js"></script>
+<script src="js/statistics.js"></script>
+</body>
+</html>

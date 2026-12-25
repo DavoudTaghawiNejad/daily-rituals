@@ -4,7 +4,7 @@ A static website that compares how remarkable people spent their 24 hours. It co
 
 | Path | What it is |
 |---|---|
-| `site/` | The website. This is the only folder Apache should serve. |
+| `site/` | The website: Days (`index.html`), Habits (`people.html`) and Statistics (`statistics.html`). This is the only folder Apache should serve. |
 | `database/rituals.sqlite` | All people, routines, time blocks and facts. Edit data here. |
 | `database/schema.sql` | The structure of the database, for reference. |
 | `tools/build.py` | Checks the database and writes `site/data/data.js`, the copy the page reads. |
