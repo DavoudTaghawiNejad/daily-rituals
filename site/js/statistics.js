@@ -12,10 +12,13 @@ const answer = (p, id) => p.facts[id]?.value ?? (p.assumed.includes(id) ? 0 : un
 
 /* Minutes per activity on the typical day, and how many of them are estimated. Blocks never overlap. */
 const KINDS = [...D.activities.map(a => ({ id: a.id, label: a.label })), { id: 'unknown', label: 'Not known' }];
+// Total work, creative and other work together, right after them.
+KINDS.splice(KINDS.findIndex(k => k.id === 'otherwork') + 1, 0, { id: 'work', label: 'Total work', parts: ['creative', 'otherwork'] });
 const minutes = new Map(D.people.map(p => {
   const t = Object.fromEntries(KINDS.map(k => [k.id, { all: 0, est: 0 }]));
   for (const b of typical(p).blocks) { t[b.activity].all += b.end - b.start; if (b.estimated) t[b.activity].est += b.end - b.start; }
-  t.unknown.all = Math.max(0, DAY - KINDS.reduce((s, k) => s + (k.id === 'unknown' ? 0 : t[k.id].all), 0));
+  t.unknown.all = Math.max(0, DAY - D.activities.reduce((s, a) => s + t[a.id].all, 0));
+  t.work = { all: t.creative.all + t.otherwork.all, est: t.creative.est + t.otherwork.est };
   return [p.id, t];
 }));
 
@@ -75,7 +78,7 @@ function drawPeople(list) {
 /* ---- charts ---- */
 const median = xs => { const s = [...xs].sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const hours = m => (m / 60).toFixed(m % 60 ? 1 : 0).replace('.0', '');
-const colour = id => id === 'unknown' ? 'transparent' : `var(--${id})`;
+const colour = id => id === 'unknown' ? 'transparent' : id === 'work' ? 'var(--creative)' : `var(--${id})`;
 // Axis steps that give at most about eight gridlines.
 const step = h => [1, 2, 3, 4, 6, 12].find(s => h / s <= 8) ?? 12;
 
@@ -83,14 +86,14 @@ function overview(list, kinds) {
   const rows = kinds.map(k => {
     const xs = list.map(p => minutes.get(p.id)[k.id].all);
     const sum = xs.reduce((a, b) => a + b, 0);
-    return `<tr><th scope="row"><i class="st-key${k.id === 'unknown' ? ' unknown' : ''}" style="--c:${colour(k.id)}"></i>${esc(k.label)}</th><td>${dur(sum / xs.length)}</td><td>${dur(median(xs))}</td><td>${dur(Math.min(...xs))}</td><td>${dur(Math.max(...xs))}</td><td>${xs.filter(Boolean).length} of ${xs.length}</td></tr>`;
+    return `<tr><th scope="row"><i class="st-key${k.id === 'unknown' ? ' unknown' : ''}${k.parts ? ' mix' : ''}" style="--c:${colour(k.id)}"></i>${esc(k.label)}</th><td>${dur(sum / xs.length)}</td><td>${dur(median(xs))}</td><td>${dur(Math.min(...xs))}</td><td>${dur(Math.max(...xs))}</td><td>${xs.filter(Boolean).length} of ${xs.length}</td></tr>`;
   }).join('');
   return `<div class="chart st-card st-over"><h2>Overview</h2><p class="bc-sub">Hours of the typical day for the ${list.length} ${list.length === 1 ? 'person' : 'people'} chosen. The last column counts those with any time for it.</p>
   <div class="tbl"><table><thead><tr><th>Activity</th><th>Average</th><th>Median</th><th>Least</th><th>Most</th><th>People</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 
 /* One box: a bar per person and a histogram of everyone in it. Rows carry the person, the minutes, the tooltip and the coloured parts of the bar. */
-function chartCard({ title, c, unk, rows, sub }) {
+function chartCard({ title, c, unk, mix, rows, sub }) {
   rows = [...rows].sort((a, b) => b.all - a.all || a.p.sort_name.localeCompare(b.p.sort_name));
   const top = Math.max(60, ...rows.map(r => r.all)), axis = Math.ceil(top / 60), s = step(axis), span = Math.ceil(axis / s) * s;
   const avg = rows.reduce((t, r) => t + r.all, 0) / rows.length;
@@ -104,16 +107,18 @@ function chartCard({ title, c, unk, rows, sub }) {
   const most = Math.max(1, ...bins.map(b => b.length));
   const last = Math.max(4, bins.findLastIndex(b => b.length) + 1);
   const cols = bins.slice(0, last).map((b, h) => `<span class="st-bin" style="--h:${(b.length / most * 100).toFixed(1)}%" data-tip="${esc(`<strong>${h} to ${h + 1} h: ${b.length} ${b.length === 1 ? 'person' : 'people'}</strong>${b.length ? `<em>${esc(b.slice(0, 12).join(', '))}${b.length > 12 ? ` and ${b.length - 12} more` : ''}</em>` : ''}`)}" tabindex="0"><i style="height:var(--h)"></i>${b.length ? `<b>${b.length}</b>` : ''}<small>${h}</small></span>`).join('');
-  return `<div class="chart st-card${unk ? ' unk' : ''}" style="--c:${c}"><h2><i class="st-key${unk ? ' unknown' : ''}"></i>${esc(title)}</h2>
+  return `<div class="chart st-card${unk ? ' unk' : ''}" style="--c:${c}"><h2><i class="st-key${unk ? ' unknown' : ''}${mix ? ' mix' : ''}"></i>${esc(title)}</h2>
   <p class="bc-sub">${sub ? sub + ' ' : ''}Average ${dur(avg)}, median ${dur(median(rows.map(r => r.all)))}. Point at a bar for details.</p>
   <div class="st-two"><div class="st-bars"><h3>Per person</h3><div class="st-axis" aria-hidden="true">${ticks}</div><ol class="st-rows">${bars}</ol></div>
   <div class="st-hist"><h3>Everyone in this chart</h3><div class="st-bins" role="img" aria-label="${esc(`Histogram of ${rows.length} people: ${bins.map((b, h) => b.length ? `${h} h: ${b.length}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the number of people; the tallest column is ${most}.</p></div></div></div>`;
 }
 const estWords = (est, all) => !all ? '' : est ? `<em>${est === all ? 'All of it estimated' : `${dur(est)} of it estimated`}</em>` : '<em>All of it stated in the book</em>';
 function card(k, list) {
-  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', rows: list.map(p => {
+  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.parts, rows: list.map(p => {
     const m = minutes.get(p.id)[k.id];
-    return { p, all: m.all, tip: `<strong>${esc(p.name)}</strong>${dur(m.all)} ${esc(k.label.toLowerCase())}${estWords(m.est, m.all)}` };
+    const t = minutes.get(p.id), parts = k.parts?.filter(a => t[a].all);
+    return { p, all: m.all, segs: k.parts && parts.map(a => ({ c: `var(--${a})`, m: t[a].all })),
+      tip: `<strong>${esc(p.name)}</strong>${dur(m.all)} ${esc(k.label.toLowerCase())}${parts?.length ? `<em>${parts.map(a => `${esc(D.activities.find(q => q.id === a).label.toLowerCase())} ${dur(t[a].all)}`).join(', ')}</em>` : ''}${estWords(m.est, m.all)}` };
   }) });
 }
 
