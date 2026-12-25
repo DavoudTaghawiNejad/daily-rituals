@@ -724,9 +724,17 @@ window.RITUALS = {
    "title": "PBS American Masters, Eleanor Turnbull Pope Interview #2",
    "url": "https://www.pbs.org/wnet/americanmasters/archive/interview/eleanor-turnbull-pope-interview-2/"
   },
+  "franklin-autobiography": {
+   "title": "Benjamin Franklin, Autobiography of Benjamin Franklin",
+   "url": "https://www.gutenberg.org/ebooks/20203"
+  },
   "franklin-bruce-1": {
    "title": "William Cabell Bruce, Benjamin Franklin, Self-Revealed, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/36896"
+  },
+  "franklin-bruce-2": {
+   "title": "William Cabell Bruce, Benjamin Franklin, Self-Revealed, vol. 2",
+   "url": "https://www.gutenberg.org/ebooks/36897"
   },
   "franzen-catamaran": {
    "title": "Catamaran Literary Reader, Dan White, An Interview with Jonathan Franzen (2022)",
@@ -739,6 +747,10 @@ window.RITUALS = {
   "franzen-slate": {
    "title": "Slate, Isaac Chotiner, Jonathan Franzen on Fame, Fascism, and Why He Won’t Write a Book About Race (2016)",
    "url": "https://www.slate.com/articles/arts/interrogation/2016/07/a_conversation_with_novelist_jonathan_franzen.html"
+  },
+  "freud-museum-routine": {
+   "title": "Freud Museum London, Freud’s Daily Routine",
+   "url": "https://www.freud.org.uk/2024/04/17/freuds-daily-routine/"
   },
   "fuller-aiga": {
    "title": "AIGA Eye on Design, Emily Gosling, All My Attempts at Cooking From the Buckminster Fuller Cookbook",
@@ -939,6 +951,10 @@ window.RITUALS = {
   "larkin-wikipedia": {
    "title": "Wikipedia, Philip Larkin",
    "url": "https://en.wikipedia.org/wiki/Philip_Larkin"
+  },
+  "liszt-huneker": {
+   "title": "James Huneker, Franz Liszt",
+   "url": "https://www.gutenberg.org/ebooks/39754"
   },
   "lynch-huck": {
    "title": "Huck, Ideas were everything to David Lynch",
@@ -9361,6 +9377,16 @@ window.RITUALS = {
      "value": 1,
      "detail": "Up at 5:00 in his ideal day"
     },
+    "every_day": {
+     "value": 0,
+     "detail": "In France, Sundays for plays, chess and friends",
+     "source": "franklin-bruce-1"
+    },
+    "household": {
+     "value": 1,
+     "detail": "In London, his landlady Mrs Stevenson",
+     "source": "franklin-bruce-1"
+    },
     "late_bed": {
      "value": 0,
      "detail": null
@@ -9381,6 +9407,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "In bed at 22:00 in his ideal day"
     },
+    "quiet": {
+     "value": 0,
+     "detail": "Saw business callers at their own hours",
+     "source": "franklin-autobiography"
+    },
     "reading": {
      "value": 1,
      "detail": null
@@ -9394,6 +9425,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Said at 81 that he had never used it",
      "source": "franklin-bruce-1"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "An hour’s brisk walk in his room in France",
+     "source": "franklin-bruce-2"
     }
    },
    "routines": [
@@ -9476,7 +9512,6 @@ window.RITUALS = {
     "letters",
     "screen",
     "goes_out",
-    "walk",
     "exercise",
     "bath",
     "chores",
@@ -9609,13 +9644,28 @@ window.RITUALS = {
    "field": "Science",
    "summary": "Saw patients from morning until nine at night and wrote until one.",
    "facts": {
+    "alcohol": {
+     "value": 0,
+     "detail": "Little taste for it, bar wine in Italy",
+     "source": "freud-museum-routine"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
     },
+    "bath": {
+     "value": 1,
+     "detail": "A cold shower to wake up",
+     "source": "freud-museum-routine"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "chores": {
+     "value": 1,
+     "detail": "Bought cigars, took proofs to his publishers",
+     "source": "freud-museum-routine"
     },
     "day_job": {
      "value": 1,
@@ -9629,9 +9679,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Up by 7:00"
     },
+    "every_day": {
+     "value": 0,
+     "detail": "No patients on Sundays; six weeks’ holiday",
+     "source": "freud-museum-routine"
+    },
     "family": {
      "value": 1,
      "detail": null
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Tarock with friends on Saturday nights",
+     "source": "freud-museum-routine"
     },
     "goes_out": {
      "value": 1,
@@ -9644,6 +9704,11 @@ window.RITUALS = {
     "late_bed": {
      "value": 1,
      "detail": null
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Correspondence in his study after the walk",
+     "source": "freud-museum-routine"
     },
     "long_break": {
      "value": 1,
@@ -9783,13 +9848,9 @@ window.RITUALS = {
     "late_riser",
     "social_break",
     "nap",
-    "letters",
     "music",
     "screen",
-    "exercise",
-    "bath",
-    "chores",
-    "friends"
+    "exercise"
    ]
   },
   {
@@ -14305,6 +14366,11 @@ window.RITUALS = {
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "Housekeeper Pauline Apel in Weimar",
+     "source": "liszt-huneker"
     },
     "late_bed": {
      "value": 1,
