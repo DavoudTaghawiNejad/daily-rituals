@@ -988,6 +988,10 @@ window.RITUALS = {
    "title": "Open Culture, David Lynch Explains How Simple Daily Habits Enhance His Creativity",
    "url": "https://www.openculture.com/2020/11/david-lynch-explains-how-simple-daily-habits-enhance-his-creativity.html"
   },
+  "mahler-bauer-lechner": {
+   "title": "Natalie Bauer-Lechner, Erinnerungen an Gustav Mahler (1923)",
+   "url": "https://archive.org/details/erinnerungengust00baue"
+  },
   "malamud-crimson": {
    "title": "The Harvard Crimson, Bernard Malamud: A Writer’s Experience (1973)",
    "url": "https://www.thecrimson.com/article/1973/1/22/bernard-malamud-a-writers-experience-pbibn/"
@@ -1128,6 +1132,10 @@ window.RITUALS = {
    "title": "TOAST Magazine, Corinne Julius, Inside Miró’s Studio",
    "url": "https://www.toa.st/magazine/inside-miros-studio.htm"
   },
+  "mozart-jahn-2": {
+   "title": "Otto Jahn, Life of Mozart, vol. 2",
+   "url": "https://www.gutenberg.org/ebooks/43412"
+  },
   "mozart-jahn-3": {
    "title": "Otto Jahn, Life of Mozart, vol. 3",
    "url": "https://www.gutenberg.org/ebooks/43413"
@@ -1199,6 +1207,10 @@ window.RITUALS = {
   "orwell-tea": {
    "title": "George Orwell, A Nice Cup of Tea",
    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/a-nice-cup-of-tea/"
+  },
+  "picasso-gilot-pompidou": {
+   "title": "Centre Pompidou, Françoise Gilot and Carlton Lake, Vivre avec Picasso (extract)",
+   "url": "https://www.centrepompidou.fr/en/offre-aux-professionnels/enseignants/dossiers-ressources-sur-lart/pablo-picasso/une-journee-de-pablo-picasso-extrait"
   },
   "plath-lrb-biggs": {
    "title": "London Review of Books, Joanna Biggs, I’m an intelligence: Sylvia Plath at 86",
@@ -1319,6 +1331,14 @@ window.RITUALS = {
   "roth-remnick": {
    "title": "The New Yorker, David Remnick, The Fierceness of Philip Roth (2000)",
    "url": "https://www.newyorker.com/magazine/2000/05/08/into-the-clear"
+  },
+  "sacks-newyorker-altered": {
+   "title": "The New Yorker, Oliver Sacks, Altered States (2012)",
+   "url": "https://www.newyorker.com/magazine/2012/08/27/altered-states-3"
+  },
+  "sacks-prospect-theroux": {
+   "title": "Prospect, Paul Theroux, My friend, the doctor (1999)",
+   "url": "https://prospectmagazine.co.uk/essays/55525/my-friend-the-doctor"
   },
   "sand-doumic": {
    "title": "René Doumic, George Sand",
@@ -14738,6 +14758,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "bath": {
+     "value": 1,
+     "detail": "Cold shower on getting up",
+     "source": "mahler-bauer-lechner"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
@@ -14762,6 +14787,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "friends": {
+     "value": 1,
+     "detail": "Often brought a guest home to lunch, in Hamburg",
+     "source": "mahler-bauer-lechner"
+    },
     "household": {
      "value": 1,
      "detail": "A cook, and his wife kept the house silent"
@@ -14769,6 +14799,11 @@ window.RITUALS = {
     "late_riser": {
      "value": 0,
      "detail": null
+    },
+    "letters": {
+     "value": 1,
+     "detail": "The day’s post read eagerly at lunch, in Hamburg",
+     "source": "mahler-bauer-lechner"
     },
     "night_worker": {
      "value": 0,
@@ -14781,6 +14816,16 @@ window.RITUALS = {
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "reading": {
+     "value": 1,
+     "detail": "Goethe, Nietzsche and folk poems at breakfast",
+     "source": "mahler-bauer-lechner"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "A cigarette with coffee before work, in Hamburg",
+     "source": "mahler-bauer-lechner"
     },
     "walk": {
      "value": 1,
@@ -14873,15 +14918,11 @@ window.RITUALS = {
     "long_break",
     "social_break",
     "nap",
-    "reading",
     "newspaper",
-    "letters",
     "music",
     "screen",
     "goes_out",
-    "bath",
-    "chores",
-    "friends"
+    "chores"
    ]
   },
   {
@@ -17071,6 +17112,11 @@ window.RITUALS = {
      "detail": "Wrote in his room in the mornings",
      "source": "mozart-own-words"
     },
+    "bed": {
+     "value": 1,
+     "detail": "Often composed in bed in the morning",
+     "source": "mozart-jahn-2"
+    },
     "coffee": {
      "value": 1,
      "detail": "Black, sent for by a servant",
@@ -17112,6 +17158,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Often composed until 1:00"
+    },
+    "quiet": {
+     "value": 0,
+     "detail": "Wrote scores amid billiards and games of bowls",
+     "source": "mozart-jahn-2"
     },
     "tobacco": {
      "value": 1,
@@ -18529,6 +18580,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "coffee": {
+     "value": 1,
+     "detail": "Café au lait and rusks at breakfast in bed",
+     "source": "picasso-gilot-pompidou"
+    },
     "early_bed": {
      "value": 0,
      "detail": null
@@ -18541,6 +18597,16 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "friends": {
+     "value": 1,
+     "detail": "Friends and visitors waited in the studio",
+     "source": "picasso-gilot-pompidou"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Maid Inès and secretary Sabartès",
+     "source": "picasso-gilot-pompidou"
+    },
     "late_bed": {
      "value": 1,
      "detail": null
@@ -18548,6 +18614,16 @@ window.RITUALS = {
     "late_riser": {
      "value": 1,
      "detail": "Got up late"
+    },
+    "letters": {
+     "value": 1,
+     "detail": "Went through the post in bed, seldom answered",
+     "source": "picasso-gilot-pompidou"
+    },
+    "night_worker": {
+     "value": 1,
+     "detail": "Painted from about 14:00 until 2:00",
+     "source": "picasso-gilot-pompidou"
     },
     "quiet": {
      "value": 1,
@@ -18619,22 +18695,19 @@ window.RITUALS = {
     }
    ],
    "assumed": [
-    "night_worker",
     "long_break",
     "social_break",
     "nap",
     "day_job",
     "reading",
     "newspaper",
-    "letters",
     "music",
     "screen",
     "goes_out",
     "walk",
     "exercise",
     "bath",
-    "chores",
-    "friends"
+    "chores"
    ]
   },
   {
@@ -20283,6 +20356,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Slept badly enough to count as insomniac",
+     "source": "sacks-prospect-theroux"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
@@ -20294,6 +20372,11 @@ window.RITUALS = {
     "day_job": {
      "value": 1,
      "detail": "Physician"
+    },
+    "drugs": {
+     "value": 0,
+     "detail": "Never took amphetamines again after 1967",
+     "source": "sacks-newyorker-altered"
     },
     "early_bed": {
      "value": 1,
