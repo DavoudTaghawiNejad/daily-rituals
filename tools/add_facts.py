@@ -8,8 +8,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OPPOSITE = {"early_riser": "late_riser", "late_riser": "early_riser",
             "early_bed": "late_bed", "late_bed": "early_bed"}
-# A lunch of 2 h is also one of 1.5 h; without a lunch of 1.5 h there is none of 2 h.
-IMPLIES = {("lunch_120", 1): ("lunch_90", 1), ("lunch_90", 0): ("lunch_120", 0)}
+# A lunch of 2 h is also one of 1.5 h, a break of 2 h also one of 1 h, and the other way round for no.
+IMPLIES = {("lunch_120", 1): ("lunch_90", 1), ("lunch_90", 0): ("lunch_120", 0),
+           ("long_break", 1): ("break_60", 1), ("break_60", 0): ("long_break", 0)}
 db = sqlite3.connect(ROOT / "database/rituals.sqlite")
 db.execute("PRAGMA foreign_keys = ON")
 people = {r[0] for r in db.execute("SELECT id FROM people")}

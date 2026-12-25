@@ -111,9 +111,17 @@ window.RITUALS = {
    "timetableShows": 0
   },
   {
+   "id": "break_60",
+   "label": "Long break, 1 h or more",
+   "negative": "No break of 1 h or more",
+   "group": "Rhythm",
+   "definition": "An hour or more between two stretches of work",
+   "timetableShows": 1
+  },
+  {
    "id": "long_break",
    "label": "Long break, 2 h or more",
-   "negative": "No long break",
+   "negative": "No break of 2 h or more",
    "group": "Rhythm",
    "definition": "Two hours or more between two stretches of work",
    "timetableShows": 1
@@ -1794,6 +1802,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "Sat without a pause"
+    },
     "chores": {
      "value": 1,
      "detail": "Makes her own breakfast",
@@ -1913,6 +1925,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "Only short ones for tea"
     },
     "chores": {
      "value": 1,
@@ -2212,6 +2228,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Pub, lunch and a nap"
     },
     "coffee": {
      "value": 1,
@@ -2548,6 +2568,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "Did not stop for lunch",
+     "source": "amis-martin-times-1998"
+    },
     "chores": {
      "value": 1,
      "detail": "Fetched his youngest daughter from school",
@@ -2663,6 +2688,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One long stretch"
     },
     "chores": {
      "value": 1,
@@ -3001,6 +3030,10 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Stopped at 11:30 and resumed after lunch"
+    },
     "chores": {
      "value": 1,
      "detail": null
@@ -3328,6 +3361,7 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "break_60",
     "long_break",
     "nap",
     "day_job",
@@ -3523,6 +3557,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "nap",
     "day_job",
@@ -3545,6 +3580,10 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Squeezes two mornings out of a day by writing at four and then going back to sleep.",
    "facts": {
+    "break_60": {
+     "value": 1,
+     "detail": "Sleeps between his two mornings"
+    },
     "chores": {
      "value": 1,
      "detail": null
@@ -3743,6 +3782,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Between his morning call and his class"
     },
     "chores": {
      "value": 1,
@@ -4063,6 +4106,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -4106,6 +4150,10 @@ window.RITUALS = {
     "bath": {
      "value": 1,
      "detail": null
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "A nap of 90 minutes"
     },
     "coffee": {
      "value": 1,
@@ -4284,6 +4332,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "every_day": {
      "value": 1,
@@ -4507,6 +4559,7 @@ window.RITUALS = {
    "assumed": [
     "late_riser",
     "night_worker",
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -4606,6 +4659,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From 13:00 to 17:00"
     },
     "friends": {
      "value": 1,
@@ -4872,6 +4929,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "One long stretch, with short walks outdoors"
+    },
     "coffee": {
      "value": 1,
      "detail": "About 60 beans per cup, often counted by hand"
@@ -5106,6 +5167,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Dinner and three hours with his wife"
+    },
     "early_bed": {
      "value": 0,
      "detail": null,
@@ -5276,6 +5341,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "coffee": {
      "value": 1,
@@ -5775,6 +5844,7 @@ window.RITUALS = {
     "early_bed",
     "late_bed",
     "night_worker",
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -5866,6 +5936,10 @@ window.RITUALS = {
     "bath": {
      "value": 1,
      "detail": null
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From lunch until after tea"
     },
     "early_bed": {
      "value": 1,
@@ -6129,6 +6203,10 @@ window.RITUALS = {
      "detail": "At a table, in a tent or in the attic",
      "source": "cather-woodress"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
+    },
     "chores": {
      "value": 1,
      "detail": null
@@ -6227,6 +6305,10 @@ window.RITUALS = {
     "alone": {
      "value": 1,
      "detail": "In a basement storage room"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "chores": {
      "value": 1,
@@ -6500,6 +6582,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -6772,6 +6855,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Between his job and his boxes"
+    },
     "chores": {
      "value": 1,
      "detail": "Cooked for and looked after his disabled brother",
@@ -6913,6 +7000,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From about noon to 16:30"
     },
     "every_day": {
      "value": 1,
@@ -7373,6 +7464,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "Thinking and writing until about 11:00"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "From about 11:00 until his letters after supper"
+    },
     "early_riser": {
      "value": 0,
      "detail": "Slept until mid-morning"
@@ -7553,6 +7648,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "Only a short lunch"
     },
     "early_bed": {
      "value": 0,
@@ -7853,6 +7952,10 @@ window.RITUALS = {
      "detail": "Wrote at home in Milan and in the country",
      "source": "eco-bocas"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "From the afternoon until 23:00"
+    },
     "day_job": {
      "value": 1,
      "detail": "University teacher"
@@ -8022,6 +8125,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Physical exercise between his hours of study"
+    },
     "early_riser": {
      "value": 1,
      "detail": "At 4:00 or 5:00"
@@ -8173,6 +8280,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Lunch, a nap and tea"
     },
     "day_job": {
      "value": 1,
@@ -8419,6 +8530,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Evenings in his room at the shared Chelsea flat",
      "source": "eliot-time-1950"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Between the bank and his poetry"
     },
     "day_job": {
      "value": 1,
@@ -8688,6 +8803,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "In his apartment, also on trains and in hotels",
      "source": "farrell-amheritage"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Between writing and answering letters"
     },
     "drugs": {
      "value": 1,
@@ -9130,6 +9249,10 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Composed from six to eleven in a French village and walked for the rest of the day.",
    "facts": {
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
+    },
     "chores": {
      "value": 1,
      "detail": null
@@ -9466,6 +9589,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Dinner, then talking with his mother"
+    },
     "early_bed": {
      "value": 0,
      "detail": null
@@ -9671,6 +9798,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "Madeira, in moderation",
      "source": "franklin-bruce-1"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Two hours at midday in his ideal day"
     },
     "coffee": {
      "value": 1,
@@ -9973,6 +10104,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From noon to 15:00"
     },
     "chores": {
      "value": 1,
@@ -10891,6 +11026,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -11085,6 +11221,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -11114,6 +11251,10 @@ window.RITUALS = {
     "alcohol": {
      "value": 1,
      "detail": "Gin at the office, beer at the pub"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Hours at the pub in the middle of the day"
     },
     "day_job": {
      "value": 1,
@@ -11272,6 +11413,11 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From late morning until he revised in the evening",
+     "source": "greene-trueheart"
     },
     "day_job": {
      "value": 1,
@@ -11470,6 +11616,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
+    },
     "exercise": {
      "value": 1,
      "detail": "Swam in summer in his younger years"
@@ -11666,6 +11816,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "A gym visit and lunch, in his later routine"
+    },
     "day_job": {
      "value": 1,
      "detail": "In advertising while writing Catch-22"
@@ -11742,6 +11896,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "early_riser": {
      "value": 1,
@@ -11932,6 +12090,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "Scotch in his hotel room"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch until lunch"
+    },
     "early_riser": {
      "value": 1,
      "detail": "Liked to get up early"
@@ -12113,6 +12275,7 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -12145,6 +12308,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Wrote up his morning thoughts in his chamber",
      "source": "hobbes-aubrey"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Dinner, a pipe and a nap"
     },
     "early_riser": {
      "value": 0,
@@ -12346,6 +12513,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Lunch, a walk and visits"
+    },
     "coffee": {
      "value": 1,
      "detail": "Freshly made, with a letter from his mistress"
@@ -12536,6 +12707,10 @@ window.RITUALS = {
     "alone": {
      "value": 0,
      "detail": "Dictated to a secretary in later years"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From lunch until the evening"
     },
     "every_day": {
      "value": 1,
@@ -12964,6 +13139,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -13130,6 +13306,7 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -13157,6 +13334,10 @@ window.RITUALS = {
     "alcohol": {
      "value": 1,
      "detail": "An aperitif at sundown"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Painting, a long walk and tea"
     },
     "chores": {
      "value": 1,
@@ -13345,6 +13526,10 @@ window.RITUALS = {
     "bad_sleep": {
      "value": 1,
      "detail": null
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Most of the time between office and desk"
     },
     "coffee": {
      "value": 0,
@@ -13556,6 +13741,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Between teaching and his night shift"
     },
     "day_job": {
      "value": 1,
@@ -13905,6 +14094,10 @@ window.RITUALS = {
      "detail": "Usually fell asleep at once",
      "source": "kant-de-quincey"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Lunch, his walk and hours with a friend"
+    },
     "coffee": {
      "value": 0,
      "detail": "Avoided it until the last year of his life",
@@ -14123,6 +14316,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "A long walk at noon"
+    },
     "coffee": {
      "value": 1,
      "detail": "Very strong, poured over a heap of sugar"
@@ -14260,6 +14457,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "Goes out to a small office after his walk",
      "source": "king-rollingstone"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "chores": {
      "value": 1,
@@ -14732,6 +14933,10 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Lunch and a long nap"
+    },
     "coffee": {
      "value": 1,
      "detail": "At 5:00 and after lunch, freshly roasted"
@@ -15178,6 +15383,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -15500,6 +15706,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From noon to 17:00"
     },
     "coffee": {
      "value": 1,
@@ -15905,6 +16115,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Two hours for lunch and a nap"
+    },
     "early_bed": {
      "value": 1,
      "detail": "In bed at 22:00",
@@ -16079,6 +16293,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "every_day": {
      "value": 1,
@@ -16366,6 +16584,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch until 14:30"
+    },
     "early_bed": {
      "value": 1,
      "detail": "Household in bed by 22:00, New York 1847",
@@ -16536,6 +16758,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Second-floor front study at Hollins Street",
      "source": "mencken-pratt-career"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Lunch and a nap"
     },
     "every_day": {
      "value": 1,
@@ -17035,6 +17261,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -17062,6 +17289,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "From 1956, Sert studio below his house in Palma",
      "source": "miro-toast"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From noon to 15:00"
     },
     "coffee": {
      "value": 1,
@@ -17395,6 +17626,10 @@ window.RITUALS = {
      "detail": "Often composed in bed in the morning",
      "source": "mozart-jahn-2"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Could not get back to work before 17:00 or 18:00"
+    },
     "coffee": {
      "value": 1,
      "detail": "Black, sent for by a servant",
@@ -17685,6 +17920,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning",
+     "source": "munro-paris"
+    },
     "chores": {
      "value": 1,
      "detail": null
@@ -17758,6 +17998,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Works at home; no office to go to",
      "source": "murakami-uniqlo"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "Five to six hours without a stop"
     },
     "chores": {
      "value": 1,
@@ -18147,6 +18391,7 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
+    "break_60",
     "nap",
     "day_job",
     "letters",
@@ -18175,6 +18420,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "Used the waking hours to read",
      "source": "vqr-writer-insomniac"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From 13:00 to 16:00"
     },
     "coffee": {
      "value": 0,
@@ -18338,6 +18587,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Wrote in her room at the farmhouse",
      "source": "oconnor-southernspaces"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "coffee": {
      "value": 1,
@@ -18837,6 +19090,7 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
+    "break_60",
     "nap",
     "reading",
     "newspaper",
@@ -18991,6 +19245,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -19126,6 +19381,7 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -19166,6 +19422,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the afternoon"
     },
     "chores": {
      "value": 1,
@@ -19348,6 +19608,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Lunch, a nap and errands"
     },
     "chores": {
      "value": 1,
@@ -19790,6 +20054,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "A glass of wine after supper",
      "source": "rachmaninoff-pamyati"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Lunch, a free hour and a walk"
     },
     "coffee": {
      "value": 1,
@@ -20503,6 +20771,10 @@ window.RITUALS = {
      "detail": "Wrote standing, at a computer and a lectern",
      "source": "roth-italie"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "An hour for lunch"
+    },
     "every_day": {
      "value": 1,
      "detail": null
@@ -20668,6 +20940,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "Only a short lunch"
     },
     "coffee": {
      "value": 1,
@@ -20900,6 +21176,11 @@ window.RITUALS = {
      "detail": "Wrote at a desk",
      "source": "sand-thomas"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Dinner, walk and games between afternoon and night work",
+     "source": "sand-thomas"
+    },
     "chores": {
      "value": 1,
      "detail": "Loved to sew and to look after children",
@@ -21021,6 +21302,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From noon to 15:30"
     },
     "coffee": {
      "value": 1,
@@ -21368,6 +21653,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -21403,6 +21689,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "coffee": {
      "value": 1,
@@ -21597,6 +21887,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "Ate a ham sandwich in the studio"
     },
     "chores": {
      "value": 1,
@@ -21834,6 +22128,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch in the morning"
     },
     "coffee": {
      "value": 1,
@@ -22135,6 +22433,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "Notes during an hour awake at night"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Afternoons off"
+    },
     "coffee": {
      "value": 1,
      "detail": "Made automatically by the stove timer"
@@ -22369,6 +22671,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch"
     },
     "chores": {
      "value": 1,
@@ -22693,6 +22999,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -22972,6 +23279,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -23016,6 +23324,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "At the desk in his study",
      "source": "strauss-rs-memoirs"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From 13:00 to 15:00"
     },
     "coffee": {
      "value": 1,
@@ -23277,6 +23589,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "One stretch of four hours"
+    },
     "chores": {
      "value": 1,
      "detail": null
@@ -23466,6 +23782,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "Insomnia during the work on his First Symphony",
      "source": "tchaikovsky-modeste"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "From noon to 17:00"
     },
     "coffee": {
      "value": 1,
@@ -24091,6 +24411,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -24301,6 +24622,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "break_60",
     "long_break",
     "social_break",
     "nap",
@@ -24598,6 +24920,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked in a studio, office or library"
+    },
+    "break_60": {
+     "value": 0,
+     "detail": "Skipped lunch"
     },
     "coffee": {
      "value": 1,
@@ -24919,6 +25245,10 @@ window.RITUALS = {
      "detail": "Painted outdoors",
      "source": "vangogh-letters"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "Hardly stopped to eat"
+    },
     "coffee": {
      "value": 1,
      "detail": "Needed his pipe and coffee in peace to work",
@@ -25059,6 +25389,10 @@ window.RITUALS = {
     "bed": {
      "value": 1,
      "detail": "Spent the morning reading and dictating in bed"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "A carriage ride around the estate from 14:00 to 16:00"
     },
     "coffee": {
      "value": 1,
@@ -25327,6 +25661,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "Shopping before going to the office"
+    },
     "early_riser": {
      "value": 0,
      "detail": "Up at 7:30, waking without an alarm",
@@ -25516,6 +25854,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 0,
+     "detail": "Ate lunch at his desk"
+    },
     "goes_out": {
      "value": 1,
      "detail": null
@@ -25655,6 +25997,10 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "Lunch, a walk, a soap opera and tea"
     },
     "early_riser": {
      "value": 0,
@@ -25898,6 +26244,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "break_60": {
+     "value": 1,
+     "detail": "From the afternoon until midnight"
+    },
     "coffee": {
      "value": 1,
      "detail": "In large amounts before writing"
@@ -26075,6 +26425,10 @@ window.RITUALS = {
     "bad_sleep": {
      "value": 1,
      "detail": null
+    },
+    "break_60": {
+     "value": 1,
+     "detail": "A nap after his early work"
     },
     "early_riser": {
      "value": 1,
@@ -26554,6 +26908,10 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Kept regular hours because he wrote so slowly: five or six good lines were a full day.",
    "facts": {
+    "break_60": {
+     "value": 1,
+     "detail": "From 14:00 until after 17:00"
+    },
     "every_day": {
      "value": 1,
      "detail": null

@@ -74,7 +74,7 @@ def missing(fact, routines, counts):
                     return False
         if fact == "night_worker" and any(b["activity"] == "creative" and b["end"] - b["start"] >= 90 and (b["end"] > 1320 or b["start"] < 180) for b in blocks):
             return False
-        if fact == "long_break" and any(y - x - length[x] >= 120 for x, y in zip(work, work[1:])):
+        if fact in ("long_break", "break_60") and any(y - x - length[x] >= (120 if fact == "long_break" else 60) for x, y in zip(work, work[1:])):
             return False
         if fact in ("family", "friends") and any(b["company"] == fact for b in blocks):
             return False
@@ -168,6 +168,8 @@ def main():
         lunch90, lunch120 = (p["facts"].get(h, {}).get("value") for h in ("lunch_90", "lunch_120"))
         if lunch120 == 1 and lunch90 == 0:
             errors.append(f"{name}: a lunch of 2 h or more is also one of 1.5 h or more")
+        if p["facts"].get("long_break", {}).get("value") == 1 and p["facts"].get("break_60", {}).get("value") == 0:
+            errors.append(f"{name}: a break of 2 h or more is also one of 1 h or more")
         p["assumed"] = [f["id"] for f in fact_types if f["timetableShows"] and f["id"] not in p["facts"] and missing(f["id"], p["routines"], counts)]
         people.append(p)
 
