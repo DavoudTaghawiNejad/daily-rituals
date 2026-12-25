@@ -86,6 +86,14 @@ function draw() {
     (habits.length > 1 ? ` <span class="tally"><i></i>${habits.length === 2 ? 'Both' : `All ${habits.length}`}: ${all}</span>` : '');
   // Out of everyone for whom all selected habits are known, whether or not the others are on show.
   const sure = here.length - silent.length;
+  /* A bar per selected habit with the share of people who match it, and one for all of them together.
+     Shares are of the people whose answers are known; the numbers themselves appear on hovering. */
+  const bars = habits.map(id => ({ cls: picked.get(id) === 0 ? 'neg' : '', k: colour(id), name: label(id), n: here.filter(p => fits(p, id)).length, of: known(here, id).length }));
+  if (habits.length > 1) bars.push({ cls: 'all', k: '', name: habits.length === 2 ? 'Both' : `All ${habits.length}`, n: all, of: sure });
+  $('chart').hidden = !bars.length;
+  $('chart').setAttribute('aria-label', bars.map(b => `${b.name}: ${share(b.n, b.of)}, ${b.n} of ${b.of}`).join('; '));
+  $('chart').innerHTML = bars.map(b => `<div class="${b.cls}" style="--k:${b.k};--p:${b.of ? b.n / b.of : 0}" data-tip="${esc(`<strong>${esc(b.name)}</strong>${b.n} of ${b.of} people whose ${b.cls === 'all' ? 'answers are' : 'answer is'} known`)}">` +
+    `<b>${b.of ? Math.round(b.n / b.of * 100) + ' %' : '–'}</b><span class="track"><span class="bar"></span></span><small>${esc(b.name)}</small></div>`).join('');
   $('result').hidden = habits.length < 2;
   $('result').innerHTML = habits.length < 2 ? '' : `<strong>${all} of ${sure}</strong> people${silent.length ? ' with known answers' : ''} match ${habits.length === 2 ? 'both' : `all ${habits.length}`}${sure ? ` (${share(all, sure)})` : ''}: ${esc(habits.map(id => label(id).toLowerCase()).join(' + '))}.`;
   $('unknown').hidden = !silent.length;
@@ -123,14 +131,18 @@ function say(a) {
     const f = p.facts[o.id];
     return `<em>${swatch(o.id)}${esc(o.label)}: ${!f ? (p.assumed.includes(o.id) ? 'no, it is not in the timetable' : '? Not known') : (f.value ? 'yes' : 'no') + (f.detail ? `. ${esc(f.detail)}` : '') + (f.source && D.sources[f.source] ? ` (${esc(D.sources[f.source].title)})` : '')}</em>`;
   });
-  tip.innerHTML = `<strong>${esc(p.name)}</strong>${esc(p.profession)}, ${p.died ? `${p.born}–${p.died}` : `born ${p.born}`}${lines.join('')}`;
+  place(a, `<strong>${esc(p.name)}</strong>${esc(p.profession)}, ${p.died ? `${p.born}–${p.died}` : `born ${p.born}`}${lines.join('')}`);
+}
+function place(a, html) {
+  tip.innerHTML = html;
   tip.hidden = false;
   const r = a.getBoundingClientRect(), t = tip.getBoundingClientRect();
   tip.style.left = Math.min(Math.max(8, r.left + r.width / 2 - t.width / 2), innerWidth - t.width - 8) + 'px';
   tip.style.top = (r.bottom + 8 + t.height < innerHeight ? r.bottom + 8 : Math.max(8, r.top - t.height - 8)) + 'px';
 }
 for (const ev of ['pointerover', 'focusin']) document.addEventListener(ev, e => {
-  const a = e.target.closest?.('.squares a'); if (a) say(a); else hide();
+  const a = e.target.closest?.('.squares a'), c = e.target.closest?.('.chart [data-tip]');
+  if (a) say(a); else if (c) place(c, c.dataset.tip); else hide();
 });
 addEventListener('scroll', hide, { passive: true });
 addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
