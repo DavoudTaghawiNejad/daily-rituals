@@ -259,3 +259,15 @@ gould-glenn	away	Database says he worked at home, but recordings and radio editi
 faulkner	reading	Assumed no, but Rowan Oak notes his bedside bookshelf of biographies and mysteries ‘reflect his varied reading interests’ (https://rowanoak.com/about/the-house); not direct evidence of daily reading, so not added
 faulkner	away	Rowan Oak says he often wrote in the kitchen in winter and typed on the patio (https://rowanoak.com/about/the-house); consistent with the existing no, could be added as detail
 gould-glenn	alone	Not added: working with the engineer Lorne Tulk concerns his radio documentaries, not his main work at the piano.
+voltaire	early_riser	Tallentyre (Ferney chapter, 1758–1778) says he usually stayed in bed until 11:00 or later, reading and dictating; the database yes rests only on an estimate from his hours of work. Being awake in bed is not ruled out, but the estimate looks weak: https://www.gutenberg.org/ebooks/56476
+voltaire	tobacco	The only mention is a snuff-box taken from him at his Frankfurt arrest in 1753 (Tallentyre). Owning one is not enough for a yes
+trollope	alone	He wrote in railway carriages and in the drawing-room of the Athenaeum Club with other people around (Autobiography; Escott ch. VI). At home at 5:30 he was probably alone, but no source says so. Unclear which counts for the main period
+trollope	nap	Escott ch. VI: on a train he said he always slept when travelling. Only about journeys, so left open: https://archive.org/details/anthonytrollopeh00escouoft
+balzac	drugs	Sandars: wrote Les Paysans (1844) with his head in opium because of neuralgia. One illness and one book, so not added
+balzac	away	He regularly withdrew to Saché (Hanska letters, Floyd) to meditate and write serious works. The database says he worked at home; Saché may count as a repeated working place. Worth checking
+flaubert	coffee	A letter quoted on Wikisource (Gustave Flaubert d’après ses lettres) says he kept going on coffee and cold water during eight days of overwork. Only one stretch, so not added: https://fr.wikisource.org/wiki/Gustave_Flaubert_d%E2%80%99apr%C3%A8s_ses_lettres
+nabokov	night_worker	The TIME 1969 cover story (page 6 of 10) says that in the Berlin years he wrote mostly at night, sometimes in the bathroom. The database says no, from the Montreux routine. The periods differ: https://content.time.com/time/subscriber/article/0,33009,900890-1,00.html
+nabokov	friends	The TIME 1969 box (page 2 of 3) mentions a few friends such as James Mason, and visiting scholars, publishers and producers. The database assumes no; it may be yes, but the box gives no regular habit
+nabokov	source	The content.time.com pages used are marked isPaid in their metadata but served the full text without any login. Please check this is acceptable under the no-paywall rule
+balzac	bed	Not added: Sandars describes him at a square table, but that does not say he never worked in bed.
+flaubert	chores	Not added: teaching his niece history and geography after lunch is time with family, not chores; it may support family = yes.

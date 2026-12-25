@@ -748,6 +748,10 @@ window.RITUALS = {
    "title": "PBS American Masters, Eleanor Turnbull Pope Interview #2",
    "url": "https://www.pbs.org/wnet/americanmasters/archive/interview/eleanor-turnbull-pope-interview-2/"
   },
+  "flaubert-commanville": {
+   "title": "Caroline Commanville, Souvenirs intimes, in Gustave Flaubert, Correspondance, première série (1896)",
+   "url": "https://archive.org/details/correspondan01flau"
+  },
   "franklin-autobiography": {
    "title": "Benjamin Franklin, Autobiography of Benjamin Franklin",
    "url": "https://www.gutenberg.org/ebooks/20203"
@@ -1188,6 +1192,10 @@ window.RITUALS = {
    "title": "UNIQLO LifeWear Magazine, Haruki Murakami (spring/summer 2021)",
    "url": "https://www.uniqlo.com/uk/en/contents/lifewear-magazine/archives/21ss/haruki-murakami/"
   },
+  "nabokov-time-box": {
+   "title": "TIME, Books: I Have Never Seen a More Lucid, More Lonely, Better Balanced Mad Mind Than Mine: Nabokov (23 May 1969)",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,900891,00.html"
+  },
   "oates-achievement": {
    "title": "Academy of Achievement, Joyce Carol Oates",
    "url": "https://achievement.org/achiever/joyce-carol-oates/"
@@ -1499,6 +1507,10 @@ window.RITUALS = {
   "trollope-autobiography": {
    "title": "Anthony Trollope, An Autobiography",
    "url": "https://www.gutenberg.org/ebooks/5978"
+  },
+  "trollope-escott": {
+   "title": "T. H. S. Escott, Anthony Trollope: His Work, Associates and Literary Originals (1913)",
+   "url": "https://archive.org/details/anthonytrollopeh00escouoft"
   },
   "twain-art-of-manliness": {
    "title": "The Art of Manliness, The Pocket Notebooks of 20 Famous Men",
@@ -3981,6 +3993,11 @@ window.RITUALS = {
      "detail": "A glass or two of Vouvray with dinner",
      "source": "balzac-sandars"
     },
+    "alone": {
+     "value": 1,
+     "detail": "Wrote in the silence of the night, in solitude",
+     "source": "balzac-sandars"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": "Spells of insomnia while he worked",
@@ -4030,6 +4047,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Got up at 1:00 to write"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Curtained room, a secret hiding place, a password",
+     "source": "balzac-sandars"
     },
     "social_break": {
      "value": 0,
@@ -9305,6 +9327,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "friends": {
+     "value": 1,
+     "detail": "Louis Bouilhet each Sunday, staying until Monday",
+     "source": "flaubert-commanville"
+    },
     "household": {
      "value": 1,
      "detail": "Lived in his mother’s house, with servants"
@@ -9476,8 +9503,7 @@ window.RITUALS = {
     "screen",
     "goes_out",
     "exercise",
-    "chores",
-    "friends"
+    "chores"
    ]
   },
   {
@@ -17696,6 +17722,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "As a young man"
     },
+    "drugs": {
+     "value": 0,
+     "detail": "Avoided sleeping pills despite insomnia",
+     "source": "nabokov-time-box"
+    },
     "early_bed": {
      "value": 0,
      "detail": null
@@ -17712,6 +17743,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "Véra handled all business; a cook in the hotel flat",
+     "source": "nabokov-time-box"
+    },
     "late_bed": {
      "value": 1,
      "detail": null
@@ -17727,6 +17763,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "No work after dinner"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Kept index cards under his pillow for the night",
+     "source": "nabokov-time-box"
     },
     "quiet": {
      "value": 1,
@@ -24078,6 +24119,26 @@ window.RITUALS = {
      "value": 1,
      "detail": "At his desk at 5:30"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "Worked on Sundays too, during the Post Office years",
+     "source": "trollope-autobiography"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Rode to hounds for over thirty years",
+     "source": "trollope-autobiography"
+    },
+    "family": {
+     "value": 1,
+     "detail": "Family breakfast after the writing and a ride",
+     "source": "trollope-escott"
+    },
+    "goes_out": {
+     "value": 1,
+     "detail": "A rubber of cards at the Garrick most afternoons",
+     "source": "trollope-escott"
+    },
     "household": {
      "value": 1,
      "detail": "A groom was paid to wake him and bring coffee"
@@ -24180,12 +24241,9 @@ window.RITUALS = {
     "letters",
     "music",
     "screen",
-    "goes_out",
     "walk",
-    "exercise",
     "bath",
     "chores",
-    "family",
     "friends"
    ]
   },
@@ -24655,6 +24713,11 @@ window.RITUALS = {
    "field": "Philosophy",
    "summary": "Dictated from bed all morning and often kept working deep into the night.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "A little burgundy, at Ferney",
+     "source": "voltaire-tallentyre"
+    },
     "alone": {
      "value": 0,
      "detail": "Dictated to a secretary"
@@ -24703,6 +24766,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "Dictated deep into the night"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Allowed no interruptions during morning or afternoon work",
+     "source": "voltaire-tallentyre"
     },
     "reading": {
      "value": 1,
