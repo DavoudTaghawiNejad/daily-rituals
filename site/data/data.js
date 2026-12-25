@@ -424,6 +424,10 @@ window.RITUALS = {
    "title": "The Letters of Jane Austen",
    "url": "https://www.gutenberg.org/ebooks/42078"
   },
+  "balthus-lalibre": {
+   "title": "La Libre Belgique, La Comtesse Balthus et l’atelier du peintre",
+   "url": "https://www.lalibre.be/culture/arts/2023/02/27/la-comtesse-balthus-et-latelier-du-peintre-UNUGELVGKNBGTPH3BTA5Z5IMPQ/"
+  },
   "balzac-floyd": {
    "title": "Juanita Helm Floyd, Women in the Life of Balzac",
    "url": "https://www.gutenberg.org/ebooks/3164"
@@ -483,6 +487,14 @@ window.RITUALS = {
   "bell-mackenzie": {
    "title": "Catherine Mackenzie, Alexander Graham Bell: The Man Who Contracted Space (1928)",
    "url": "https://archive.org/details/bwb_T5-DGI-613"
+  },
+  "bergman-nice-artsdesk": {
+   "title": "The Arts Desk, David Nice, theartsdesk in Fårö: Bergman’s Swedish Dream Island",
+   "url": "https://theartsdesk.com/film/theartsdesk-faro-bergmans-swedish-dream-island"
+  },
+  "bergman-wmag": {
+   "title": "W Magazine, The Private World of Ingmar Bergman",
+   "url": "https://www.wmagazine.com/story/ingmar-bergman"
   },
   "boswell-boswelliana": {
    "title": "Boswelliana, with a memoir by Charles Rogers",
@@ -820,6 +832,10 @@ window.RITUALS = {
    "title": "Thomas De Quincey, The Last Days of Immanuel Kant",
    "url": "https://www.gutenberg.org/ebooks/6147"
   },
+  "kierkegaard-ree-lrb": {
+   "title": "London Review of Books, Jonathan Rée, Dancing in the Service of Thought",
+   "url": "https://www.lrb.co.uk/the-paper/v27/n15/jonathan-ree/dancing-in-the-service-of-thought"
+  },
   "king-freshair": {
    "title": "NPR Fresh Air, Stephen King: The Craft of Writing Horror Stories",
    "url": "https://www.hawaiipublicradio.org/2010-07-02/stephen-king-the-craft-of-writing-horror-stories"
@@ -871,6 +887,22 @@ window.RITUALS = {
   "marx-lafargue": {
    "title": "Paul Lafargue, Reminiscences of Marx",
    "url": "https://www.marxists.org/archive/lafargue/1890/xx/marx.htm"
+  },
+  "matisse-campbell-lrb": {
+   "title": "London Review of Books, Peter Campbell, The Misery of Not Painting like Others",
+   "url": "https://www.lrb.co.uk/the-paper/v22/n08/peter-campbell/the-misery-of-not-painting-like-others"
+  },
+  "matisse-marlowe-irishtimes": {
+   "title": "The Irish Times, Lara Marlowe, Seeing the light: what Henri Matisse discovered in Provence",
+   "url": "https://www.irishtimes.com/culture/seeing-the-light-what-henri-matisse-discovered-in-provence-1.1508240"
+  },
+  "matisse-pompidou-violoniste": {
+   "title": "Centre Pompidou, Henri Matisse, Le Violoniste à la fenêtre",
+   "url": "https://www.centrepompidou.fr/fr/ressources/oeuvre/nQzgd9Q"
+  },
+  "matisse-watt-bjgp": {
+   "title": "The British Journal of General Practice, Graham Watt, Lydia Delectorskaya",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2913753/"
   },
   "maugham-bu": {
    "title": "Howard Gotlieb Archival Research Center, Inventory of the Rothschild-Maugham Collection",
@@ -1187,6 +1219,18 @@ window.RITUALS = {
   "strauss-time": {
    "title": "Time, Music: Ein Heldenleben (obituary, 19 September 1949)",
    "url": "https://time.com/archive/6603042/music-ein-heldenleben"
+  },
+  "stravinsky-dialogues": {
+   "title": "Igor Stravinsky and Robert Craft, Dialogues and a Diary (1963)",
+   "url": "https://archive.org/details/dialoguesanddiar00stra"
+  },
+  "stravinsky-driver-lrb": {
+   "title": "London Review of Books, Paul Driver, Touching the Music",
+   "url": "https://www.lrb.co.uk/the-paper/v18/n01/paul-driver/touching-the-music"
+  },
+  "stravinsky-greenberg": {
+   "title": "Robert Greenberg, Music History Monday: Defying the Odds",
+   "url": "https://robertgreenbergmusic.com/music-history-monday-defying-the-odds/"
   },
   "tchaikovsky-modeste": {
    "title": "Modeste Tchaikovsky, The Life and Letters of Peter Ilich Tchaikovsky",
@@ -3432,6 +3476,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked in a studio, office or library"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "To the studio daily at Rossinière",
+     "source": "balthus-lalibre"
+    },
     "family": {
      "value": 1,
      "detail": null
@@ -4913,6 +4962,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "Ingrid: dinner at 18:00, calls and typing",
+     "source": "bergman-wmag"
+    },
     "letters": {
      "value": 1,
      "detail": null
@@ -4936,6 +4990,16 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Finished writing at 15:00"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Night thoughts jotted on the bedside table",
+     "source": "bergman-wmag"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Desk under a small high window, keep-out signs",
+     "source": "bergman-nice-artsdesk"
     },
     "reading": {
      "value": 1,
@@ -13343,6 +13407,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "A long walk at noon"
     },
+    "tobacco": {
+     "value": 1,
+     "detail": "Cigars among his yearly expenses",
+     "source": "kierkegaard-ree-lrb"
+    },
     "walk": {
      "value": 1,
      "detail": "A long walk at noon, where he had his best ideas"
@@ -15062,17 +15131,52 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at home"
     },
+    "bad_sleep": {
+     "value": 1,
+     "detail": "Anxious insomniac, plagued by inner tension",
+     "source": "matisse-campbell-lrb"
+    },
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "early_bed": {
+     "value": 1,
+     "detail": "In bed at 22:00",
+     "source": "matisse-marlowe-irishtimes"
+    },
+    "early_riser": {
+     "value": 1,
+     "detail": "Up at 6:00 to use all the daylight",
+     "source": "matisse-marlowe-irishtimes"
     },
     "every_day": {
      "value": 1,
      "detail": null
     },
+    "household": {
+     "value": 1,
+     "detail": "Lydia Delectorskaya ran the house from the 1930s",
+     "source": "matisse-watt-bjgp"
+    },
+    "late_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "matisse-marlowe-irishtimes"
+    },
+    "late_riser": {
+     "value": 0,
+     "detail": null,
+     "source": "matisse-marlowe-irishtimes"
+    },
     "long_break": {
      "value": 1,
      "detail": "Two hours for lunch and a nap"
+    },
+    "music": {
+     "value": 1,
+     "detail": "An hour of violin before painting, until 1920",
+     "source": "matisse-pompidou-violoniste"
     },
     "nap": {
      "value": 1,
@@ -15168,7 +15272,6 @@ window.RITUALS = {
     "reading",
     "newspaper",
     "letters",
-    "music",
     "screen",
     "goes_out",
     "walk",
@@ -21866,13 +21969,28 @@ window.RITUALS = {
    "field": "Music",
    "summary": "Composed from nine to one with the windows shut, and stood on his head when stuck.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Scotch or gin before dinner, then wine",
+     "source": "stravinsky-driver-lrb"
+    },
     "alone": {
      "value": 1,
      "detail": "Had to be sure nobody could hear him"
     },
+    "bed": {
+     "value": 0,
+     "detail": "Composed only at the piano",
+     "source": "stravinsky-dialogues"
+    },
     "early_riser": {
      "value": 0,
      "detail": "Up at about 8:00"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "Composed daily at fixed hours",
+     "source": "stravinsky-dialogues"
     },
     "exercise": {
      "value": 1,
@@ -21889,6 +22007,11 @@ window.RITUALS = {
     "quiet": {
      "value": 1,
      "detail": null
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Heavy smoker from his teens until 1956",
+     "source": "stravinsky-greenberg"
     }
    },
    "routines": [
