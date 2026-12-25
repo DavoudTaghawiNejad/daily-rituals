@@ -132,7 +132,7 @@ window.RITUALS = {
    "negative": "No lunch of 1.5 h or more",
    "group": "Rhythm",
    "definition": "A midday meal lasting an hour and a half or more",
-   "timetableShows": 0
+   "timetableShows": 1
   },
   {
    "id": "lunch_120",
@@ -140,7 +140,7 @@ window.RITUALS = {
    "negative": "No lunch of 2 h or more",
    "group": "Rhythm",
    "definition": "A midday meal lasting two hours or more",
-   "timetableShows": 0
+   "timetableShows": 1
   },
   {
    "id": "social_break",
@@ -2077,6 +2077,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -2840,6 +2842,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -3201,6 +3205,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -3363,6 +3369,8 @@ window.RITUALS = {
     "night_worker",
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "newspaper",
@@ -3748,6 +3756,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "reading",
@@ -3932,6 +3942,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -4108,6 +4120,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -4294,6 +4308,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "day_job",
     "reading",
     "newspaper",
@@ -4431,6 +4447,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -4561,6 +4579,8 @@ window.RITUALS = {
     "night_worker",
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -4780,6 +4800,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -5135,6 +5157,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "letters",
@@ -5304,6 +5328,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "reading",
@@ -5470,6 +5496,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "newspaper",
@@ -5846,6 +5874,8 @@ window.RITUALS = {
     "night_worker",
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -6084,6 +6114,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -6429,6 +6461,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "day_job",
     "reading",
     "newspaper",
@@ -6584,6 +6618,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -6817,6 +6853,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -6959,6 +6997,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "newspaper",
@@ -7272,6 +7312,8 @@ window.RITUALS = {
    "assumed": [
     "early_bed",
     "late_bed",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "screen",
@@ -7425,6 +7467,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -7605,6 +7649,7 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -8094,6 +8139,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "walk",
@@ -8244,6 +8291,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -8497,6 +8546,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "reading",
     "screen",
     "goes_out",
@@ -8679,6 +8730,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "reading",
     "letters",
@@ -8973,6 +9026,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -9227,6 +9282,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "reading",
     "newspaper",
@@ -9774,6 +9831,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -10297,6 +10356,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "music",
     "screen",
@@ -10497,6 +10558,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "reading",
@@ -10692,6 +10755,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -11028,6 +11093,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -11223,6 +11290,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -11374,6 +11443,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "early_bed",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "reading",
     "newspaper",
@@ -12277,6 +12348,8 @@ window.RITUALS = {
     "night_worker",
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -12464,6 +12537,8 @@ window.RITUALS = {
    "assumed": [
     "late_riser",
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "reading",
@@ -12559,6 +12634,10 @@ window.RITUALS = {
     "long_break": {
      "value": 1,
      "detail": "Lunch, a walk and visits"
+    },
+    "lunch_90": {
+     "value": 1,
+     "detail": "Lunch with many guests, about 90 minutes"
     },
     "night_worker": {
      "value": 0,
@@ -12683,6 +12762,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -12859,6 +12939,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -13141,6 +13223,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -13490,6 +13574,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -13846,6 +13932,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "reading",
@@ -14060,6 +14148,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "reading",
@@ -14138,6 +14228,10 @@ window.RITUALS = {
     "long_break": {
      "value": 1,
      "detail": "Lunch, his walk and hours with a friend"
+    },
+    "lunch_120": {
+     "value": 1,
+     "detail": "A long lunch with guests, until about 15:00"
     },
     "lunch_90": {
      "value": 1,
@@ -14422,6 +14516,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -14608,6 +14704,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "day_job",
     "newspaper",
     "goes_out",
@@ -14900,6 +14998,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -14973,6 +15073,10 @@ window.RITUALS = {
     "long_break": {
      "value": 1,
      "detail": "Lunch and a long nap"
+    },
+    "lunch_90": {
+     "value": 1,
+     "detail": "Lunch, brandy, smoking and coffee, about 90 minutes"
     },
     "nap": {
      "value": 1,
@@ -15101,6 +15205,7 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_120",
     "day_job",
     "reading",
     "newspaper",
@@ -15385,6 +15490,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "newspaper",
@@ -15666,6 +15773,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "newspaper",
     "letters",
@@ -15912,6 +16021,8 @@ window.RITUALS = {
    "assumed": [
     "late_riser",
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "screen",
@@ -16078,6 +16189,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "letters",
     "music",
@@ -16246,6 +16359,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "reading",
@@ -16727,6 +16842,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -16907,6 +17024,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "reading",
@@ -17263,6 +17382,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -17466,6 +17587,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "day_job",
     "newspaper",
     "screen",
@@ -17586,6 +17709,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "reading",
@@ -17882,6 +18007,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "reading",
@@ -18140,6 +18267,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "newspaper",
@@ -18392,6 +18521,8 @@ window.RITUALS = {
    "assumed": [
     "late_riser",
     "break_60",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "letters",
@@ -18555,6 +18686,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -18768,6 +18901,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "newspaper",
@@ -18949,6 +19084,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -19091,6 +19228,8 @@ window.RITUALS = {
    "assumed": [
     "late_riser",
     "break_60",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "reading",
     "newspaper",
@@ -19383,6 +19522,8 @@ window.RITUALS = {
     "night_worker",
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -19567,6 +19708,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -19782,6 +19925,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "reading",
@@ -20028,6 +20173,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -20410,6 +20557,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -20654,6 +20803,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -21655,6 +21806,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -21852,6 +22005,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "reading",
     "letters",
@@ -22314,6 +22469,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "day_job",
     "reading",
     "newspaper",
@@ -22634,6 +22791,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "screen",
     "goes_out",
@@ -22785,6 +22944,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "newspaper",
@@ -23001,6 +23162,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -23160,6 +23323,8 @@ window.RITUALS = {
    "assumed": [
     "night_worker",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "newspaper",
@@ -23281,6 +23446,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -23547,6 +23714,8 @@ window.RITUALS = {
    "assumed": [
     "late_riser",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -23743,6 +23912,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "newspaper",
@@ -24014,6 +24185,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "screen",
@@ -24227,6 +24400,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -24413,6 +24588,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -24624,6 +24801,8 @@ window.RITUALS = {
    "assumed": [
     "break_60",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -24878,6 +25057,8 @@ window.RITUALS = {
    "assumed": [
     "night_worker",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "reading",
@@ -25211,6 +25392,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -25349,6 +25532,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -25528,6 +25713,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "newspaper",
@@ -25821,6 +26008,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -25958,6 +26147,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -26216,6 +26407,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "late_riser",
+    "lunch_90",
+    "lunch_120",
     "day_job",
     "music",
     "goes_out",
@@ -26563,6 +26756,8 @@ window.RITUALS = {
    ],
    "assumed": [
     "night_worker",
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "day_job",
     "reading",
@@ -26701,6 +26896,8 @@ window.RITUALS = {
    "assumed": [
     "night_worker",
     "long_break",
+    "lunch_90",
+    "lunch_120",
     "nap",
     "day_job",
     "reading",
@@ -26888,6 +27085,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",
@@ -27061,6 +27260,8 @@ window.RITUALS = {
     }
    ],
    "assumed": [
+    "lunch_90",
+    "lunch_120",
     "social_break",
     "nap",
     "day_job",

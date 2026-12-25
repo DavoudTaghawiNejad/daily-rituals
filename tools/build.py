@@ -76,6 +76,18 @@ def missing(fact, routines, counts):
             return False
         if fact in ("long_break", "break_60") and any(y - x - length[x] >= (120 if fact == "long_break" else 60) for x, y in zip(work, work[1:])):
             return False
+        if fact in ("lunch_90", "lunch_120"):
+            # Lunch is a meal that begins between 10:30 and 15:00. Estimated lengths count, like the rest of the timetable.
+            # The timetable only says no if it covers 12:00 to 14:00 and its lunch, or else any vague time then, is shorter.
+            covered = {m for b in blocks for m in range(b["start"], b["end"]) for m in (m % DAY,)}
+            if not all(m in covered for m in range(720, 840)):
+                return False
+            need = 90 if fact == "lunch_90" else 120
+            meals = [b for b in blocks if 630 <= b["start"] % DAY < 900 and b["activity"] == "meal"]
+            # The lunch decides it; without one, time left vague at midday could hide a long lunch.
+            if any(b["end"] - b["start"] >= need for b in meals or
+                   [b for b in blocks if 630 <= b["start"] % DAY < 900 and b["activity"] == "nonwork"]):
+                return False
         if fact in ("family", "friends") and any(b["company"] == fact for b in blocks):
             return False
         if fact == "social_break" and work:
