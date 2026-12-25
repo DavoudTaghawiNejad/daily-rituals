@@ -100,8 +100,10 @@ function draw() {
   if (habits.length > 1) bars.push({ cls: 'all', k: '', name: together, n: all, of: sure });
   $('chart').hidden = !bars.length;
   $('chart').setAttribute('aria-label', bars.map(b => `${b.name}: ${share(b.n, b.of)}, ${b.n} of ${b.of}`).join('; '));
-  $('chart').innerHTML = bars.map(b => `<div class="${b.cls}" style="--k:${b.k};--p:${b.of ? b.n / b.of : 0}" data-tip="${esc(`<strong>${esc(b.name)}</strong>${b.n} of ${b.of} people whose ${b.cls === 'all' ? 'answers are' : 'answer is'} known`)}">` +
-    `<b>${b.of ? Math.round(b.n / b.of * 100) + ' %' : '–'}</b><span class="track"><span class="bar"></span></span><small>${esc(b.name)}</small></div>`).join('');
+  $('chart').innerHTML = !bars.length ? '' : `<h2>How many match</h2><p class="bc-sub">Percentages are out of the people shown whose answer is known, so each column has its own total. Point at a column for the numbers.</p>` +
+    `<div class="bc-plot" style="--n:${bars.length}"><div class="bc-y" aria-hidden="true">${[1, .5, 0].map(y => `<span style="--y:${y}">${y * 100} %</span>`).join('')}</div>` +
+    bars.map(b => `<div class="bc-col ${b.cls}" tabindex="0" style="--k:${b.k};--p:${b.of ? b.n / b.of : 0}" data-tip="${esc(`<strong>${esc(b.name)}</strong>${b.n} of ${b.of} people whose ${b.cls === 'all' ? 'answers decide it' : 'answer is known'}`)}">` +
+      `<div class="bc-track"><span class="bc-bar"><b>${b.of ? Math.round(b.n / b.of * 100) + ' %' : '–'}</b></span></div><span class="bc-name">${esc(b.name)}</span></div>`).join('') + '</div>';
   $('result').hidden = habits.length < 2;
   // Out of everyone for whom the known answers decide it, whether or not they are on show.
   $('result').innerHTML = habits.length < 2 ? '' : `<strong>${all} of ${sure}</strong> people for whom it is known match ${mode === 'and' ? (habits.length === 2 ? 'both' : `all ${habits.length}`) : (habits.length === 2 ? 'at least one of the two' : `at least one of the ${habits.length}`)}${sure ? ` (${share(all, sure)})` : ''}: ${esc(habits.map(id => label(id).toLowerCase()).join(mode === 'and' ? ' + ' : ' or '))}.`;

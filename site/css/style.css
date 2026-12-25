@@ -20,15 +20,26 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .pages a:hover{border-color:var(--soft)}.pages a[aria-current]{border-color:var(--ink);font-weight:650}
 .habits{padding-top:26px}
 .last-who{border-bottom:1px solid var(--soft);padding-bottom:16px;margin-bottom:16px}
-.chart{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end;margin:18px 0 4px}
-.chart>div{width:88px;display:flex;flex-direction:column;align-items:center;text-align:center;cursor:default}
-.chart b{font-size:18px;font-weight:700;line-height:1.2;margin-bottom:4px}
-.chart .track{height:110px;width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line)}
-.chart .bar{width:46px;height:calc(var(--p)*100%);min-height:2px;background:var(--k)}
-.chart .neg .bar{box-sizing:border-box;border:2px dashed var(--not);background:var(--not-fill)}
-.chart .all .bar{background:var(--ink)}
-.chart small{font-size:13px;line-height:1.2;margin-top:6px;color:var(--soft);overflow-wrap:anywhere}
-.chart>div:hover .bar{outline:3px solid var(--creative)}
+/* The chart above the squares: one column per selected habit, and one for them together. */
+.chart{margin:20px 0 6px;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:16px 20px 12px;width:max-content;max-width:100%;box-sizing:border-box}
+.chart[hidden]{display:none}
+.chart h2{margin:0;font-size:17px;font-weight:700;line-height:1.3}
+.chart .bc-sub{margin:2px 0 10px;max-width:62ch;color:var(--soft);font-size:14px;line-height:1.35}
+.bc-plot{display:grid;grid-template-columns:50px repeat(var(--n),minmax(76px,116px));overflow-x:auto;padding-bottom:4px}
+.bc-y{position:relative;height:176px}
+.bc-y span{position:absolute;right:8px;bottom:calc(var(--y) * 150px - .6em);font-size:12px;line-height:1.2;color:var(--soft);white-space:nowrap}
+.bc-col{position:relative;display:grid;grid-template-rows:176px auto;justify-items:center;align-content:start;cursor:default;outline:none}
+.bc-track{width:100%;height:176px;display:flex;align-items:flex-end;justify-content:center;box-sizing:border-box;border-bottom:1px solid var(--ink);
+  background:repeating-linear-gradient(to top,var(--line) 0 1px,transparent 1px 37.5px) bottom/100% 151px no-repeat}
+.bc-bar{position:relative;box-sizing:border-box;width:32px;height:calc(var(--p) * 150px);min-height:2px;background:var(--k);border-radius:4px 4px 0 0;transition:height .25s}
+.bc-bar b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:5px;font-size:16px;font-weight:700;line-height:1;white-space:nowrap;color:var(--ink)}
+.neg .bc-bar{border:2px dashed var(--not);border-bottom:0;background:var(--not-fill)}
+.all .bc-bar{background:var(--ink)}
+.bc-col.all{margin-left:16px}
+.bc-col.all::before{content:"";position:absolute;left:-9px;top:14px;height:162px;border-left:1px dashed var(--soft)}
+.bc-col .bc-name{margin-top:8px;padding-inline:4px;font-size:13px;line-height:1.25;text-align:center;color:var(--ink);overflow-wrap:break-word;hyphens:auto}
+.bc-col.all .bc-name{font-weight:700}
+.bc-col:hover .bc-bar,.bc-col:focus-visible .bc-bar{outline:2px solid var(--ink);outline-offset:2px}
 .squares{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .squares a{width:76px;height:76px;padding:7px;display:flex;align-items:flex-end;background:var(--ink);color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;font-stretch:76%;line-height:1.1;overflow-wrap:anywhere;transition:background-color .2s,color .2s}
 .squares a{position:relative}
@@ -177,7 +188,7 @@ footer{padding-block:48px 40px;color:var(--soft);font-size:15px}footer p{max-wid
 #tip strong{display:block}#tip em{font-style:normal;display:block;margin-top:4px;color:#d3dbea}
 @media(max-width:760px){
  
- .chart>div{width:72px}.chart .track{height:90px}.chart .bar{width:38px}:root{--gut:38px;--hour:32px}.top{padding-top:20px}.squares{gap:5px}.squares a{width:66px;height:66px;padding:6px;font-size:12.5px}.segs{left:4px;right:4px;top:4px;height:25px}.squares a.long{font-size:10.5px;padding-inline:4px 1px}.cols{grid-template-columns:minmax(0,1fr)}.group>span{width:100%}
+ .bc-plot{grid-template-columns:44px repeat(var(--n),minmax(64px,88px))}.bc-col .bc-name{font-size:12px}.chart{padding-inline:12px}:root{--gut:38px;--hour:32px}.top{padding-top:20px}.squares{gap:5px}.squares a{width:66px;height:66px;padding:6px;font-size:12.5px}.segs{left:4px;right:4px;top:4px;height:25px}.squares a.long{font-size:10.5px;padding-inline:4px 1px}.cols{grid-template-columns:minmax(0,1fr)}.group>span{width:100%}
  
  .nav{width:100%}.nav select{flex:1}.nav button{min-height:44px}
  .chip{padding:8px 10px}.strips{padding-inline:14px}.hist{grid-template-columns:minmax(0,1fr);gap:0;padding-top:14px}.hist dt{display:flex;gap:7px;align-items:baseline}.hist dd{height:72px}.col b{font-size:10px}
