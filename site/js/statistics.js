@@ -36,6 +36,8 @@ const hand = new Map(tokens.filter(x => /^[+-]/.test(x) && byId.has(x.slice(1)))
 
 const fits = (p, id) => answer(p, id) === picked.get(id);
 function matches(p) {
+  // Nobody is chosen until something is.
+  if (!picked.size) return false;
   const ids = [...picked.keys()], who = ids.filter(id => byOpt.get(id).single), habits = ids.filter(id => !byOpt.get(id).single);
   // A field or century: any of those chosen in the same group.
   if (!who.every(id => who.some(j => byOpt.get(j).group === byOpt.get(id).group && byOpt.get(j).has(p)))) return false;
@@ -62,9 +64,10 @@ function drawPicks() {
 const personChip = (p, on) => `<button type="button" class="chip st-p${hand.has(p.id) ? ' byhand' : ''}" data-person="${esc(p.id)}" aria-pressed="${on}"${on ? ' data-state="1"' : ''} title="${esc(`${p.name}, ${p.profession}. ${on ? 'Press to leave out' : 'Press to add'}`)}">${esc(p.name)}</button>`;
 function drawPeople(list) {
   const rest = sorted.filter(p => !list.includes(p));
-  $('chosen').innerHTML = list.map(p => personChip(p, true)).join('') || '<p class="nm">Nobody is chosen. Change the choices above or add someone by name.</p>';
+  $('chosen').innerHTML = list.map(p => personChip(p, true)).join('') || '';
   $('others').querySelector('summary').textContent = `Not chosen: ${rest.length} ${rest.length === 1 ? 'person' : 'people'}`;
   $('others').hidden = !rest.length;
+  if (!list.length) $('others').open = true;  // with nobody chosen, show whom to choose from
   $('rest').innerHTML = rest.map(p => personChip(p, false)).join('');
   $('names').innerHTML = rest.map(p => `<option value="${esc(p.name)}">`).join('');
 }
@@ -110,12 +113,12 @@ function draw() {
   const list = sorted.filter(chosen);
   drawPeople(list);
   const filtered = [...picked.keys()].length;
-  $('count').textContent = `${list.length} of ${D.people.length} people chosen${filtered ? '' : ' (everyone, until you choose something)'}${hand.size ? `, ${hand.size} of them changed by hand` : ''}.`;
+  $('count').textContent = `${list.length} of ${D.people.length} people chosen${hand.size ? `, ${hand.size} of them changed by hand` : ''}.`;
   // "Not known" only appears when some chosen timetable leaves time open.
   const kinds = KINDS.filter(k => k.id !== 'unknown' || list.some(p => minutes.get(p.id).unknown.all));
   $('stats').innerHTML = list.length ? overview(list, kinds) + kinds.map(k => card(k, list)).join('') +
     '<p class="nm st-note">Totals come from each person’s typical day; estimated times count like stated ones. “Not work, no details” is time known only not to be work. Socialising and family time here are only the blocks spent on them; meals and walks with company count as meals and walks.</p>' :
-    '<p class="none">Nobody is chosen. Change the choices above, or add someone by name.</p>';
+    '<p class="none">Nobody is chosen yet. Choose a field, century or habit above, or add someone by name.</p>';
   try { history.replaceState(null, '', (picked.size || hand.size) ? '#' + [...[...picked].map(([id, v]) => (v === 0 ? 'not.' : '') + id), ...(mode === 'and' ? ['and'] : []), ...[...hand].map(([id, on]) => (on ? '+' : '-') + id)].join(',') : location.pathname + location.search); } catch { /* not available in some previews */ }
 }
 
