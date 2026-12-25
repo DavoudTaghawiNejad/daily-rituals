@@ -89,23 +89,67 @@ function overview(list, kinds) {
   <div class="tbl"><table><thead><tr><th>Activity</th><th>Average</th><th>Median</th><th>Least</th><th>Most</th><th>People</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 
-function card(k, list) {
-  const rows = list.map(p => ({ p, ...minutes.get(p.id)[k.id] })).sort((a, b) => b.all - a.all || a.p.sort_name.localeCompare(b.p.sort_name));
+/* One box: a bar per person and a histogram of everyone in it. Rows carry the person, the minutes, the tooltip and the coloured parts of the bar. */
+function chartCard({ title, c, unk, rows, sub }) {
+  rows = [...rows].sort((a, b) => b.all - a.all || a.p.sort_name.localeCompare(b.p.sort_name));
   const top = Math.max(60, ...rows.map(r => r.all)), axis = Math.ceil(top / 60), s = step(axis), span = Math.ceil(axis / s) * s;
   const avg = rows.reduce((t, r) => t + r.all, 0) / rows.length;
   const ticks = Array.from({ length: span / s + 1 }, (_, i) => `<span style="left:${(i * s / span * 100).toFixed(3)}%">${i * s} h</span>`).join('');
-  const bars = rows.map(r => `<li data-tip="${esc(`<strong>${esc(r.p.name)}</strong>${dur(r.all)} ${esc(k.label.toLowerCase())}${r.all ? (r.est ? `<em>${r.est === r.all ? 'All of it estimated' : `${dur(r.est)} of it estimated`}</em>` : '<em>All of it stated in the book</em>') : ''}`)}" tabindex="0">` +
-    `<span class="st-name">${esc(r.p.name)}</span><span class="st-track" style="--g:${(s / span * 100).toFixed(4)}%"><i style="width:${(r.all / (span * 60) * 100).toFixed(3)}%"></i></span><span class="st-val">${r.all ? dur(r.all) : '–'}</span></li>`).join('');
+  const width = m => (m / (span * 60) * 100).toFixed(3);
+  const bars = rows.map(r => `<li data-tip="${esc(r.tip)}" tabindex="0">` +
+    `<span class="st-name">${esc(r.p.name)}</span><span class="st-track" style="--g:${(s / span * 100).toFixed(4)}%">${(r.segs ?? [{ m: r.all }]).map(x => `<i style="width:${width(x.m)}%${x.c ? `;background:${x.c}` : ''}"></i>`).join('')}</span><span class="st-val">${r.all ? dur(r.all) : '–'}</span></li>`).join('');
   // Histogram: one column per hour, 7 means 7 h to just under 8 h.
   const bins = Array.from({ length: 24 }, () => []);
   for (const r of rows) bins[Math.min(Math.floor(r.all / 60), 23)].push(r.p.name);
   const most = Math.max(1, ...bins.map(b => b.length));
   const last = Math.max(4, bins.findLastIndex(b => b.length) + 1);
   const cols = bins.slice(0, last).map((b, h) => `<span class="st-bin" style="--h:${(b.length / most * 100).toFixed(1)}%" data-tip="${esc(`<strong>${h} to ${h + 1} h: ${b.length} ${b.length === 1 ? 'person' : 'people'}</strong>${b.length ? `<em>${esc(b.slice(0, 12).join(', '))}${b.length > 12 ? ` and ${b.length - 12} more` : ''}</em>` : ''}`)}" tabindex="0"><i style="height:var(--h)"></i>${b.length ? `<b>${b.length}</b>` : ''}<small>${h}</small></span>`).join('');
-  return `<div class="chart st-card${k.id === 'unknown' ? ' unk' : ''}" style="--c:${colour(k.id)}"><h2><i class="st-key${k.id === 'unknown' ? ' unknown' : ''}"></i>${esc(k.label)}</h2>
-  <p class="bc-sub">Average ${dur(avg)}, median ${dur(median(rows.map(r => r.all)))}. Point at a bar for details.</p>
+  return `<div class="chart st-card${unk ? ' unk' : ''}" style="--c:${c}"><h2><i class="st-key${unk ? ' unknown' : ''}"></i>${esc(title)}</h2>
+  <p class="bc-sub">${sub ? sub + ' ' : ''}Average ${dur(avg)}, median ${dur(median(rows.map(r => r.all)))}. Point at a bar for details.</p>
   <div class="st-two"><div class="st-bars"><h3>Per person</h3><div class="st-axis" aria-hidden="true">${ticks}</div><ol class="st-rows">${bars}</ol></div>
-  <div class="st-hist"><h3>Everyone chosen</h3><div class="st-bins" role="img" aria-label="${esc(`Histogram of ${rows.length} people: ${bins.map((b, h) => b.length ? `${h} h: ${b.length}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the number of people; the tallest column is ${most}.</p></div></div></div>`;
+  <div class="st-hist"><h3>Everyone in this chart</h3><div class="st-bins" role="img" aria-label="${esc(`Histogram of ${rows.length} people: ${bins.map((b, h) => b.length ? `${h} h: ${b.length}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the number of people; the tallest column is ${most}.</p></div></div></div>`;
+}
+const estWords = (est, all) => !all ? '' : est ? `<em>${est === all ? 'All of it estimated' : `${dur(est)} of it estimated`}</em>` : '<em>All of it stated in the book</em>';
+function card(k, list) {
+  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', rows: list.map(p => {
+    const m = minutes.get(p.id)[k.id];
+    return { p, all: m.all, tip: `<strong>${esc(p.name)}</strong>${dur(m.all)} ${esc(k.label.toLowerCase())}${estWords(m.est, m.all)}` };
+  }) });
+}
+
+/* ---- stretches of work ---- */
+// A stretch is work without a break, counted from getting up; creative and other work that follow each other directly are one stretch.
+const clock = m => `${Math.floor(m / 60) % 24}:${String(m % 60).padStart(2, '0')}`;
+const WORK = new Set(D.activities.filter(a => a.counts_as === 'work').map(a => a.id));
+const stretches = new Map(D.people.map(p => {
+  const r = typical(p), sleep = r.blocks.filter(b => b.activity === 'sleep').sort((a, b) => (b.end - b.start) - (a.end - a.start))[0];
+  const up = sleep ? sleep.end % DAY : D.dayStart, from = b => (b.start - up + DAY) % DAY, out = [];
+  for (const b of r.blocks.filter(b => WORK.has(b.activity)).sort((a, b) => from(a) - from(b))) {
+    const s = from(b), len = b.end - b.start, last = out[out.length - 1];
+    if (last && last.s + last.all === s) last.all += len; else out.push({ s, all: len, start: b.start % DAY, parts: {}, est: 0 });
+    const x = out[out.length - 1]; x.parts[b.activity] = (x.parts[b.activity] ?? 0) + len; if (b.estimated) x.est += len;
+  }
+  return [p.id, out];
+}));
+const ORD = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth'];
+function stretchSection(list) {
+  const most = Math.max(0, ...list.map(p => stretches.get(p.id).length));
+  if (!most) return '';
+  const rowsFor = n => list.filter(p => stretches.get(p.id).length > n).map(p => {
+    const x = stretches.get(p.id)[n], kinds = Object.entries(x.parts);
+    return { p, all: x.all, segs: kinds.map(([a, m]) => ({ c: `var(--${a})`, m })),
+      tip: `<strong>${esc(p.name)}</strong>${ORD[n].toLowerCase()} stretch: ${clock(x.start)} to ${clock(x.start + x.all)}, ${dur(x.all)}` +
+        (kinds.length > 1 ? `<em>${kinds.map(([a, m]) => `${esc(D.activities.find(q => q.id === a).label.toLowerCase())} ${dur(m)}`).join(', ')}</em>` : '') + estWords(x.est, x.all) };
+  });
+  const table = Array.from({ length: most }, (_, n) => {
+    const xs = rowsFor(n).map(r => r.all);
+    return `<tr><th scope="row">${ORD[n] ?? n + 1 + 'th'}</th><td>${xs.length} of ${list.length}</td><td>${dur(xs.reduce((a, b) => a + b, 0) / xs.length)}</td><td>${dur(median(xs))}</td><td>${dur(Math.min(...xs))}</td><td>${dur(Math.max(...xs))}</td></tr>`;
+  }).join('');
+  const counts = Array.from({ length: most }, (_, n) => list.filter(p => stretches.get(p.id).length === n + 1).length);
+  return `<h2 class="st-h">Stretches of work</h2><div class="chart st-card st-over"><h2>Each stretch of work</h2><p class="bc-sub">Stretches are counted from getting up; a break of any length starts a new one. ${counts.map((c, n) => c ? `${c} with ${n + 1}` : '').filter(Boolean).join(', ')}${list.some(p => !stretches.get(p.id).length) ? `, ${list.filter(p => !stretches.get(p.id).length).length} with no work in the timetable` : ''}.</p>
+  <div class="tbl"><table><thead><tr><th>Stretch</th><th>People</th><th>Average</th><th>Median</th><th>Least</th><th>Most</th></tr></thead><tbody>${table}</tbody></table></div></div>` +
+    Array.from({ length: most }, (_, n) => chartCard({ title: `${ORD[n] ?? n + 1 + 'th'} stretch of work`, c: 'var(--creative)', rows: rowsFor(n),
+      sub: `${rowsFor(n).length} of the ${list.length} chosen have ${n ? `at least ${n + 1} stretches` : 'one or more'}.` })).join('');
 }
 
 function draw() {
@@ -116,7 +160,7 @@ function draw() {
   $('count').textContent = `${list.length} of ${D.people.length} people chosen${hand.size ? `, ${hand.size} of them changed by hand` : ''}.`;
   // "Not known" only appears when some chosen timetable leaves time open.
   const kinds = KINDS.filter(k => k.id !== 'unknown' || list.some(p => minutes.get(p.id).unknown.all));
-  $('stats').innerHTML = list.length ? overview(list, kinds) + kinds.map(k => card(k, list)).join('') +
+  $('stats').innerHTML = list.length ? overview(list, kinds) + stretchSection(list) + '<h2 class="st-h">Activities</h2>' + kinds.map(k => card(k, list)).join('') +
     '<p class="nm st-note">Totals come from each person’s typical day; estimated times count like stated ones. “Not work, no details” is time known only not to be work. Socialising and family time here are only the blocks spent on them; meals and walks with company count as meals and walks.</p>' :
     '<p class="none">Nobody is chosen yet. Choose a field, century or habit above, or add someone by name.</p>';
   try { history.replaceState(null, '', (picked.size || hand.size) ? '#' + [...[...picked].map(([id, v]) => (v === 0 ? 'not.' : '') + id), ...(mode === 'and' ? ['and'] : []), ...[...hand].map(([id, on]) => (on ? '+' : '-') + id)].join(',') : location.pathname + location.search); } catch { /* not available in some previews */ }

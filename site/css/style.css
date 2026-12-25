@@ -60,7 +60,7 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .st-over th:first-child,.st-over th[scope=row]{text-align:left;font-weight:500}
 .st-two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 36px;align-items:start}
 .st-axis{position:relative;height:16px;margin-left:var(--nw,150px);margin-right:var(--vw,96px);font-size:12px;color:var(--soft)}
-.st-axis span{position:absolute;transform:translateX(-50%);line-height:16px}
+.st-axis span{position:absolute;transform:translateX(-50%);line-height:16px;white-space:nowrap}
 .st-rows{list-style:none;margin:0;padding:0;max-height:430px;overflow-y:auto;overflow-x:hidden}
 .st-rows li{display:grid;grid-template-columns:var(--nw,150px) minmax(0,1fr) var(--vw,96px);align-items:center;min-height:22px;cursor:default;outline:none}
 .st-rows li:hover,.st-rows li:focus-visible{background:var(--page)}
@@ -79,6 +79,8 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .st-bin:hover i,.st-bin:focus-visible i{outline:2px solid var(--ink);outline-offset:1px}
 .st-hist .nm{margin-top:22px}
 .st-note{margin-top:18px;max-width:80ch}
+.st-h{margin:34px 0 0;font-size:24px;font-weight:700;font-stretch:85%}
+.st-track i+i{border-radius:0 3px 3px 0}.st-track i:has(+i){border-radius:0}
 .squares{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .squares a{width:76px;height:76px;padding:7px;display:flex;align-items:flex-end;background:var(--ink);color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;font-stretch:76%;line-height:1.1;overflow-wrap:anywhere;transition:background-color .2s,color .2s}
 .squares a{position:relative}
