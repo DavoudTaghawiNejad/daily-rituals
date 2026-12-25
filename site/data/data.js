@@ -476,6 +476,14 @@ window.RITUALS = {
    "title": "Anton Schindler, Life of Beethoven, ed. Moscheles",
    "url": "https://www.gutenberg.org/ebooks/39093"
   },
+  "bell-eber": {
+   "title": "Dorothy Harley Eber, Genius at Work: Images of Alexander Graham Bell (1982), excerpt",
+   "url": "https://www.foils.org/wp-content/uploads/2018/01/Bell-GeniusAtWork.pdf"
+  },
+  "bell-mackenzie": {
+   "title": "Catherine Mackenzie, Alexander Graham Bell: The Man Who Contracted Space (1928)",
+   "url": "https://archive.org/details/bwb_T5-DGI-613"
+  },
   "boswell-boswelliana": {
    "title": "Boswelliana, with a memoir by Charles Rogers",
    "url": "https://www.gutenberg.org/ebooks/52163"
@@ -564,6 +572,14 @@ window.RITUALS = {
    "title": "Francis Darwin, Life and Letters of Charles Darwin, vol. 1",
    "url": "https://www.gutenberg.org/ebooks/2087"
   },
+  "descartes-baillet1": {
+   "title": "Adrien Baillet, La Vie de Monsieur Des-Cartes (1691), première partie",
+   "url": "https://archive.org/details/laviedemonsieurd01bail"
+  },
+  "descartes-baillet2": {
+   "title": "Adrien Baillet, La Vie de Monsieur Des-Cartes (1691), seconde partie",
+   "url": "https://archive.org/details/laviedemonsieurd02bail"
+  },
   "dickens-forster": {
    "title": "John Forster, The Life of Charles Dickens",
    "url": "https://www.gutenberg.org/ebooks/25851"
@@ -611,6 +627,10 @@ window.RITUALS = {
   "erdos-hoffman": {
    "title": "Paul Hoffman, The Man Who Loved Only Numbers, chapter one (The New York Times)",
    "url": "https://archive.nytimes.com/www.nytimes.com/books/first/h/hoffman-man.html"
+  },
+  "farrell-amheritage": {
+   "title": "American Heritage, Gene Smith, The Lonigan Curse (1995)",
+   "url": "https://americanheritage.com/lonigan-curse"
   },
   "feldman-vertical": {
    "title": "Irish Museum of Modern Art, Vertical Thoughts: Morton Feldman and the Visual Arts",
@@ -767,6 +787,10 @@ window.RITUALS = {
   "johnson-boswell": {
    "title": "James Boswell, Life of Johnson (Osgood edition)",
    "url": "https://www.gutenberg.org/ebooks/1564"
+  },
+  "kahn-mcguigan": {
+   "title": "Architectural Record, Cathleen McGuigan, Review of Our Days Are Like Full Years by Harriet Pattison",
+   "url": "https://www.architecturalrecord.com/articles/15023-review-of-our-days-are-like-full-years-a-memoir-with-letters-from-louis-kahn"
   },
   "kant-de-quincey": {
    "title": "Thomas De Quincey, The Last Days of Immanuel Kant",
@@ -4505,6 +4529,11 @@ window.RITUALS = {
    "field": "Science",
    "summary": "Worked around the clock until his wife insisted on breakfast and a free evening.",
    "facts": {
+    "alone": {
+     "value": 0,
+     "detail": "Dictated to a secretary every morning",
+     "source": "bell-eber"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
@@ -4512,6 +4541,11 @@ window.RITUALS = {
     "bed": {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
+    },
+    "early_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "bell-eber"
     },
     "early_riser": {
      "value": 0,
@@ -4521,13 +4555,58 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "friends": {
+     "value": 1,
+     "detail": "Hosted his Wednesday Evenings in Washington",
+     "source": "bell-mackenzie"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Mabel in complete charge of the household",
+     "source": "bell-eber"
+    },
+    "late_bed": {
+     "value": 1,
+     "detail": "Worked till the small hours all his life",
+     "source": "bell-eber"
+    },
     "long_break": {
      "value": 1,
      "detail": "Dinner and three hours with his wife"
     },
+    "music": {
+     "value": 1,
+     "detail": "Stormed through Beethoven sonatas on the piano",
+     "source": "bell-mackenzie"
+    },
+    "nap": {
+     "value": 1,
+     "detail": "On his office sofa, impossible to wake",
+     "source": "bell-mackenzie"
+    },
+    "newspaper": {
+     "value": 1,
+     "detail": "The New York Times began his working day",
+     "source": "bell-mackenzie"
+    },
     "night_worker": {
      "value": 1,
      "detail": "Back in his study from 22:00"
+    },
+    "notes": {
+     "value": 1,
+     "detail": "Dictated ideas at night from a cot or houseboat",
+     "source": "bell-mackenzie"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "A big NO pinned on his door against callers",
+     "source": "bell-mackenzie"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Pipe, with two kept filled to alternate",
+     "source": "bell-mackenzie"
     }
    },
    "routines": [
@@ -4597,19 +4676,15 @@ window.RITUALS = {
    "assumed": [
     "late_riser",
     "social_break",
-    "nap",
     "day_job",
     "reading",
-    "newspaper",
     "letters",
-    "music",
     "screen",
     "goes_out",
     "walk",
     "exercise",
     "bath",
-    "chores",
-    "friends"
+    "chores"
    ]
   },
   {
@@ -6669,6 +6744,16 @@ window.RITUALS = {
    "field": "Philosophy",
    "summary": "Slept ten hours, then thought and wrote in bed until eleven; that was his work for the day.",
    "facts": {
+    "alone": {
+     "value": 1,
+     "detail": "Shut away for the whole morning",
+     "source": "descartes-baillet2"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Thought and wrote in bed in his own house",
+     "source": "descartes-baillet2"
+    },
     "bad_sleep": {
      "value": 0,
      "detail": "Slept ten hours undisturbed"
@@ -6681,9 +6766,19 @@ window.RITUALS = {
      "value": 0,
      "detail": "Slept until mid-morning"
     },
+    "exercise": {
+     "value": 1,
+     "detail": "Riding, until about 1645",
+     "source": "descartes-baillet2"
+    },
     "friends": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "A small, well-chosen staff of servants",
+     "source": "descartes-baillet2"
     },
     "late_riser": {
      "value": 1,
@@ -6696,6 +6791,11 @@ window.RITUALS = {
     "long_break": {
      "value": 1,
      "detail": "From about 11:00 until his letters after supper"
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "Lived in the country to escape visitors",
+     "source": "descartes-baillet1"
     },
     "social_break": {
      "value": 1,
@@ -6806,7 +6906,6 @@ window.RITUALS = {
     "music",
     "screen",
     "goes_out",
-    "exercise",
     "bath",
     "chores",
     "family"
@@ -7947,6 +8046,11 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote through the night on amphetamines, until a new partner helped him into a regular day.",
    "facts": {
+    "away": {
+     "value": 0,
+     "detail": "In his apartment, also on trains and in hotels",
+     "source": "farrell-amheritage"
+    },
     "drugs": {
      "value": 1,
      "detail": "Amphetamines to stay up and Valium to come down"
@@ -7954,6 +8058,11 @@ window.RITUALS = {
     "early_riser": {
      "value": 1,
      "detail": "In the later routine"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "Hours of writing daily, even when travelling",
+     "source": "farrell-amheritage"
     },
     "family": {
      "value": 1,
@@ -7978,6 +8087,11 @@ window.RITUALS = {
     "night_worker": {
      "value": 1,
      "detail": "In the earlier routine"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Nicotine-stained hands in later years",
+     "source": "farrell-amheritage"
     },
     "walk": {
      "value": 1,
@@ -12606,6 +12720,11 @@ window.RITUALS = {
     "early_bed": {
      "value": 0,
      "detail": null
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "Weekends and holidays too",
+     "source": "kahn-mcguigan"
     },
     "late_bed": {
      "value": 1,
