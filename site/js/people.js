@@ -42,7 +42,7 @@ $('squares').innerHTML = D.people.map(p => `<li><a${/[^\s-]{11}/.test(short(p)) 
 
 /* Each selected habit gets a colour of its own and keeps it until it is deselected.
    There are eight that can be told apart; any further habits share a neutral one. */
-const COLOURS = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647'];
+const COLOURS = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#8c5a3c'];
 const slots = [];
 const colour = id => COLOURS[slots.indexOf(id)] ?? '#7d8ba3';
 function giveColours(ids) {

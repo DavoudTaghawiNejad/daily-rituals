@@ -25,7 +25,7 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .chart b{font-size:18px;font-weight:700;line-height:1.2;margin-bottom:4px}
 .chart .track{height:110px;width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line)}
 .chart .bar{width:46px;height:calc(var(--p)*100%);min-height:2px;background:var(--k)}
-.chart .neg .bar{box-sizing:border-box;border:2px dashed var(--k);background:color-mix(in srgb,var(--k) 25%,#fff)}
+.chart .neg .bar{box-sizing:border-box;border:2px dashed var(--not);background:var(--not-fill)}
 .chart .all .bar{background:var(--ink)}
 .chart small{font-size:13px;line-height:1.2;margin-top:6px;color:var(--soft);overflow-wrap:anywhere}
 .chart>div:hover .bar{outline:3px solid var(--creative)}
@@ -39,7 +39,9 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .segs .q,.segkey .q{background:none;color:#7f8ca3}
 .segs .n,.segkey .n{background:#b9c4d2}
 .tally{display:inline-block;margin-left:12px;white-space:nowrap}
-.not{box-sizing:border-box;border:2px dashed var(--k);background:#fff!important}
+/* A matching “not” is always red, whatever the habit’s colour. */
+:root{--not:#d32f2f;--not-fill:#f4a6a6}
+.not{box-sizing:border-box;border:2px dashed var(--not);background:var(--not-fill)!important}
 .tally i{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-1px;background:var(--k,var(--ink))}
 .count .switch{display:inline-flex;align-items:center;gap:8px;margin-left:14px;text-decoration:none}
 .count .switch[hidden]{display:none}
@@ -56,7 +58,7 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .segkey .y{background:linear-gradient(90deg,#257de0 33%,#f47230 33% 66%,#00b894 66%)}
 .segkey b{background:var(--ink)}
 .chip.coloured::before{content:"";display:inline-block;width:13px;height:13px;margin-right:7px;vertical-align:-1px;background:var(--k)}
-.chip.coloured[data-state="0"]::before{box-sizing:border-box;border:2px dashed var(--k);background:#fff}
+.chip.coloured[data-state="0"]::before{box-sizing:border-box;border:2px dashed var(--not);background:var(--not-fill)}
 #tip em i{background:var(--k);display:inline-block;width:10px;height:10px;margin-right:6px}
 .squares a.long{font-size:11.5px;padding-inline:6px 2px}
 .squares a:hover{outline:3px solid var(--creative)}
