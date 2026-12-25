@@ -424,6 +424,18 @@ window.RITUALS = {
    "title": "The Letters of Jane Austen",
    "url": "https://www.gutenberg.org/ebooks/42078"
   },
+  "baker-levy": {
+   "title": "Interview Magazine, Jared Levy, Nicholson Baker Navigates the Buffet (2013)",
+   "url": "https://www.interviewmagazine.com/culture/nicholson-baker-traveling-sprinkler"
+  },
+  "balanchine-dambroise": {
+   "title": "PBS American Masters Digital Archive, Jacques and Charlotte d’Ambroise interview (2007)",
+   "url": "https://www.pbs.org/wnet/americanmasters/archive/interview/jacques-dambroise-and-charlotte-dambroise/"
+  },
+  "balanchine-homans": {
+   "title": "Literary Hub, Jennifer Homans, The Transcendental Genius of George Balanchine’s Ballet (excerpt from Mr. B)",
+   "url": "https://lithub.com/the-transcendental-genius-of-george-balanchines-ballet/"
+  },
   "balthus-lalibre": {
    "title": "La Libre Belgique, La Comtesse Balthus et l’atelier du peintre",
    "url": "https://www.lalibre.be/culture/arts/2023/02/27/la-comtesse-balthus-et-latelier-du-peintre-UNUGELVGKNBGTPH3BTA5Z5IMPQ/"
@@ -1000,6 +1012,14 @@ window.RITUALS = {
    "title": "Valentine Miller, Henry Miller: Biography",
    "url": "https://henrymiller.info/bio/bio.html"
   },
+  "miro-fpjm-pilar": {
+   "title": "Fundació Pilar i Joan Miró a Mallorca, Joan Miró and Pilar Juncosa",
+   "url": "https://miromallorca.com/en/foundation/joan-miro-and-pilar-juncosa/"
+  },
+  "miro-toast": {
+   "title": "TOAST Magazine, Corinne Julius, Inside Miró’s Studio",
+   "url": "https://www.toa.st/magazine/inside-miros-studio.htm"
+  },
   "mozart-jahn-3": {
    "title": "Otto Jahn, Life of Mozart, vol. 3",
    "url": "https://www.gutenberg.org/ebooks/43413"
@@ -1051,6 +1071,10 @@ window.RITUALS = {
   "orwell-tea": {
    "title": "George Orwell, A Nice Cup of Tea",
    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/a-nice-cup-of-tea/"
+  },
+  "pritchett-collini": {
+   "title": "London Review of Books, Stefan Collini, Life at the Pastry Board (2004)",
+   "url": "https://www.lrb.co.uk/the-paper/v26/n21/stefan-collini/life-at-the-pastry-board"
   },
   "prose-how-i-write": {
    "title": "How I Write, Francine Prose",
@@ -3163,6 +3187,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "screen": {
+     "value": 1,
+     "detail": "Binge-watches TV series with his wife",
+     "source": "baker-levy"
+    },
     "walk": {
      "value": 1,
      "detail": "With the dog"
@@ -3284,7 +3313,6 @@ window.RITUALS = {
     "newspaper",
     "letters",
     "music",
-    "screen",
     "goes_out",
     "exercise",
     "bath",
@@ -3301,6 +3329,11 @@ window.RITUALS = {
    "field": "Film and stage",
    "summary": "Did most of his thinking while ironing his own shirts early in the morning.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "Mouton Rothschild, a wine he loved",
+     "source": "balanchine-dambroise"
+    },
     "away": {
      "value": 1,
      "detail": null
@@ -3317,6 +3350,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "Before 6:00"
     },
+    "friends": {
+     "value": 1,
+     "detail": "Card evenings with dancers, mid-1950s",
+     "source": "balanchine-dambroise"
+    },
     "household": {
      "value": 0,
      "detail": "Washed and ironed his own clothes"
@@ -3328,6 +3366,11 @@ window.RITUALS = {
     "long_break": {
      "value": 1,
      "detail": "Between his morning call and his class"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Played the piano",
+     "source": "balanchine-homans"
     },
     "reading": {
      "value": 1,
@@ -3449,13 +3492,11 @@ window.RITUALS = {
     "day_job",
     "newspaper",
     "letters",
-    "music",
     "screen",
     "goes_out",
     "exercise",
     "bath",
-    "family",
-    "friends"
+    "family"
    ]
   },
   {
@@ -16247,6 +16288,11 @@ window.RITUALS = {
    "field": "Visual art",
    "summary": "Kept a rigid routine with boxing or running, partly to keep depression away.",
    "facts": {
+    "away": {
+     "value": 1,
+     "detail": "From 1956, Sert studio below his house in Palma",
+     "source": "miro-toast"
+    },
     "coffee": {
      "value": 1,
      "detail": "At breakfast and after lunch"
@@ -16262,6 +16308,11 @@ window.RITUALS = {
     "family": {
      "value": 1,
      "detail": null
+    },
+    "household": {
+     "value": 1,
+     "detail": "Pilar organised everything beyond his work",
+     "source": "miro-fpjm-pilar"
     },
     "late_riser": {
      "value": 0,
@@ -18379,6 +18430,11 @@ window.RITUALS = {
      "value": 1,
      "detail": "A martini before lunch"
     },
+    "alone": {
+     "value": 1,
+     "detail": "Upstairs, while his wife typed downstairs",
+     "source": "pritchett-collini"
+    },
     "away": {
      "value": 0,
      "detail": "Worked at home"
@@ -18395,9 +18451,24 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "early_bed": {
+     "value": 1,
+     "detail": "After a drink, dinner and some reading",
+     "source": "pritchett-collini"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "Same routine on weekdays and weekends",
+     "source": "pritchett-collini"
+    },
     "family": {
      "value": 1,
      "detail": null
+    },
+    "late_bed": {
+     "value": 0,
+     "detail": null,
+     "source": "pritchett-collini"
     },
     "long_break": {
      "value": 1,
@@ -18410,6 +18481,11 @@ window.RITUALS = {
     "newspaper": {
      "value": 1,
      "detail": null
+    },
+    "quiet": {
+     "value": 1,
+     "detail": "His wife made sure he was not disturbed",
+     "source": "pritchett-collini"
     },
     "tea": {
      "value": 1,
