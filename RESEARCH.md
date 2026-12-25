@@ -2,7 +2,7 @@
 
 For an AI (or a person) asked to fill gaps in the habits database. Read all of it before the first search. It sums up the rules of the first round of research (December 2026) and what that round learned about sources.
 
-The site compares the daily habits of the people in Mason Currey's *Daily Rituals* who have a timetable (people without one are kept in the database but not shown). For each person and each of 37 habits the answer is yes, no or not known. The job is to turn "not known" into a **sourced** yes or no. A correct "not known" is better than a guess: never fill a gap because it seems likely.
+The site compares the daily habits of the people in Mason Currey's *Daily Rituals* who have a timetable (people without one are kept in the database but not shown). For each person and each of 38 habits the answer is yes, no or not known. The job is to turn "not known" into a **sourced** yes or no. A correct "not known" is better than a guess: never fill a gap because it seems likely.
 
 ## Working in the repository
 
@@ -38,7 +38,7 @@ Look for the no answers on purpose: sources mention what people drank far more o
 - A secretary or servant somewhere in the house does not make `alone` a no; only someone in the room while the person works does.
 - Teaching a child, or other time spent with relatives, is `family`, not `chores`.
 
-## The 37 habits (id: yes if; no if)
+## The 38 habits (id: yes if; no if)
 
 - early_riser: up before 7:00; usually up at 7:00 or later
 - late_riser: up at 9:00 or later, or called a late riser; usually up before 9:00
@@ -63,6 +63,7 @@ Look for the no answers on purpose: sources mention what people drank far more o
 - quiet: takes steps against noise, visitors or interruptions; works happily amid noise, or takes calls and visitors
 - bed: works in bed; always described at a desk, table, easel or piano, or in an office
 - notes: writes ideas down on walks, at night or away from the desk; says they never do
+- plans_day: works out what to do that day or the next, in the head or on paper; says they never plan ahead. Keeping fixed hours is not planning, and having no schedule is not a no. Added after the first round, so people marked `finished` have not been searched for it
 - day_job: paid employment beside or including the main work, such as teaching; lived from the work alone
 - reading: reading is part of the day; says they do not read
 - newspaper: reads one regularly; avoids them

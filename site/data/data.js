@@ -239,6 +239,14 @@ window.RITUALS = {
    "timetableShows": 0
   },
   {
+   "id": "plans_day",
+   "label": "Plans the day",
+   "negative": "Does not plan the day",
+   "group": "Work",
+   "definition": "Works out what to do that day or the next, in the head or on paper",
+   "timetableShows": 0
+  },
+  {
    "id": "day_job",
    "label": "Has a day job",
    "negative": "No day job",
@@ -4039,6 +4047,10 @@ window.RITUALS = {
      "value": 0,
      "detail": "Read at night"
     },
+    "plans_day": {
+     "value": 1,
+     "detail": "Notes at night for the next day"
+    },
     "quiet": {
      "value": 0,
      "detail": "Took phone calls and visitors while he wrote"
@@ -4580,6 +4592,10 @@ window.RITUALS = {
     "night_worker": {
      "value": 0,
      "detail": "Too sleepy after dinner"
+    },
+    "plans_day": {
+     "value": 1,
+     "detail": "Next session, on his afternoon walk"
     },
     "reading": {
      "value": 1,
@@ -7859,6 +7875,11 @@ window.RITUALS = {
      "value": 0,
      "detail": "In bed at 22:00 in his ideal day"
     },
+    "plans_day": {
+     "value": 1,
+     "detail": "Between 5:00 and 8:00, in his ideal timetable",
+     "source": "franklin-autobiography"
+    },
     "quiet": {
      "value": 0,
      "detail": "Saw business callers at their own hours",
@@ -10030,6 +10051,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "A flat pocket notebook",
      "source": "james-henry-letters-2"
+    },
+    "plans_day": {
+     "value": 1,
+     "detail": "Evening notes for the next day’s work"
     },
     "reading": {
      "value": 1,
@@ -14869,6 +14894,10 @@ window.RITUALS = {
      "value": 1,
      "detail": "Kept index cards under his pillow for the night",
      "source": "nabokov-time-box"
+    },
+    "plans_day": {
+     "value": 1,
+     "detail": "In bed, from 7:00 to 8:00"
     },
     "quiet": {
      "value": 1,
