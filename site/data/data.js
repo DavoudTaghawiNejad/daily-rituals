@@ -500,6 +500,18 @@ window.RITUALS = {
    "title": "James Woodress, Willa Cather: A Literary Life",
    "url": "https://cather.unl.edu/life/woodress"
   },
+  "cheever-kirkus-bailey": {
+   "title": "Kirkus Reviews, Cheever: A Life by Blake Bailey (2009)",
+   "url": "https://www.kirkusreviews.com/book-reviews/blake-bailey/cheever/print/"
+  },
+  "cheever-kirkus-hbd": {
+   "title": "Kirkus Reviews, Home Before Dark by Susan Cheever (1984)",
+   "url": "https://www.kirkusreviews.com/book-reviews/susan-cheever-4/home-before-dark-5/"
+  },
+  "cheever-time-1964": {
+   "title": "Time, Novelists: Ovid in Ossining (27 March 1964)",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,938562,00.html"
+  },
   "chopin-niecks": {
    "title": "Frederick Niecks, Frederick Chopin as a Man and Musician",
    "url": "https://www.gutenberg.org/ebooks/4973"
@@ -636,6 +648,10 @@ window.RITUALS = {
    "title": "Wikipedia, Stephen Jay Gould",
    "url": "https://en.wikipedia.org/wiki/Stephen_Jay_Gould"
   },
+  "grass-epd-nachlass": {
+   "title": "evangelisch.de (epd), Nadine Heggen, Von der Zigarrendose bis zur Baumwurzel (2026)",
+   "url": "https://www.evangelisch.de/inhalte/254476/10-04-2026/von-der-zigarrendose-bis-zur-baumwurzel"
+  },
   "greene-ggbt": {
    "title": "Graham Greene Birthplace Trust, A Graham Greene timeline",
    "url": "https://grahamgreenebt.org/a-graham-greene-timeline/"
@@ -760,6 +776,30 @@ window.RITUALS = {
    "title": "Open Culture, David Lynch Explains How Simple Daily Habits Enhance His Creativity",
    "url": "https://www.openculture.com/2020/11/david-lynch-explains-how-simple-daily-habits-enhance-his-creativity.html"
   },
+  "maugham-bu": {
+   "title": "Howard Gotlieb Archival Research Center, Inventory of the Rothschild-Maugham Collection",
+   "url": "https://www.bu.edu/library/wp-assets/finding-aids/Rothschild-Maugham-1619.pdf"
+  },
+  "maugham-irishtimes": {
+   "title": "The Irish Times, Hugh Leonard, Tales from the Villa Mauresque",
+   "url": "https://www.irishtimes.com/news/tales-from-the-villa-mauresque-1.92200"
+  },
+  "maugham-jonas": {
+   "title": "Klaus W. Jonas, The Gentleman from Cap Ferrat, in The World of Somerset Maugham (1959)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.182521"
+  },
+  "maugham-kirkus-kanin": {
+   "title": "Kirkus Reviews, Remembering Mr. Maugham by Garson Kanin (1966)",
+   "url": "https://www.kirkusreviews.com/book-reviews/a/garson-kanin-2/remembering-mr-maugham"
+  },
+  "maugham-notebook": {
+   "title": "W. Somerset Maugham, A Writer’s Notebook (1949)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.135179"
+  },
+  "maugham-nyrb-mazzocco": {
+   "title": "The New York Review of Books, Robert Mazzocco, Slippery Fish (1978)",
+   "url": "https://www.nybooks.com/articles/1978/11/23/slippery-fish/"
+  },
   "mccullers-lrb-oates": {
    "title": "London Review of Books, Joyce Carol Oates, You are the we of me",
    "url": "https://www.lrb.co.uk/the-paper/v21/n17/joyce-carol-oates/you-are-the-we-of-me"
@@ -847,6 +887,22 @@ window.RITUALS = {
   "munro-paris": {
    "title": "Alice Munro, The Art of Fiction No. 137, reprinted",
    "url": "https://www.theparisreview.org/interviews/1791/the-art-of-fiction-no-137-alice-munro"
+  },
+  "oates-achievement": {
+   "title": "Academy of Achievement, Joyce Carol Oates",
+   "url": "https://achievement.org/achiever/joyce-carol-oates/"
+  },
+  "oates-ferriss": {
+   "title": "The Tim Ferriss Show, Joyce Carol Oates transcript (2021)",
+   "url": "https://tim.blog/2021/02/11/joyce-carol-oates-transcript/"
+  },
+  "oates-interview-mag": {
+   "title": "Interview Magazine, 15 Famous Authors Ask Joyce Carol Oates Anything",
+   "url": "https://interviewmagazine.com/culture/ask-me-anything-joyce-carol-oates"
+  },
+  "oates-newstatesman-2026": {
+   "title": "New Statesman, George Monaghan, Joyce Carol Oates contradicts herself (2026)",
+   "url": "https://www.newstatesman.com/the-weekend-interview/2026/10/joyce-carol-oates-contradicts-herself"
   },
   "prose-how-i-write": {
    "title": "How I Write, Francine Prose",
@@ -1067,6 +1123,10 @@ window.RITUALS = {
   "writers-write-addictions": {
    "title": "Writers Write, 58 Famous Writers and Their Addictions",
    "url": "https://www.writerswrite.co.za/58-famous-writers-and-their-addictions/"
+  },
+  "yeats-jeffares": {
+   "title": "A. Norman Jeffares, W. B. Yeats: Man and Poet (1949)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.183297"
   }
  },
  "people": [
@@ -5395,6 +5455,21 @@ window.RITUALS = {
      "value": 1,
      "detail": "In a basement storage room"
     },
+    "chores": {
+     "value": 1,
+     "detail": "Afternoon chores and errands for his wife",
+     "source": "cheever-time-1964"
+    },
+    "drugs": {
+     "value": 1,
+     "detail": "Pills, until the late 1970s",
+     "source": "cheever-kirkus-hbd"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Skated and swam by season",
+     "source": "cheever-time-1964"
+    },
     "family": {
      "value": 1,
      "detail": null
@@ -5414,6 +5489,11 @@ window.RITUALS = {
     "social_break": {
      "value": 0,
      "detail": "One stretch alone"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Heavy smoker until his last few years",
+     "source": "cheever-kirkus-bailey"
     },
     "walk": {
      "value": 1,
@@ -5501,9 +5581,7 @@ window.RITUALS = {
     "music",
     "screen",
     "goes_out",
-    "exercise",
     "bath",
-    "chores",
     "friends"
    ]
   },
@@ -9901,6 +9979,16 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Needed daylight to write and never worked at night.",
    "facts": {
+    "alone": {
+     "value": 0,
+     "detail": "His secretary often worked with him there",
+     "source": "grass-epd-nachlass"
+    },
+    "away": {
+     "value": 1,
+     "detail": "Workshop building beside the house in Behlendorf",
+     "source": "grass-epd-nachlass"
+    },
     "coffee": {
      "value": 1,
      "detail": "In the afternoon break"
@@ -9916,6 +10004,11 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "Passionate pipe smoker; Havana cigars too",
+     "source": "grass-epd-nachlass"
     }
    },
    "routines": [
@@ -14654,6 +14747,21 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Wrote every morning facing a blank wall, starting in his head while still in the bath.",
    "facts": {
+    "alcohol": {
+     "value": 1,
+     "detail": "A martini before dinner, little else",
+     "source": "maugham-nyrb-mazzocco"
+    },
+    "alone": {
+     "value": 1,
+     "detail": "Shut himself in a room every morning",
+     "source": "maugham-jonas"
+    },
+    "away": {
+     "value": 0,
+     "detail": "Rooftop study at the Villa Mauresque",
+     "source": "maugham-jonas"
+    },
     "bath": {
      "value": 1,
      "detail": null
@@ -14662,17 +14770,67 @@ window.RITUALS = {
      "value": 0,
      "detail": "Worked at a desk, easel, table or piano"
     },
+    "every_day": {
+     "value": 1,
+     "detail": "Four hours each morning, birthdays included",
+     "source": "maugham-kirkus-kanin"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Swam; tennis into his seventies",
+     "source": "maugham-jonas"
+    },
+    "friends": {
+     "value": 1,
+     "detail": "Friends to dinner, often bridge after",
+     "source": "maugham-bu"
+    },
+    "household": {
+     "value": 1,
+     "detail": "Gerald Haxton ran it before the war",
+     "source": "maugham-irishtimes"
+    },
+    "late_bed": {
+     "value": 0,
+     "detail": "Bed at 22:30, in his eighties",
+     "source": "maugham-jonas"
+    },
     "long_break": {
      "value": 0,
      "detail": "One stretch in the morning"
+    },
+    "music": {
+     "value": 1,
+     "detail": "Listened to good music in the evening",
+     "source": "maugham-jonas"
+    },
+    "nap": {
+     "value": 1,
+     "detail": "Slept after lunch",
+     "source": "maugham-jonas"
     },
     "night_worker": {
      "value": 0,
      "detail": "Finished at about noon"
     },
+    "notes": {
+     "value": 1,
+     "detail": "Notebooks of people and places, taken fresh",
+     "source": "maugham-notebook"
+    },
     "social_break": {
      "value": 0,
      "detail": "One stretch in the morning"
+    },
+    "tobacco": {
+     "value": 1,
+     "detail": "A moderate smoker in old age",
+     "source": "maugham-jonas"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Afternoon walks",
+     "source": "maugham-jonas"
     }
    },
    "routines": [
@@ -14731,19 +14889,14 @@ window.RITUALS = {
     }
    ],
    "assumed": [
-    "nap",
     "day_job",
     "reading",
     "newspaper",
     "letters",
-    "music",
     "screen",
     "goes_out",
-    "walk",
-    "exercise",
     "chores",
-    "family",
-    "friends"
+    "family"
    ]
   },
   {
@@ -16591,10 +16744,30 @@ window.RITUALS = {
    "field": "Writing",
    "summary": "Writes most of the day and calls herself no faster than anyone else, only longer at the desk.",
    "facts": {
+    "away": {
+     "value": 0,
+     "detail": "Second-floor room of her house",
+     "source": "oates-interview-mag"
+    },
     "bad_sleep": {
      "value": 1,
      "detail": "Used the waking hours to read",
      "source": "vqr-writer-insomniac"
+    },
+    "coffee": {
+     "value": 0,
+     "detail": "No caffeine at all",
+     "source": "oates-newstatesman-2026"
+    },
+    "every_day": {
+     "value": 1,
+     "detail": "8:00 to 13:00 daily, then evenings too",
+     "source": "oates-achievement"
+    },
+    "exercise": {
+     "value": 1,
+     "detail": "Runs, working out structure as she goes",
+     "source": "oates-ferriss"
     },
     "long_break": {
      "value": 1,
@@ -16607,6 +16780,16 @@ window.RITUALS = {
     "reading": {
      "value": 1,
      "detail": null
+    },
+    "tea": {
+     "value": 0,
+     "detail": "Too sensitive even for tea",
+     "source": "oates-newstatesman-2026"
+    },
+    "walk": {
+     "value": 1,
+     "detail": "Walks or runs every day",
+     "source": "oates-ferriss"
     }
    },
    "routines": [
@@ -16709,8 +16892,6 @@ window.RITUALS = {
     "music",
     "screen",
     "goes_out",
-    "walk",
-    "exercise",
     "bath",
     "chores",
     "family",
@@ -24419,6 +24600,11 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "friends": {
+     "value": 1,
+     "detail": "Weekly ‘Mondays’ at Woburn Buildings",
+     "source": "yeats-jeffares"
+    },
     "letters": {
      "value": 1,
      "detail": null
@@ -24569,8 +24755,7 @@ window.RITUALS = {
     "exercise",
     "bath",
     "chores",
-    "family",
-    "friends"
+    "family"
    ]
   }
  ]
