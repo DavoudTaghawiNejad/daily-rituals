@@ -36,8 +36,9 @@ single('Born in the', 'born-', century, v => `${v}th century`);
 for (const f of D.factTypes) options.push({ id: f.id, label: f.label, negative: f.negative, group: f.group, hint: f.definition });
 const byOpt = new Map(options.map(o => [o.id, o]));
 
-/* State, also kept in the address: chosen options ("not." for a no), "and", and "+id" or "-id" for people added or left out by hand. */
-const tokens = decodeURIComponent(location.hash.slice(1)).split(',').filter(Boolean);
+/* State, also kept in the address: chosen options ("not." for a no), "and", "+id" or "-id" for people added or left out by hand,
+   and "open." or "shut." for chart cards that are not as they start. */
+const tokens = LINK.tokens();
 const picked = new Map(tokens.map(x => x.startsWith('not.') ? [x.slice(4), 0] : [x, 1]).filter(([id, v]) => byOpt.has(id) && (v || !byOpt.get(id).single)));
 let mode = tokens.includes('and') ? 'and' : 'or';
 const hand = new Map(tokens.filter(x => /^[+-]/.test(x) && byId.has(x.slice(1))).map(x => [x.slice(1), x[0] === '+']));
@@ -90,10 +91,12 @@ const step = h => [1, 2, 3, 4, 6, 12].find(s => h / s <= 8) ?? 12;
 
 /* One box: a bar per person and a histogram of everyone in it. Rows carry the person, the minutes, the tooltip and the coloured parts of the bar. */
 /* Chart cards fold. What the reader opened or closed is kept while the selection changes; otherwise a card starts as given. */
-const folded = new Map();
+const STARTS_SHUT = new Set(CHARTED.filter(k => ['creative', 'otherwork', 'everyday'].includes(k.id)).map(k => k.label));
+const folded = new Map(['Stretches of work', ...CHARTED.map(k => k.label)].flatMap(title =>
+  tokens.includes('shut.' + LINK.slug(title)) ? [[title, true]] : tokens.includes('open.' + LINK.slug(title)) ? [[title, false]] : []));
 /* hist: what the histogram counts for a row, if not the length of its bar; summary replaces the average and median line. */
-function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false, legend, hist = r => r.all, summary, histTitle = 'Share of people per hour' }) {
-  const open = !(folded.get(title) ?? closed);
+function chartCard({ title, c, unk, mix, rows, sub, everyone, legend, hist = r => r.all, summary, histTitle = 'Share of people per hour' }) {
+  const open = !(folded.get(title) ?? STARTS_SHUT.has(title));
   rows = [...rows].sort((a, b) => b.all - a.all || a.p.sort_name.localeCompare(b.p.sort_name));
   const top = Math.max(60, ...rows.map(r => r.all)), axis = Math.ceil(top / 60), s = step(axis), span = Math.ceil(axis / s) * s;
   const avg = rows.reduce((t, r) => t + r.all, 0) / rows.length;
@@ -120,7 +123,7 @@ function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false, le
   <div class="st-hist"><h3>${esc(histTitle)}</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${binName(h)}: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours: 0 is none at all, &lt;1 some but under an hour, then from 1 to ${last - 1} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></details>`;
 }
 function card(k, list) {
-  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: k.id === 'work', closed: ['creative', 'otherwork', 'everyday'].includes(k.id),
+  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: k.id === 'work',
     legend: k.split && k.parts.map(a => [k.look?.[a] ?? `var(--${a})`, D.activities.find(q => q.id === a).label]), everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
     const m = minutes.get(p.id)[k.id];
     const t = minutes.get(p.id), parts = k.parts?.filter(a => t[a].all);
@@ -166,6 +169,10 @@ function stretchSection(list) {
       summary: `A stretch lasts ${dur(avgs.reduce((a, b) => a + b, 0) / avgs.length)} on average per person, median ${dur(median(avgs))}.` });
 }
 
+function save() {
+  LINK.save(!picked.size && !hand.size ? [] : [...[...picked].map(([id, v]) => (v === 0 ? 'not.' : '') + id), ...(mode === 'and' ? ['and'] : []), ...[...hand].map(([id, on]) => (on ? '+' : '-') + id),
+    ...[...folded].filter(([title, shut]) => shut !== STARTS_SHUT.has(title)).map(([title, shut]) => (shut ? 'shut.' : 'open.') + LINK.slug(title))]);
+}
 function draw() {
   drawPicks();
   const list = sorted.filter(chosen);
@@ -177,7 +184,7 @@ function draw() {
   $('stats').innerHTML = list.length ? stretchSection(list) + '<h2 class="st-h">Activities</h2>' + kinds.map(k => card(k, list)).join('') +
     '<p class="nm st-note">Totals come from each person’s typical day; estimated times count like stated ones. Rest and leisure includes time the book only says is not work. Socialising and family time here are only the blocks spent on them; meals and walks with company count as meals and walks.</p>' :
     '<p class="none">Nobody is chosen yet. Choose a field, century or habit above, or add someone by name.</p>';
-  try { history.replaceState(null, '', (picked.size || hand.size) ? '#' + [...[...picked].map(([id, v]) => (v === 0 ? 'not.' : '') + id), ...(mode === 'and' ? ['and'] : []), ...[...hand].map(([id, on]) => (on ? '+' : '-') + id)].join(',') : location.pathname + location.search); } catch { /* not available in some previews */ }
+  save();
 }
 
 $('picks').addEventListener('click', e => {
@@ -190,7 +197,7 @@ $('picks').addEventListener('click', e => {
 });
 // A click anywhere on a person's bar row opens them on the Days page, like the name.
 $('stats').addEventListener('click', e => { const li = e.target.closest('.st-rows li'); if (li && !e.target.closest('a')) li.querySelector('a.st-name').click(); });
-$('stats').addEventListener('toggle', e => { const d = e.target; if (d.dataset?.card) folded.set(d.dataset.card, !d.open); }, true);
+$('stats').addEventListener('toggle', e => { const d = e.target; if (d.dataset?.card) { folded.set(d.dataset.card, !d.open); save(); } }, true);
 $('mode').addEventListener('click', e => { const b = e.target.closest('[data-mode]'); if (b) { mode = b.dataset.mode; draw(); } });
 $('clear').addEventListener('click', () => { picked.clear(); hand.clear(); draw(); });
 const flip = id => {
@@ -223,5 +230,7 @@ for (const ev of ['pointerover', 'focusin']) document.addEventListener(ev, e => 
 });
 addEventListener('scroll', hide, { passive: true, capture: true });
 addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+// Another link opened in the same tab.
+addEventListener('hashchange', () => location.reload());
 draw();
 })();

@@ -198,7 +198,23 @@ $('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
 $('jump').onchange = e => go(e.target.value);
 reel.addEventListener('keydown', e => { const n = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (n) { e.preventDefault(); step(n); } });
 addEventListener('resize', () => { level(); centre(state.active, false); });
-addEventListener('hashchange', () => { const id = decodeURIComponent(location.hash.slice(1)); if (id !== state.active && shown.some(p => p.id === id)) go(id); });
+addEventListener('hashchange', load);
+
+/* ---- the address: the person, then the filters, in the same words as on the other pages ---- */
+function save() {
+  LINK.save([...(state.active ? [state.active] : []), ...[...state.fields].map(f => 'field-' + LINK.slug(f)), ...[...state.born].map(c => 'born-' + c),
+    ...[...state.counts].map(n => 'stretches-' + n), ...Object.entries(state.facts).map(([id, v]) => (v ? '' : 'not.') + id)]);
+}
+function load() {
+  const has = new Set(LINK.tokens());
+  state.active = [...has].find(x => byId.has(x)) ?? null;
+  state.fields = new Set(FIELDS.filter(f => has.has('field-' + LINK.slug(f))));
+  state.born = new Set(CENTURIES.filter(c => has.has('born-' + c)));
+  state.counts = new Set(COUNTS.filter(n => has.has('stretches-' + n)));
+  state.facts = Object.fromEntries(D.factTypes.filter(f => has.has(f.id) || has.has('not.' + f.id)).map(f => [f.id, has.has(f.id) ? 1 : 0]));
+  apply(true);
+  if (state.active && !visible(byId.get(state.active)).length) go(state.active);
+}
 
 /* ---- one person's numbers and facts ---- */
 const MEASURES = [['work', 'worked', 'creative'], ['rest', 'rested', 'rest'], ['awake', 'awake', 'sleep'], ['friends', 'socialising', 'social'], ['family', 'with family', 'family']];
@@ -235,9 +251,9 @@ function show(id) {
   state.active = id; const p = byId.get(id), box = $('detail'), i = timed.indexOf(p);
   $('prev').disabled = i <= 0; $('next').disabled = i >= timed.length - 1;
   for (const c of reel.children) c.classList.toggle('on', c.dataset.id === id);
+  save();
   if (!p) { box.innerHTML = ''; return; }
   $('jump').value = i < 0 ? '' : id;
-  try { history.replaceState(null, '', '#' + encodeURIComponent(id)); } catch { /* not available in some embedded previews */ }
   const r = typical(p), sum = e => r.blocks.filter(b => b.activity !== 'nonwork' && b.estimated === e).reduce((t, b) => t + b.end - b.start, 0);
   const know = r.totals ? `Of these 24 hours, ${dur(sum(false))} are stated in the book and ${dur(sum(true))} are estimated${r.totals.vague ? `. For ${dur(r.totals.vague)} we only know that it was not work` : ''}${r.totals.unknown ? `. ${dur(r.totals.unknown)} are not known` : ''}.` : 'There is no timetable for this person, so there are no hours to compare.';
   const has = D.factTypes.filter(f => p.facts[f.id]).sort((a, b) => p.facts[b.id].value - p.facts[a.id].value);
@@ -275,8 +291,6 @@ addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
 $('key').innerHTML = D.activities.map(a => `<li><i style="background:var(--${a.id})"></i>${esc(a.label)}</li>`).join('') +
   `<li><i class="est"></i>Estimated</li><li><i style="background:linear-gradient(90deg,var(--social) 5px,var(--line) 5px)"></i>With friends or guests</li><li><i style="background:linear-gradient(90deg,var(--family) 5px,var(--line) 5px)"></i>With family</li>` +
   (D.people.some(p => p.routines.some(r => r.blocks.length && gaps(r.blocks).length)) ? '<li><i style="border:1px dashed var(--soft)"></i>Not known</li>' : '');
-const first = decodeURIComponent(location.hash.slice(1)); if (byId.has(first)) state.active = first;
-apply(true);
-if (state.active && !visible(byId.get(state.active)).length) go(state.active);
+load();
 document.fonts?.ready.then(() => { level(); centre(state.active, false); });
 })();

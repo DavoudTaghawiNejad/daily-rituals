@@ -19,12 +19,13 @@ single('Born in the', 'born-', century, v => `${v}th century`);
 options.unshift(...options.splice(D.factTypes.length));  // first, because these decide who is shown
 const byId = new Map(options.map(o => [o.id, o]));
 /* What is selected, and whether the person should have it (1) or not (0). In the address, "not." marks the second. */
-const picked = new Map(decodeURIComponent(location.hash.slice(1)).split(',')
+const tokens = LINK.tokens();
+const picked = new Map(tokens
   .map(x => x.startsWith('not.') ? [x.slice(4), 0] : [x, 1]).filter(([id, v]) => byId.has(id) && (v || !byId.get(id).single)));
 // People for whom every selected habit is not known are hidden unless asked for.
-let showUnknown = location.hash.slice(1).split(',').includes('show-unknown');
+let showUnknown = tokens.includes('show-unknown');
 /* "or" (the default): a person matches with at least one selected habit. "and": only with all of them. */
-let mode = location.hash.slice(1).split(',').includes('and') ? 'and' : 'or';
+let mode = tokens.includes('and') ? 'and' : 'or';
 /* Whether a person matches the selected habits as a whole: true, false, or null while unknown answers could still decide it. */
 function matchAll(p, ids) {
   if (!ids.length) return true;
@@ -126,7 +127,7 @@ function draw() {
   $('segkey').classList.toggle('sure', ![...shown].some(id => habits.some(h => answer(D.people.find(q => q.id === id), h) == null)));
   $('clear').hidden = !habits.length;
   $('clearWho').hidden = !who.length;
-  try { history.replaceState(null, '', picked.size ? '#' + [...who, ...habits.map(id => (picked.get(id) === 0 ? 'not.' : '') + id), ...(mode === 'and' ? ['and'] : []), ...(showUnknown ? ['show-unknown'] : [])].join(',') : location.pathname + location.search); } catch { /* not available in some embedded previews */ }
+  LINK.save(picked.size ? [...who, ...habits.map(id => (picked.get(id) === 0 ? 'not.' : '') + id), ...(mode === 'and' ? ['and'] : []), ...(showUnknown ? ['show-unknown'] : [])] : []);
 }
 $('picks').addEventListener('click', e => {
   const b = e.target.closest('[data-id]'); if (!b) return;
@@ -170,5 +171,7 @@ for (const ev of ['pointerover', 'focusin']) document.addEventListener(ev, e => 
 });
 addEventListener('scroll', hide, { passive: true });
 addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+// Another link opened in the same tab.
+addEventListener('hashchange', () => location.reload());
 draw();
 })();

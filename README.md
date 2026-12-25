@@ -17,6 +17,10 @@ The website needs no build step, database server or internet access to other hos
 
 The site has two pages: `index.html` with the timetables and `people.html` with one square per person.
 
+## Links to a view
+
+Every page keeps its selection in the address after `#`, separated by commas, and the “Share view” button (`site/js/share.js`) passes that address on. The words are ids from the database: `nap` for a habit, `not.nap` for its opposite, `field-writing`, `born-19`. The Days page adds the person’s id and `stretches-3`. Habits and Statistics use `and`, Habits also `show-unknown`. Statistics uses `+id` and `-id` for people added or left out by hand, and `open.` or `shut.` for chart cards. Changing an id breaks links that people have shared.
+
 ## Serve it with Apache
 
 Clone the repository on the server, for example into `/var/www/daily-rituals`, and point a virtual host at its `site` folder. Pointing at `site` keeps `.git` and the database off the web.

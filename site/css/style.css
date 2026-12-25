@@ -18,6 +18,8 @@ h2{font-size:26px;font-weight:700;font-stretch:80%;line-height:1.15;margin:0}
 .pages{display:flex;gap:22px;padding-top:18px}
 .pages a{color:var(--ink);padding:4px 0;text-decoration:none;border-bottom:3px solid transparent}
 .pages a:hover{border-color:var(--soft)}.pages a[aria-current]{border-color:var(--ink);font-weight:650}
+.pages{flex-wrap:wrap;position:relative}
+#share{margin-left:auto;min-width:104px;border:1px solid var(--ink);background:var(--sheet);border-radius:3px;padding:4px 12px;font-size:15px}#share:hover{background:var(--ink);color:#fff}
 .habits{padding-top:26px}
 .last-who{border-bottom:1px solid var(--soft);padding-bottom:16px;margin-bottom:16px}
 /* The chart above the squares: one column per selected habit, and one for them together. */
@@ -245,6 +247,7 @@ footer{padding-block:48px 40px;color:var(--soft);font-size:15px}footer p{max-wid
  .nav{width:100%}.nav select{flex:1}.nav button{min-height:44px}
  .chip{padding:8px 10px}.strips{padding-inline:14px}.hist{grid-template-columns:minmax(0,1fr);gap:0;padding-top:14px}.hist dt{display:flex;gap:7px;align-items:baseline}.hist dd{height:72px}.col b{font-size:10px}
 }
+@media(max-width:420px){.pages{column-gap:14px}#share{min-width:94px;padding-inline:8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* Chips that wrap stay beside their label instead of running under it. */

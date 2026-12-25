@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav class="pages" aria-label="Pages"><a href="index.html">Days</a><a href="people.html">Habits</a><a href="statistics.html" aria-current="page">Statistics</a></nav>
+<nav class="pages" aria-label="Pages"><a href="index.html">Days</a><a href="people.html">Habits</a><a href="statistics.html" aria-current="page">Statistics</a><button type="button" id="share" title="A link to this page with everything you selected">Share view</button><span class="sr" id="shared" role="status"></span></nav>
 <header class="top">
   <h1>How long they spent on what</h1>
   <p>Choose people by field, century and habits, then tick people out or add others. For everyone chosen, the charts show how many hours of their typical day went to each activity: one bar per person, and a histogram of the whole group.</p>
@@ -30,6 +30,7 @@
 <div id="tip" role="tooltip" hidden></div>
 <noscript><p>This page needs JavaScript to draw the charts.</p></noscript>
 <script src="data/data.js"></script>
+<script src="js/share.js"></script>
 <script src="js/statistics.js"></script>
 </body>
 </html>
