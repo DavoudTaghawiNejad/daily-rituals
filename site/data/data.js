@@ -13313,6 +13313,10 @@ window.RITUALS = {
      "value": 1,
      "detail": null
     },
+    "social_break": {
+     "value": 1,
+     "detail": "A walk between office and writing, sometimes with a friend"
+    },
     "tea": {
      "value": 0,
      "detail": "Found regular tea-drinking unpleasant",
@@ -13442,7 +13446,6 @@ window.RITUALS = {
     }
    ],
    "assumed": [
-    "social_break",
     "reading",
     "newspaper",
     "letters",

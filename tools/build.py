@@ -78,6 +78,13 @@ def missing(fact, routines, counts):
             return False
         if fact in ("family", "friends") and any(b["company"] == fact for b in blocks):
             return False
+        if fact == "social_break" and work:
+            # company other than family, or physical activity with someone else, between two stretches of work
+            first, last = work[0], work[-1] + length[work[-1]]
+            if any(first < (b["start"] - (night["end"] if night else DAY_START)) % DAY < last
+                   and counts.get(b["activity"]) != "work"
+                   and (b["company"] == "friends" or b["activity"] == "social") for b in blocks):
+                return False
         if fact in ("nap", "walk") and any(re.search(rf"\b{fact}", b["label"], re.I) for b in blocks):
             return False
     return True
