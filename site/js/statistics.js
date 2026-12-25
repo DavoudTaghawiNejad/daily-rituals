@@ -13,12 +13,15 @@ const answer = (p, id) => p.facts[id]?.value ?? (p.assumed.includes(id) ? 0 : un
 /* Minutes per activity on the typical day, and how many of them are estimated. Blocks never overlap. */
 const KINDS = [...D.activities.map(a => ({ id: a.id, label: a.label })), { id: 'unknown', label: 'Not known' }];
 // Total work, creative and other work together, right after them.
-KINDS.splice(KINDS.findIndex(k => k.id === 'creative'), 0, { id: 'work', label: 'Total work', parts: ['creative', 'otherwork'] });
+KINDS.splice(KINDS.findIndex(k => k.id === 'creative'), 0, { id: 'work', label: 'Total work', parts: ['creative', 'otherwork'], split: true });
+// Time known only not to be work goes with rest and leisure, in one chart in its place.
+KINDS.splice(KINDS.findIndex(k => k.id === 'rest'), 0, { id: 'leisure', label: 'Rest and leisure', parts: ['rest', 'nonwork'], colour: 'rest' });
+const CHARTED = KINDS.filter(k => k.id !== 'rest' && k.id !== 'nonwork');
 const minutes = new Map(D.people.map(p => {
   const t = Object.fromEntries(KINDS.map(k => [k.id, { all: 0, est: 0 }]));
   for (const b of typical(p).blocks) { t[b.activity].all += b.end - b.start; if (b.estimated) t[b.activity].est += b.end - b.start; }
   t.unknown.all = Math.max(0, DAY - D.activities.reduce((s, a) => s + t[a.id].all, 0));
-  t.work = { all: t.creative.all + t.otherwork.all, est: t.creative.est + t.otherwork.est };
+  for (const k of KINDS) if (k.parts) t[k.id] = { all: k.parts.reduce((s, a) => s + t[a].all, 0), est: k.parts.reduce((s, a) => s + t[a].est, 0) };
   return [p.id, t];
 }));
 
@@ -78,7 +81,7 @@ function drawPeople(list) {
 /* ---- charts ---- */
 const median = xs => { const s = [...xs].sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const hours = m => (m / 60).toFixed(m % 60 ? 1 : 0).replace('.0', '');
-const colour = id => id === 'unknown' ? 'transparent' : id === 'work' ? 'var(--creative)' : `var(--${id})`;
+const colour = id => id === 'unknown' ? 'transparent' : id === 'work' ? 'var(--creative)' : id === 'leisure' ? 'var(--rest)' : `var(--${id})`;
 // Axis steps that give at most about eight gridlines.
 const step = h => [1, 2, 3, 4, 6, 12].find(s => h / s <= 8) ?? 12;
 
@@ -112,11 +115,11 @@ function chartCard({ title, c, unk, mix, rows, sub, everyone, closed = false, le
   <div class="st-hist"><h3>Share of people per hour</h3><p class="st-legend"><i class="me"></i>Chosen (${rows.length}) <i class="all"></i>Everyone on the site (${everyone.length})</p><div class="st-bins" role="img" aria-label="${esc(`Histogram, chosen against everyone: ${bins.map((b, h) => b.length || all[h] ? `${h} h: ${round(mine[h])} against ${round(theirs[h])}` : '').filter(Boolean).join(', ')}`)}">${cols}</div><p class="nm">Hours, from 0 to ${last} h. The height is the share of each group in that hour; the tallest column is ${round(most)}.</p></div></div></details>`;
 }
 function card(k, list) {
-  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.parts, closed: k.id === 'creative' || k.id === 'otherwork',
-    legend: k.parts?.map(a => [`var(--${a})`, D.activities.find(q => q.id === a).label]), everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
+  return chartCard({ title: k.label, c: colour(k.id), unk: k.id === 'unknown', mix: !!k.split, closed: ['creative', 'otherwork', 'everyday'].includes(k.id),
+    legend: k.split && k.parts.map(a => [`var(--${a})`, D.activities.find(q => q.id === a).label]), everyone: D.people.map(p => minutes.get(p.id)[k.id].all), rows: list.map(p => {
     const m = minutes.get(p.id)[k.id];
     const t = minutes.get(p.id), parts = k.parts?.filter(a => t[a].all);
-    return { p, all: m.all, segs: k.parts && parts.map(a => ({ c: `var(--${a})`, m: t[a].all })),
+    return { p, all: m.all, segs: k.split && parts.map(a => ({ c: `var(--${a})`, m: t[a].all })),
       tip: `<strong>${esc(p.name)}</strong>${dur(m.all)} ${esc(k.label.toLowerCase())}${parts?.length ? `<em>${parts.map(a => `${esc(D.activities.find(q => q.id === a).label.toLowerCase())} ${dur(t[a].all)}`).join(', ')}</em>` : ''}` };
   }) });
 }
@@ -158,9 +161,9 @@ function draw() {
   const filtered = [...picked.keys()].length;
   $('count').textContent = `${list.length} of ${D.people.length} people chosen${hand.size ? `, ${hand.size} of them changed by hand` : ''}.`;
   // "Not known" only appears when some chosen timetable leaves time open.
-  const kinds = KINDS.filter(k => k.id !== 'unknown' || list.some(p => minutes.get(p.id).unknown.all));
+  const kinds = CHARTED.filter(k => k.id !== 'unknown' || list.some(p => minutes.get(p.id).unknown.all));
   $('stats').innerHTML = list.length ? stretchSection(list) + '<h2 class="st-h">Activities</h2>' + kinds.map(k => card(k, list)).join('') +
-    '<p class="nm st-note">Totals come from each person’s typical day; estimated times count like stated ones. “Not work, no details” is time known only not to be work. Socialising and family time here are only the blocks spent on them; meals and walks with company count as meals and walks.</p>' :
+    '<p class="nm st-note">Totals come from each person’s typical day; estimated times count like stated ones. Rest and leisure includes time the book only says is not work. Socialising and family time here are only the blocks spent on them; meals and walks with company count as meals and walks.</p>' :
     '<p class="none">Nobody is chosen yet. Choose a field, century or habit above, or add someone by name.</p>';
   try { history.replaceState(null, '', (picked.size || hand.size) ? '#' + [...[...picked].map(([id, v]) => (v === 0 ? 'not.' : '') + id), ...(mode === 'and' ? ['and'] : []), ...[...hand].map(([id, on]) => (on ? '+' : '-') + id)].join(',') : location.pathname + location.search); } catch { /* not available in some previews */ }
 }
